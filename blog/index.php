@@ -38,6 +38,216 @@ require_once __DIR__ . '/../includes/header.php';
 
 $all_posts = [
     [
+        'title' => 'Types of DC Motors and Their Applications: A Practical Selection Guide',
+        'url' => '/blog/types-of-dc-motors-applications/',
+        'date' => '',
+        'excerpt' => 'The types of DC motor explained: series, shunt, compound, PMDC, BLDC and coreless, with torque-speed formulas, an applications table and a selection flow.',
+        'image' => '/wp-content/uploads/2026/12/types-of-dc-motors-applications.jpg'
+    ],
+    [
+        'title' => 'Back EMF in a DC Motor: Formula, Significance and Worked Examples',
+        'url' => '/blog/back-emf-dc-motor-formula-significance/',
+        'date' => '',
+        'excerpt' => 'Back EMF explained: formula, speed relation and the Ke = Kt link, with a 24 V PMDC example showing starting current, why stalled motors burn and a bench test.',
+        'image' => '/wp-content/uploads/2026/12/back-emf-dc-motor-formula-significance.jpg'
+    ],
+    [
+        'title' => 'How to Test a DC Motor with a Multimeter: Step-by-Step Guide',
+        'url' => '/blog/how-to-test-dc-motor-with-multimeter/',
+        'date' => '',
+        'excerpt' => 'How to test DC motor with multimeter and megger: continuity, armature resistance, bar-to-bar, insulation and no-load checks, with clear pass/fail values.',
+        'image' => '/wp-content/uploads/2026/12/how-to-test-dc-motor-with-multimeter.jpg'
+    ],
+    [
+        'title' => 'DC Motor Carbon Brush: Function, Sparking Causes and When to Replace',
+        'url' => '/blog/dc-motor-carbon-brush-function-sparking-replacement/',
+        'date' => '',
+        'excerpt' => 'DC motor carbon brush guide: why carbon is used, brush grades, normal vs harmful sparking, spring pressure, wear limits and how to replace and seat new brushes.',
+        'image' => '/wp-content/uploads/2026/12/dc-motor-carbon-brush-function-sparking-replacement.jpg'
+    ],
+    [
+        'title' => 'How to Reverse a DC Motor\'s Direction: Switch, Relay and H-Bridge Wiring',
+        'url' => '/blog/how-to-reverse-dc-motor-direction-wiring/',
+        'date' => '',
+        'excerpt' => 'How to reverse DC motor direction: DPDT switch and relay wiring, interlocked contactors, H-bridge drivers, shunt and series motors and BLDC, with wiring tables.',
+        'image' => '/wp-content/uploads/2026/12/how-to-reverse-dc-motor-direction-wiring.jpg'
+    ],
+    [
+        'title' => 'DC Motor Speed Control Methods: Voltage, PWM, Field and Closed-Loop Control',
+        'url' => '/blog/dc-motor-speed-control-methods-pwm/',
+        'date' => '',
+        'excerpt' => 'Compare DC motor speed control methods: resistor, armature voltage, field weakening, PWM and SCR drives, with worked examples and PWM frequency advice.',
+        'image' => '/wp-content/uploads/2026/12/dc-motor-speed-control-methods-pwm.jpg'
+    ],
+    [
+        'title' => 'Motor Duty Cycle S1 to S10 Explained (IEC 60034-1) with Examples',
+        'url' => '/blog/motor-duty-cycle-s1-s2-s3-explained/',
+        'date' => '',
+        'excerpt' => 'Motor duty cycle S1 to S10 explained per IEC 60034-1: definitions, nameplate notation such as S3 25 %, typical uses and a worked 200 W sizing example.',
+        'image' => '/wp-content/uploads/2026/12/motor-duty-cycle-s1-s2-s3-explained.jpg'
+    ],
+    [
+        'title' => 'Motor IP Rating Chart: IP44 vs IP54 vs IP55 vs IP65 vs IP67 Explained',
+        'url' => '/blog/motor-ip-rating-chart-ip54-ip55-ip65-ip67/',
+        'date' => '',
+        'excerpt' => 'Motor IP rating chart to IEC 60529 and IEC 60034-5: what each digit means, IP54 vs IP55 vs IP65 vs IP67, how the tests work and what Indian sites need.',
+        'image' => '/wp-content/uploads/2026/12/motor-ip-rating-chart-ip54-ip55-ip65-ip67.jpg'
+    ],
+    [
+        'title' => 'Motor HP to kW and Watts Conversion Chart (With DC Current at 12V, 24V and 48V)',
+        'url' => '/blog/motor-hp-to-kw-watts-conversion-chart/',
+        'date' => '',
+        'excerpt' => 'Motor HP to kW chart from 1/8 to 10 HP: watts, metric HP, kW to HP, torque at common speeds and DC current at 12 V, 24 V and 48 V, with formulas shown.',
+        'image' => '/wp-content/uploads/2026/12/motor-hp-to-kw-watts-conversion-chart.jpg'
+    ],
+    [
+        'title' => 'Hall Sensor vs Sensorless BLDC Motor: How Each Works and Which to Choose',
+        'url' => '/blog/hall-sensor-vs-sensorless-bldc-motor/',
+        'date' => '',
+        'excerpt' => 'How a hall sensor in BLDC motor control sets commutation, where sensorless start-up fails, plus a decision table for fans, pumps, EVs and AGVs.',
+        'image' => '/wp-content/uploads/2026/12/hall-sensor-vs-sensorless-bldc-motor.jpg'
+    ],
+    [
+        'title' => 'BLDC vs Induction Motor: Efficiency, Cost and Which Is Better',
+        'url' => '/blog/bldc-vs-induction-motor-efficiency-cost/',
+        'date' => '',
+        'excerpt' => 'BLDC vs induction motor with real numbers: fan and 1 kW blower running costs at ₹8/kWh, BEE star ratings, part-load efficiency and where induction still wins.',
+        'image' => '/wp-content/uploads/2026/12/bldc-vs-induction-motor-efficiency-cost.jpg'
+    ],
+    [
+        'title' => 'BLDC Motor Lifespan: How Long Do Brushless Motors Last and What Shortens It?',
+        'url' => '/blog/bldc-motor-lifespan-how-long-do-they-last/',
+        'date' => '',
+        'excerpt' => 'BLDC motor lifespan explained: bearing L10 life with the ISO 281 formula, grease, insulation and capacitor ageing, magnets, ingress and a long-life checklist.',
+        'image' => '/wp-content/uploads/2026/12/bldc-motor-lifespan-how-long-do-they-last.jpg'
+    ],
+    [
+        'title' => 'Treadmill Motor AC vs DC: Which Is Better and What the HP Rating Really Means',
+        'url' => '/blog/treadmill-motor-ac-vs-dc/',
+        'date' => '',
+        'excerpt' => 'Treadmill motor AC or DC? Compare 180 V PMDC, AC with VFD and BLDC drives, see why CHP beats peak HP, and size the motor with a worked 100 kg runner example.',
+        'image' => '/wp-content/uploads/2026/12/treadmill-motor-ac-vs-dc.jpg'
+    ],
+    [
+        'title' => 'E-Rickshaw Motor Guide: BLDC vs PMDC, 1000W vs 1200W vs 1500W',
+        'url' => '/blog/e-rickshaw-motor-bldc-1000w-1200w-guide/',
+        'date' => '',
+        'excerpt' => 'E rickshaw motor sizing for Indian OEMs and fleets: BLDC vs PMDC, 1000W vs 1200W vs 1500W, 48V vs 60V, controller limits and a worked 1-in-10 ramp example.',
+        'image' => '/wp-content/uploads/2026/12/e-rickshaw-motor-bldc-1000w-1200w-guide.jpg'
+    ],
+    [
+        'title' => 'Electric Wheelchair Motor: Choosing a 24V Geared DC Motor with Brake',
+        'url' => '/blog/electric-wheelchair-motor-24v-geared-brake/',
+        'date' => '',
+        'excerpt' => 'Size an electric wheelchair motor: torque for a 1:12 ramp and kerb, 24 V battery current, worm vs parallel gearbox, fail-safe brake and ISO 7176 checks.',
+        'image' => '/wp-content/uploads/2026/12/electric-wheelchair-motor-24v-geared-brake.jpg'
+    ],
+    [
+        'title' => 'Solar Pump Motor: AC or DC? BLDC vs Induction for Solar Water Pumps',
+        'url' => '/blog/solar-pump-motor-ac-or-dc-bldc/',
+        'date' => '',
+        'excerpt' => 'Solar pump motor AC or DC? Compare BLDC and induction motors on MNRE water-output benchmarks, low-light starting and array sizing, with a worked example.',
+        'image' => '/wp-content/uploads/2026/12/solar-pump-motor-ac-or-dc-bldc.jpg'
+    ],
+    [
+        'title' => 'AGV Motor Selection: How to Size Drive Motors for AGVs and AMRs',
+        'url' => '/blog/agv-motor-selection-sizing-guide/',
+        'date' => '',
+        'excerpt' => 'AGV motor sizing for a 500 kg payload: rolling, slope and acceleration forces, gear ratio, RMS torque, 24V vs 48V, brakes and encoders in one worked example.',
+        'image' => '/wp-content/uploads/2026/12/agv-motor-selection-sizing-guide.jpg'
+    ],
+    [
+        'title' => 'Hospital Bed Motors and Linear Actuators: How to Choose a Reliable Drive',
+        'url' => '/blog/hospital-bed-motor-linear-actuator-guide/',
+        'date' => '',
+        'excerpt' => 'Hospital bed motor guide for OEMs: size 24 V actuator force, stroke and speed, respect the 10% duty cycle, plan CPR release, IP rating and IEC 60601 checks.',
+        'image' => '/wp-content/uploads/2026/12/hospital-bed-motor-linear-actuator-guide.jpg'
+    ],
+    [
+        'title' => '12V DC Motor for Agricultural Sprayer Pumps: Selection, Battery Life and Failures',
+        'url' => '/blog/12v-dc-motor-agricultural-sprayer-pump/',
+        'date' => '',
+        'excerpt' => 'How to specify a 12V DC motor agricultural sprayer pump: pressure, flow and current maths, 8 Ah vs 12 Ah battery runtime, double motors and field failures.',
+        'image' => '/wp-content/uploads/2026/12/12v-dc-motor-agricultural-sprayer-pump.jpg'
+    ],
+    [
+        'title' => 'Boom Barrier Motor: Types, Specifications and How to Choose',
+        'url' => '/blog/boom-barrier-motor-types-selection/',
+        'date' => '',
+        'excerpt' => 'Choose the right boom barrier motor: AC vs 24 V DC vs BLDC, opening time vs boom length, toll-lane duty and a spring-balanced torque sizing example.',
+        'image' => '/wp-content/uploads/2026/12/boom-barrier-motor-types-selection.jpg'
+    ],
+    [
+        'title' => 'Types of Level Crossings in Indian Railways and How Electric Lifting Barriers Work',
+        'url' => '/blog/level-crossing-gates-indian-railways-types/',
+        'date' => '',
+        'excerpt' => 'Types of level crossing in Indian Railways explained: TVU classes, manned vs unmanned, interlocked gates and how RDSO-approved electric lifting barriers work.',
+        'image' => '/wp-content/uploads/2026/12/level-crossing-gates-indian-railways-types.jpg'
+    ],
+    [
+        'title' => 'EV Motor Manufacturers in India: How to Choose a Traction Motor Supplier',
+        'url' => '/blog/ev-motor-manufacturers-india-supplier-guide/',
+        'date' => '',
+        'excerpt' => 'Comparing EV motor manufacturers in India? Use segment fit, PMP localisation, IS 18073 test data and a weighted scorecard to pick a traction motor supplier.',
+        'image' => '/wp-content/uploads/2026/12/ev-motor-manufacturers-india-supplier-guide.jpg'
+    ],
+    [
+        'title' => 'Worm Gear Motor: How It Works, Efficiency, Self-Locking and Selection',
+        'url' => '/blog/worm-gear-motor-working-efficiency-selection/',
+        'date' => '',
+        'excerpt' => 'Worm gear motor guide: how worm and wheel work, efficiency by ratio and lead angle, why self-locking fails under vibration, heat limits and a 24 V gate example.',
+        'image' => '/wp-content/uploads/2026/12/worm-gear-motor-working-efficiency-selection.jpg'
+    ],
+    [
+        'title' => 'Planetary Gear Motor: How It Works, Ratios, Backlash and How to Select One',
+        'url' => '/blog/planetary-gear-motor-working-ratios-selection/',
+        'date' => '',
+        'excerpt' => 'Planetary gear motor guide: the sun-planet-ring ratio formula, stage efficiency, backlash in arc-min, overhung load and a 24 V BLDC two-stage sizing example.',
+        'image' => '/wp-content/uploads/2026/12/planetary-gear-motor-working-ratios-selection.jpg'
+    ],
+    [
+        'title' => 'DC Motor with Electromagnetic Brake: How It Works, Sizing and Wiring',
+        'url' => '/blog/dc-motor-electromagnetic-brake-sizing-wiring/',
+        'date' => '',
+        'excerpt' => 'Size an electromagnetic brake for motor drives: spring-applied vs PM brakes, holding vs dynamic torque, a hoist worked example and safe wiring with suppression.',
+        'image' => '/wp-content/uploads/2026/12/dc-motor-electromagnetic-brake-sizing-wiring.jpg'
+    ],
+    [
+        'title' => 'Geared Motor Price in India: What Drives the Cost and How to Get an Accurate Quote',
+        'url' => '/blog/geared-motor-price-in-india-cost-guide/',
+        'date' => '',
+        'excerpt' => 'Geared motor price in India explained: dated price bands from public listings, what drives the cost, a five-year running-cost example and how to get a quote.',
+        'image' => '/wp-content/uploads/2026/12/geared-motor-price-in-india-cost-guide.jpg'
+    ],
+    [
+        'title' => 'BLDC Motor Price in India: What a 250W to 3kW Motor Costs and Why',
+        'url' => '/blog/bldc-motor-price-in-india-cost-factors/',
+        'date' => '',
+        'excerpt' => 'BLDC motor price in India explained: dated listing bands for 100 W to 3 kW, what magnets, controllers and testing add, and a payback example in rupees.',
+        'image' => '/wp-content/uploads/2026/12/bldc-motor-price-in-india-cost-factors.jpg'
+    ],
+    [
+        'title' => 'DC Motor HSN Code and GST Rate: 8501, Geared Motors and Controllers Explained',
+        'url' => '/blog/dc-motor-hsn-code-gst-rate/',
+        'date' => '',
+        'excerpt' => 'DC motor HSN code guide: 8-digit 8501 codes by power, geared motors vs 8483 gearboxes, controller codes and the current 18% GST rate, with notifications.',
+        'image' => '/wp-content/uploads/2026/12/dc-motor-hsn-code-gst-rate.jpg'
+    ],
+    [
+        'title' => 'DC Motor Manufacturer in Gujarat: Sourcing PMDC, BLDC and Geared Motors',
+        'url' => '/blog/dc-motor-manufacturer-in-gujarat/',
+        'date' => '',
+        'excerpt' => 'Looking for a DC motor manufacturer in Gujarat? See Globe Scott\'s Killa Pardi plant, what to check on a factory audit, and how to go from sample to production.',
+        'image' => '/wp-content/uploads/2026/12/dc-motor-manufacturer-in-gujarat.jpg'
+    ],
+    [
+        'title' => 'India Electric Motor Market Statistics 2027: BLDC, EV, Solar Pump and Efficiency Data',
+        'url' => '/blog/india-electric-motor-market-statistics/',
+        'date' => '',
+        'excerpt' => 'Electric motor market in India stats: sourced market size estimates, BLDC fan output, e-3W sales, PM-KUSUM solar pumps and rare-earth magnet data.',
+        'image' => '/wp-content/uploads/2026/12/india-electric-motor-market-statistics.jpg'
+    ],
+    [
         'title' => 'Why Does a DC Motor Overheat? 7 Common Causes and How to Fix Them',
         'url' => '/blog/why-does-a-dc-motor-overheat-causes-and-fixes/',
         'date' => 'October 19, 2026',
@@ -701,7 +911,7 @@ $posts = array_slice($all_posts, $offset, $per_page);
 </div>
 <div class="card-body-content">
 <div class="meta-info">
-GLOBE SCOTT MOTORS • <?php echo $post['date']; ?>
+GLOBE SCOTT MOTORS
 </div>
 <h3 class="post-title-heading">
 <a href="<?php echo $post['url']; ?>"><?php echo $post['title']; ?></a>
