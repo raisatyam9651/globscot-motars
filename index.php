@@ -1,7 +1,7 @@
 <?php
 $current_page = 'index';
 $page_title = 'PMDC Motor Manufacturer in India | Globe Scott Motors';
-$meta_description = 'Globe Scott Motors Pvt. Ltd. is a premier PMDC motor manufacturer in India since 1985. We engineer custom PMDC motors, BLDC motors, geared motors & transaxle drives.';
+$meta_description = 'Globe Scott Motors Pvt. Ltd. is a premier PMDC motor manufacturer in India since 1985. We engineer custom PMDC motors, geared motors & transaxle drives.';
 $body_class = 'home page-template page-template-page-template page-template-blank-page page-template-page-templateblank-page-php page page-id-27 wpb-js-composer js-comp-ver-6.1 vc_responsive';
 $extra_head_content = <<<'EOD'
 <style data-type="vc_shortcodes-custom-css">.vc_custom_1552817809723{padding-top: 90px !important;padding-bottom: 92px !important;}.vc_custom_1611056463305{padding-top: 100px !important;padding-bottom: 65px !important;background-color: #f4f7fc !important;}.vc_custom_1581396682668{padding-top: 0px !important;background-position: 0 0 !important;background-repeat: no-repeat !important;}.vc_custom_1581396710784{padding-top: 0px !important;background-position: 0 0 !important;background-repeat: no-repeat !important;}.vc_custom_1611061407800{padding-top: 0px !important;background-position: 0 0 !important;background-repeat: no-repeat !important;}.vc_custom_1611062053098{padding-top: 0px !important;background-position: 0 0 !important;background-repeat: no-repeat !important;}.vc_custom_1610010728183{padding-top: 90px !important;padding-bottom: 70px !important;}.vc_custom_1610703772527{background-image: url(/wp-content/uploads/2020/02/AdobeStock_212814481_Preview.jpeg?id=2558) !important;background-position: center !important;background-repeat: no-repeat !important;background-size: cover !important;}.vc_custom_1611060134647{padding-top: 90px !important;padding-bottom: 20px !important;}.vc_custom_1611059732564{padding-top: 75px !important;padding-bottom: 75px !important;background-color: #ffffff !important;}.vc_custom_1581485638370{margin-top: -127px !important;padding-right: 0px !important;padding-bottom: 0px !important;padding-left: 0px !important;}.vc_custom_1610014956658{margin-top: 2% !important;}.vc_custom_1611057383033{padding-bottom: 100px !important;}.vc_custom_1611054341963{margin-top: -38px !important;margin-bottom: 45px !important;}.vc_custom_1611054366124{margin-top: -38px !important;margin-bottom: 45px !important;}.vc_custom_1611054387660{margin-top: -38px !important;margin-bottom: 45px !important;}.vc_custom_1547372057966{margin-bottom: 35px !important;}.vc_custom_1552462676632{margin-top: -38px !important;margin-bottom: 45px !important;}.vc_custom_1610703560120{background-image: url(/wp-content/uploads/2020/03/p1.jpg?id=2973) !important;}.vc_custom_1581484702546{padding-top: 45px !important;padding-bottom: 45px !important;}.vc_custom_1550469080349{padding-left: 0px !important;}.vc_custom_1610703602125{background-image: url(/wp-content/uploads/2020/03/p2.jpg?id=2975) !important;}.vc_custom_1581484713071{padding-top: 45px !important;padding-bottom: 45px !important;}.vc_custom_1610703623110{background-image: url(/wp-content/uploads/2020/03/p7.jpeg?id=2986) !important;}.vc_custom_1581484726630{padding-top: 45px !important;padding-bottom: 45px !important;}.vc_custom_1550469080349{padding-left: 0px !important;}.vc_custom_1610703637502{background-image: url(/wp-content/uploads/2020/03/p4.jpg?id=2980) !important;}.vc_custom_1581484738719{padding-top: 45px !important;padding-bottom: 45px !important;}.vc_custom_1610703676417{background-image: url(/wp-content/uploads/2020/03/p6.jpg?id=2984) !important;}.vc_custom_1581484753718{padding-top: 45px !important;padding-bottom: 45px !important;}.vc_custom_1550469080349{padding-left: 0px !important;}.vc_custom_1610703665104{background-image: url(/wp-content/uploads/2020/03/p4.jpg?id=2980) !important;}.vc_custom_1581484738719{padding-top: 45px !important;padding-bottom: 45px !important;}.vc_custom_1610703676417{background-image: url(/wp-content/uploads/2020/03/p6.jpg?id=2984) !important;}.vc_custom_1581484753718{padding-top: 45px !important;padding-bottom: 45px !important;}.vc_custom_1550469080349{padding-left: 0px !important;}.vc_custom_1546250337591{margin-bottom: -30px !important;}.vc_custom_1611059896603{padding-bottom: 50px !important;}</style>
@@ -522,7 +522,7 @@ require_once __DIR__ . '/includes/header.php';
 	<div class="vc_col-sm-3 who-we-play-btn  vc_custom_1550469080349">
 			
 	</div> 
-</div></section><div class="vc_row-full-width vc_clearfix"></div><section id="homepagep6" data-vc-full-width="true" data-vc-full-width-init="false" class="vc_section who-we-are-skill-full-section"><div class="vc_row section-element">
+</div></section><div class="vc_row-full-width vc_clearfix"></div><section id="homepagep7" data-vc-full-width="true" data-vc-full-width-init="false" class="vc_section who-we-are-skill-full-section"><div class="vc_row section-element">
 	<div class="vc_col-sm-12 vc_col-lg-6 vc_col-md-6 leftsideproductinfo  vc_custom_1581484738719">
 			
 <!-- Section Head
@@ -531,8 +531,8 @@ require_once __DIR__ . '/includes/header.php';
   <div class="col-lg-12">
     <div class="section-title second-home-title center-title">
       <span class="wow fadeInUp">Our Product</span>
-      <h2 class="wow fadeInUp">BLDC MOTORS</h2>
-      <p class="wow fadeInUp">We look forward to the opportunity to serve you with exclusive range of our BLDC Motors to fulfill your requirements.</p>
+      <h2 class="wow fadeInUp">SPARE &amp; PARTS</h2>
+      <p class="wow fadeInUp">We look forward to the opportunity to serve you with exclusive range of our Products to fulfill your requirements.</p>
     </div>
   </div>
 </div>
@@ -556,42 +556,6 @@ require_once __DIR__ . '/includes/header.php';
 	</div> 
 </div><div class="vc_row section-element who-sec-right-bg vc_custom_1610703665104">
 	<div class="vc_col-sm-12 who-we-play-btn ">
-			
-	</div> 
-</div></section><div class="vc_row-full-width vc_clearfix"></div><section id="homepagep7" data-vc-full-width="true" data-vc-full-width-init="false" class="vc_section who-we-are-faq-full-section vc_custom_1611062053098 vc_section-has-fill"><div class="vc_row section-element">
-	<div class="vc_col-sm-12 vc_col-lg-6 vc_col-md-6 ">
-			
-	</div> 
-
-	<div class="vc_col-sm-12 vc_col-lg-6 vc_col-md-6 rightsideproductinfo  vc_custom_1581484753718">
-			
-<!-- Section Head
-============================================= -->
-<div class="row">
-  <div class="col-lg-12">
-    <div class="section-title second-home-title center-title">
-      <span class="wow fadeInDown">Our Product</span>
-      <h2 class="wow fadeInDown">SPARE &amp; PARTS</h2>
-      <p class="wow fadeInDown">We look forward to the opportunity to serve you with exclusive range of our Products to fulfill your requirements.</p>
-    </div>
-  </div>
-</div>
-
-<!-- End Of Rounding Section Head
-============================================= -->
-
-  <!-- Rounding Button
-  ============================================= -->
-  <div class="rounding-btn wow " data-wow-delay="0.6s">
-        <a href="/products-pmdc-transaxle/" class="btn bordered-btn">Discover More <i class="fa fa-angle-double-right"></i></a>
-      </div>
-  <!-- End Of Rounding Button
-  ============================================= -->
-
-
-	</div> 
-</div><div class="vc_row section-element who-sec-left-bg vc_custom_1610703676417">
-	<div class="vc_col-sm-3 who-we-play-btn  vc_custom_1550469080349">
 			
 	</div> 
 </div></section><div class="vc_row-full-width vc_clearfix"></div><div class="vc_row section-element hideme vc_custom_1610010728183">
@@ -800,46 +764,6 @@ require_once __DIR__ . '/includes/header.php';
           <p>Indian Railways: More than 200,000 on the Indian Rail Tracks400V AC successfully supplied more than 1000 motorsIP67 production</p>
                     <div class="entry-meta-footer">
             <a href="/case-study/" class="read-more">Continue Reading</a>
-          </div>
-        </div>
-      </div>
-    </div>
-
-    
-    <div class="col-md-6 col-lg-4">
-      <div class="blog-wrap rounding-695 ">
-                  <div class="blog-thumb">
-            <img width="695" height="500" src="/wp-content/uploads/2020/02/blog-image-min-695x500.png" class="attachment-rounding-695 size-rounding-695 wp-post-image" alt="ADVANTAGES OF USING BLDC MOTOR FOR MICRO AND MACRO APPLICATIONS" loading="lazy" srcset="/wp-content/uploads/2020/02/blog-image-min-695x500.png 695w, /wp-content/uploads/2020/02/blog-image-min-80x59.png 80w" sizes="(max-width: 695px) 100vw, 695px"/>          </div>
-                <div class="blog-content blog-column-wrap">
-          <div class="entry-meta">
-                            <div class="author">
-                  by <a href="/author/gscottmadmin/" title="Posts by GLOB SCOTT MOTORS" rel="author">GLOB SCOTT MOTORS</a>                </div>
-               
-                        </div>
-          <h4><a href="/advantages-of-using-bldc-motor-for-micro-and-macro-applications/">Advantages of using bldc motor for micro and macro applications.</a></h4>
-          <p>Background: &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;The industrial revolution was transition from induction motor to the new concept for constant and variable speed</p>
-                    <div class="entry-meta-footer">
-            <a href="/advantages-of-using-bldc-motor-for-micro-and-macro-applications/" class="read-more">Continue Reading</a>
-          </div>
-        </div>
-      </div>
-    </div>
-
-    
-    <div class="col-md-6 col-lg-4">
-      <div class="blog-wrap rounding-695 ">
-                  <div class="blog-thumb">
-            <img width="695" height="500" src="/wp-content/uploads/2020/02/blog1-min-1-695x500.png" class="attachment-rounding-695 size-rounding-695 wp-post-image" alt="WHAT IS BLDC MOTOR" loading="lazy" srcset="/wp-content/uploads/2020/02/blog1-min-1-695x500.png 695w, /wp-content/uploads/2020/02/blog1-min-1-80x59.png 80w" sizes="(max-width: 695px) 100vw, 695px"/>          </div>
-                <div class="blog-content blog-column-wrap">
-          <div class="entry-meta">
-                            <div class="author">
-                  by <a href="/author/gscottmadmin/" title="Posts by GLOB SCOTT MOTORS" rel="author">GLOB SCOTT MOTORS</a>                </div>
-               
-                        </div>
-          <h4><a href="/what-is-bldc-motor/">What is bldc motor?</a></h4>
-          <p>BLDC stands for Brushless DC motor. BLDC motor is a synchronous motor, which is electronically commutated (no physical</p>
-                    <div class="entry-meta-footer">
-            <a href="/what-is-bldc-motor/" class="read-more">Continue Reading</a>
           </div>
         </div>
       </div>

@@ -87,7 +87,7 @@ require_once __DIR__ . '/../includes/header.php';
 </tbody>
 </table>
 
-<p>For high-torque low-speed pumps, see our <a href="/products-pmdc-geared-motors/">PMDC Geared Motor Manufacturer in India</a> options and <a href="/products-geared-motors/">Geared Motor Manufacturer in India</a> catalog. For routine maintenance protocols, see our <a href="/dc-motor-maintenance/">DC motor maintenance and brush inspection guide</a> and our guide on <a href="/benefits-of-using-dc-motors/">key benefits of using DC motors</a>. For PMDC basics, review <a href="/blog/what-is-pmdc-motor/">what is a PMDC motor and its selection guide</a>. For brushless options, explore our <a href="/products-bldc-motors/">BLDC Motor Manufacturer in India</a> line.</p>
+<p>For high-torque low-speed pumps, see our <a href="/products-pmdc-geared-motors/">PMDC Geared Motor Manufacturer in India</a> options and <a href="/products-geared-motors/">Geared Motor Manufacturer in India</a> catalog. For routine maintenance protocols, see our <a href="/dc-motor-maintenance/">DC motor maintenance and brush inspection guide</a> and our guide on <a href="/benefits-of-using-dc-motors/">key benefits of using DC motors</a>. For PMDC basics, review <a href="/blog/what-is-pmdc-motor/">what is a PMDC motor and its selection guide</a>.</p>
 
 <hr/>
 

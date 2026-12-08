@@ -393,7 +393,7 @@ Use open-loop PWM where a speed change of around 10 % with load is acceptable, a
 
 <h3>BLDC Speed Control: A Short Note</h3>
 
-<p>A BLDC controller commutates the phases using hall sensors or back EMF and varies PWM duty to set voltage and speed, so the speed loop sees a PMDC-like motor with \( N \approx V/K_e \). Sensorless drives need a minimum speed to read back EMF, so low-speed and high-starting-torque loads use hall sensors, as our comparison of <a href="/blog/hall-sensor-vs-sensorless-bldc-motor/">hall sensor vs sensorless BLDC motors</a> explains.</p>
+<p>A BLDC controller commutates the phases using hall sensors or back EMF and varies PWM duty to set voltage and speed, so the speed loop sees a PMDC-like motor with \( N \approx V/K_e \). Sensorless drives need a minimum speed to read back EMF, so low-speed and high-starting-torque loads use hall sensors.</p>
 
 <hr/>
 
@@ -452,7 +452,7 @@ Size the controller around the motor, not just its nameplate power. Give the con
 <div class="wp-block-columns are-vertically-aligned-center mr-top" style="background: #f8f9fa; border: 1px solid #dee2e6; border-radius: 8px; padding: 25px; margin: 30px 0;">
 <div class="wp-block-column is-vertically-aligned-center" style="flex-basis:66.66%">
 <h3 class="has-text-align-center" style="margin-top: 0;"><strong>Need a Matched DC Motor and Speed Controller?</strong></h3>
-<p style="margin-bottom: 0;">Send us your supply voltage, speed range, load torque, duty cycle, required speed accuracy and any reversing or braking needs. Globe Scott engineers will recommend a PMDC or BLDC motor with a matched controller, current limit, ramps and feedback set for your machine.</p>
+<p style="margin-bottom: 0;">Send us your supply voltage, speed range, load torque, duty cycle, required speed accuracy and any reversing or braking needs. Globe Scott engineers will recommend a PMDC or geared PMDC motor with a matched controller, current limit, ramps and feedback set for your machine.</p>
 </div>
 <div class="wp-block-column is-vertically-aligned-center text-center" style="flex-basis:33.33%">
 <div class="wp-block-buttons">
@@ -515,7 +515,6 @@ Size the controller around the motor, not just its nameplate power. Give the con
 <h3 class="widget-title">Engineered Motor Solutions</h3>
 <ul>
 <li><a href="/products-pmdc-motors/">PMDC Motors (15W &ndash; 1500W)</a></li>
-<li><a href="/products-bldc-motors/">Brushless DC (BLDC) Motors</a></li>
 <li><a href="/products-geared-motors/">Industrial Geared Motors</a></li>
 <li><a href="/products-pmdc-geared-motors/">PMDC Geared Motors</a></li>
 <li><a href="/products-pmdc-transaxle/">PMDC Transaxles</a></li>

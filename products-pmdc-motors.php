@@ -1257,15 +1257,6 @@ require_once __DIR__ . '/includes/header.php';
       </div>
     </div>
 
-    <!-- CROSS-LINK: BLDC Upgrade Recommendation -->
-    <div class="bldc-cross-banner">
-      <div>
-        <h4><i class="fa fa-lightbulb-o" style="color:#eb9600; margin-right:8px;"></i> Considering Brushless Technology for Next-Gen Projects?</h4>
-        <p>Explore our high-efficiency Brushless DC (BLDC) motor range (12V to 310V DC) delivering >20,000 hours of zero-maintenance lifespan.</p>
-      </div>
-      <a href="/products-bldc-motors/" class="btn btn-rfq" style="background:#fff !important; color:#111e38 !important; padding:10px 20px !important;">View BLDC Motors</a>
-    </div>
-
     <!-- CUSTOM OPTIONS & ACCESSORIES SECTION -->
     <div class="row mb-40" id="pmdc-options">
       <div class="col-lg-12 text-center mb-35">

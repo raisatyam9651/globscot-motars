@@ -207,7 +207,7 @@ require_once __DIR__ . '/../includes/header.php';
 
 <p>Second, <strong>the payoff from speed control is enormous</strong>. Because power follows the cube of speed, running a blower at 80% speed draws roughly half the power. Any cheap route to variable speed is therefore worth a great deal in a fan application.</p>
 
-<p>That is exactly what a permanent magnet DC motor offers. Speed is close to linear with applied armature voltage, so a low-cost PWM chopper gives usable speed control without a three-phase inverter, position sensors or motor-control firmware. The physics behind that linear relationship is set out in our explainer on <a href="/what-is-pmdc-motor/">how a PMDC motor works</a>, and the broader case is in <a href="/benefits-of-using-dc-motors/">the benefits of using DC motors</a>.</p>
+<p>That is exactly what a permanent magnet DC motor offers. Speed is close to linear with applied armature voltage, so a low-cost PWM chopper gives usable speed control without a three-phase inverter, position sensors or motor-control firmware. The physics behind that linear relationship is set out in our explainer on <a href="/blog/what-is-pmdc-motor/">how a PMDC motor works</a>, and the broader case is in <a href="/benefits-of-using-dc-motors/">the benefits of using DC motors</a>.</p>
 
 <p>Our A60 series at 15&ndash;75 W and A80 series at 45&ndash;200 W cover the majority of small blower and circulation-fan duties, with supply options from 12 V DC to 220 V DC. Frame and dimensional data is on the <a href="/products-pmdc-motors/">PMDC motor range page</a>.</p>
 
@@ -240,7 +240,7 @@ require_once __DIR__ . '/../includes/header.php';
 
 <p><strong>Very high speeds.</strong> Above roughly 10,000 RPM, brush bounce and commutator heating become limiting.</p>
 
-<p>In all three cases the answer is a brushless machine. Our <a href="/products-bldc-motors/">BLDC motor range</a> is built to customer specification, and we developed our own BISON commercial fan around a BLDC drive precisely because continuous fan duty is where brushless pays. The comparison is set out in <a href="/blog/bldc-vs-pmdc-motors-which-is-right-for-your-application/">BLDC versus PMDC motors</a> and, in more depth, in <a href="/blog/pmdc-vs-bldc-motor-application-fit-guide/">the PMDC versus BLDC application fit guide</a>.</p>
+<p>In all three cases the answer is a brushless machine, because continuous fan duty is where brushless pays. Globe Scott Motors makes brushed PMDC and geared motors; we do not manufacture BLDC motors. The comparison is set out in <a href="/blog/bldc-vs-pmdc-motors-which-is-right-for-your-application/">BLDC versus PMDC motors</a> and, in more depth, in <a href="/blog/pmdc-vs-bldc-motor-application-fit-guide/">the PMDC versus BLDC application fit guide</a>.</p>
 
 <h2>Working With Our Applications Team on a Custom Spec</h2>
 
@@ -341,7 +341,6 @@ require_once __DIR__ . '/../includes/header.php';
 <h3 class="widget-title">Explore Our Motors</h3>
 <ul>
 <li><a href="/products-pmdc-motors/">PMDC Motors (25W&ndash;3000W)</a></li>
-<li><a href="/products-bldc-motors/">BLDC Motors</a></li>
 <li><a href="/products-geared-motors/">Geared Motors</a></li>
 <li><a href="/products-pmdc-geared-motors/">PMDC Geared Motors</a></li>
 <li><a href="/products-pmdc-transaxle/">PMDC Transaxles</a></li>

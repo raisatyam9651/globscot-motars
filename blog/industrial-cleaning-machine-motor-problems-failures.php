@@ -101,7 +101,7 @@ $extra_head_content = <<<'GSMJSONLD'
           "name": "What IP rating should a cleaning machine motor have?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Match it to where the motor sits and how the machine is cleaned. Motors inside a closed body that only see occasional splash can work at IP44, provided nobody hoses them. Motors near the floor, at the squeegee or under the deck need higher water protection, and sweepers benefit from a dust-protected first digit of 5. Our BLDC motors are available up to IP67."
+            "text": "Match it to where the motor sits and how the machine is cleaned. Motors inside a closed body that only see occasional splash can work at IP44, provided nobody hoses them. Motors near the floor, at the squeegee or under the deck need higher water protection, and sweepers benefit from a dust-protected first digit of 5."
           }
         },
         {
@@ -241,7 +241,7 @@ require_once __DIR__ . '/../includes/header.php';
 <li>Wipe motors and decks down instead of hosing them; never pressure-wash motor housings, connectors or controllers.</li>
 <li>Check the recovery-tank float and filters every shift.</li>
 <li>Route cables with drip loops and keep connectors above the splash zone.</li>
-<li>Match the IP code to where each motor actually sits. Our <a href="/products-pmdc-motors/">PMDC motors</a> are IP20&ndash;IP44 as standard (IP54 optional on the A60 series), while our BLDC motors are available from IP54 to IP67 for wetter positions.</li>
+<li>Match the IP code to where each motor actually sits. Our <a href="/products-pmdc-motors/">PMDC motors</a> are IP20&ndash;IP44 as standard (IP54 optional on the A60 series), so motors in wetter positions need a higher-rated enclosure or shielding from spray.</li>
 </ul>
 
 <h3>2. Brush-Deck Overload From Excessive Pressure</h3>
@@ -338,7 +338,7 @@ Every 1 % of gradient adds roughly 1 % of the machine's weight to the traction f
 <li><strong>Before the monsoon and before long storage:</strong> megger each motor at 500 V with the controller disconnected and trend the result; check bearings and seals; dry and store the machine in a ventilated area.</li>
 </ul>
 
-<p>For OEMs, the biggest design levers are IP ratings chosen for the real cleaning method, a pressure ceiling on the brush deck, a transaxle and brake sized for the site's steepest ramp, and brushless drives where hours are high. Our <a href="/products-bldc-motors/">BLDC motors</a> eliminate brush wear, use sealed bearings rated for 20,000+ hours and run from 12&ndash;96 V battery systems with matched drivers &ndash; a strong fit for high-hour auxiliary and drive duties. Our comparison of <a href="/blog/brushed-vs-brushless-motor-maintenance-comparison/">brushed vs brushless maintenance</a> sets out where the change pays back.</p>
+<p>For OEMs, the biggest design levers are IP ratings chosen for the real cleaning method, a pressure ceiling on the brush deck, a transaxle and brake sized for the site's steepest ramp, and brushless drives where hours are high. A BLDC motor has no brushes to wear, so its service life is set mainly by its bearings, which suits high-hour auxiliary and drive duties. Our comparison of <a href="/blog/brushed-vs-brushless-motor-maintenance-comparison/">brushed vs brushless maintenance</a> sets out where the change pays back.</p>
 
 <div style="background: #e8f4f8; border: 1px solid #bee5eb; padding: 15px; border-radius: 6px; margin: 20px 0;">
 <strong>Design Guidance:</strong><br/>
@@ -356,7 +356,7 @@ Log brush-motor current, traction current and pack voltage on the machine contro
 <p>Not around the motors, connectors or controller. An IP code ending in 4 covers splashing water and one ending in 5 covers low-pressure jets; a pressure washer at close range goes well beyond either test. A hot motor drenched in cold water also draws moisture past its seals as the internal air contracts. Wipe motor areas down and rinse only the tanks and squeegee.</p>
 
 <h3>Q3. What IP rating should a cleaning machine motor have?</h3>
-<p>Match it to where the motor sits and how the machine is cleaned. Motors inside a closed body that only see occasional splash can work at IP44, provided nobody hoses them. Motors near the floor, at the squeegee or under the deck need higher water protection, and sweepers benefit from a dust-protected first digit of 5. Our <a href="/products-bldc-motors/">BLDC motors</a> are available up to IP67.</p>
+<p>Match it to where the motor sits and how the machine is cleaned. Motors inside a closed body that only see occasional splash can work at IP44, provided nobody hoses them. Motors near the floor, at the squeegee or under the deck need higher water protection, and sweepers benefit from a dust-protected first digit of 5.</p>
 
 <h3>Q4. Why does my scrubber&#x27;s brush motor keep overheating?</h3>
 <p>Usually because deck pressure is set too high for the pad and floor. Brush torque is proportional to down-force, so raising the force from 450 N to 700 N lifts torque and current by about 56 % and copper loss by about 2.4 times. Aggressive grit brushes, rough tiles, worn pad drivers and debris wound round the hub add further load. Set a pressure ceiling and check brush-motor current.</p>
@@ -379,7 +379,7 @@ Log brush-motor current, traction current and pack voltage on the machine contro
 <div class="wp-block-columns are-vertically-aligned-center mr-top" style="background: #f8f9fa; border: 1px solid #dee2e6; border-radius: 8px; padding: 25px; margin: 30px 0;">
 <div class="wp-block-column is-vertically-aligned-center" style="flex-basis:66.66%">
 <h3 class="has-text-align-center" style="margin-top: 0;"><strong>Are Motor Failures Taking Your Cleaning Fleet Off the Floor?</strong></h3>
-<p style="margin-bottom: 0;">Globe Scott Motors has manufactured motors in India since 1985 and today builds PMDC motors, transaxles and BLDC motors. Share your machine mass, ramp gradients, battery voltage, cleaning method and daily operating hours, and our engineers will recommend sealing, transaxle sizing and motor technology to match your duty.</p>
+<p style="margin-bottom: 0;">Globe Scott Motors has manufactured motors in India since 1985 and today builds brushed PMDC motors, geared motors and transaxles; we do not manufacture BLDC motors. Share your machine mass, ramp gradients, battery voltage, cleaning method and daily operating hours, and our engineers will recommend sealing, transaxle sizing and motor technology to match your duty.</p>
 </div>
 <div class="wp-block-column is-vertically-aligned-center text-center" style="flex-basis:33.33%">
 <div class="wp-block-buttons">
@@ -442,7 +442,6 @@ Log brush-motor current, traction current and pack voltage on the machine contro
 <h3 class="widget-title">Engineered Motor Solutions</h3>
 <ul>
 <li><a href="/products-pmdc-motors/">PMDC Motors (15W &ndash; 1500W)</a></li>
-<li><a href="/products-bldc-motors/">Brushless DC (BLDC) Motors</a></li>
 <li><a href="/products-geared-motors/">Industrial Geared Motors</a></li>
 <li><a href="/products-pmdc-geared-motors/">PMDC Geared Motors</a></li>
 <li><a href="/products-pmdc-transaxle/">PMDC Transaxles</a></li>

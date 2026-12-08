@@ -133,10 +133,10 @@ $extra_head_content = <<<'GSMJSONLD'
         },
         {
           "@type": "Question",
-          "name": "Do you supply both brushed and brushless motors?",
+          "name": "What motors does Globe Scott Motors supply?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes. Globe Scott Motors manufactures both permanent magnet brushed DC motors from 25 W to 3000 W and brushless DC motors to customer specification, at the same plant in Killa Pardi, Gujarat."
+            "text": "Globe Scott Motors manufactures permanent magnet brushed DC motors, PMDC geared motors, industrial geared motors and PMDC transaxles to customer specification at our plant in Killa Pardi, Gujarat."
           }
         }
       ]
@@ -231,7 +231,7 @@ require_once __DIR__ . '/../includes/header.php';
 <li><strong>Repair is often replacement.</strong> A brush set is a consumable. A failed inverter is usually a module swap.</li>
 </ul>
 
-<p>Our <a href="/products-bldc-motors/">BLDC motor range</a> and the background piece on <a href="/what-is-bldc-motor/">what a BLDC motor is</a> cover the construction in more detail.</p>
+<p>Our <a href="/blog/pmdc-motor-vs-bldc-motor-comparison/">PMDC motor vs BLDC motor comparison</a> covers the construction in more detail.</p>
 
 <h2>A Five-Year Maintenance Comparison</h2>
 
@@ -310,8 +310,8 @@ require_once __DIR__ . '/../includes/header.php';
 <h3>Q7. When is a brushed motor still the better choice?</h3>
 <p>When annual running hours are low, when the installation is easy to service, when the product has no control electronics to build on, or when high volumes make the controller cost significant across the build. Doors, barriers, intermittent actuators and cost-driven appliance drives all fit this pattern.</p>
 
-<h3>Q8. Do you supply both brushed and brushless motors?</h3>
-<p>Yes. Globe Scott Motors manufactures both permanent magnet brushed DC motors from 25 W to 3000 W and brushless DC motors to customer specification, at the same plant in Killa Pardi, Gujarat.</p>
+<h3>Q8. What motors does Globe Scott Motors supply?</h3>
+<p>Globe Scott Motors manufactures permanent magnet brushed DC motors, PMDC geared motors, industrial geared motors and PMDC transaxles to customer specification at our plant in Killa Pardi, Gujarat.</p>
 
 <hr/>
 
@@ -322,7 +322,7 @@ require_once __DIR__ . '/../includes/header.php';
 <div class="wp-block-columns are-vertically-aligned-center mr-top">
 <div class="wp-block-column is-vertically-aligned-center" style="flex-basis:66.66%">
 <h3 class="has-text-align-center"><strong>Reviewing maintenance cost across your motor fleet?</strong></h3>
-<p>Tell us your running hours and access constraints. We will advise where brushless pays back and where brushed still wins.</p>
+<p>Globe Scott Motors makes brushed PMDC and geared motors; we do not manufacture BLDC motors. Tell us your running hours and access constraints, and we will advise where brushless pays back and where brushed still wins.</p>
 </div>
 <div class="wp-block-column is-vertically-aligned-center" style="flex-basis:33.33%">
 <div class="wp-block-buttons">
@@ -383,7 +383,6 @@ require_once __DIR__ . '/../includes/header.php';
 <h3 class="widget-title">Explore Our Motors</h3>
 <ul>
 <li><a href="/products-pmdc-motors/">PMDC Motors (25W&ndash;3000W)</a></li>
-<li><a href="/products-bldc-motors/">BLDC Motors</a></li>
 <li><a href="/products-geared-motors/">Geared Motors</a></li>
 <li><a href="/products-pmdc-geared-motors/">PMDC Geared Motors</a></li>
 <li><a href="/products-pmdc-transaxle/">PMDC Transaxles</a></li>

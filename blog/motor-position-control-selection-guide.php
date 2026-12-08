@@ -185,7 +185,7 @@ require_once __DIR__ . '/../includes/header.php';
 <div class="blog-details-content">
 <article class="post-2440 post type-post status-publish format-standard has-post-thumbnail hentry category-motors category-engineering tag-position-control tag-encoder-resolution tag-bldc-servo-motors tag-gear-backlash tag-motor-selection tag-globe-scott-motors" id="post-2440">
 
-<img alt="Motor position control selection for a precision axis using a BLDC servo motor with encoder feedback and gearhead" class="img-fluid full-thumb-img" src="/wp-content/uploads/2026/10/motor-position-control-selection-guide.jpg" width="1200" height="675" loading="eager" fetchpriority="high"/>
+<img alt="Motor position control selection for a precision axis using a servo motor with encoder feedback and gearhead" class="img-fluid full-thumb-img" src="/wp-content/uploads/2026/10/motor-position-control-selection-guide.jpg" width="1200" height="675" loading="eager" fetchpriority="high"/>
 
 <div class="blog-meta-info mb-15">
 <ul>
@@ -197,7 +197,7 @@ require_once __DIR__ . '/../includes/header.php';
 
 <div class="blog-inner-blog">
 
-<p>When a machine must stop a carriage, valve, arm or table at the same point every cycle, the motor is only one link in a chain that also includes the feedback device, the gearing, the controller and the structure. Sound <strong>motor position control selection</strong> starts by stating what "precise" means as a number at the load, then chooses the technology, feedback and mechanics that can deliver it. Globe Scott builds <a href="/products-bldc-motors/">BLDC motors with Hall sensors and optional encoders</a> and encoder-ready <a href="/products-pmdc-motors/">PMDC motors</a> with optional fail-safe brakes, so both closed-loop routes are covered here.</p>
+<p>When a machine must stop a carriage, valve, arm or table at the same point every cycle, the motor is only one link in a chain that also includes the feedback device, the gearing, the controller and the structure. Sound <strong>motor position control selection</strong> starts by stating what "precise" means as a number at the load, then chooses the technology, feedback and mechanics that can deliver it. Globe Scott builds encoder-ready <a href="/products-pmdc-motors/">PMDC motors</a> with optional fail-safe brakes, and this guide covers both closed-loop routes, a PMDC motor with an encoder and a BLDC servo.</p>
 
 <p>This guide separates resolution, accuracy and repeatability, compares steppers with closed-loop DC and BLDC servos, works through the encoder and backlash arithmetic, and ends with a worked linear-axis example. Holding a steady speed is a different problem, covered in our guide to <a href="/blog/dc-motor-speed-fluctuation-solutions/">DC motor speed fluctuation</a>.</p>
 
@@ -231,7 +231,7 @@ require_once __DIR__ . '/../includes/header.php';
 
 <h3>BLDC Servo With Hall Sensors and Encoder</h3>
 
-<p>A BLDC motor under sinusoidal field-oriented control (FOC) with encoder feedback is the closest match to an industrial servo: no brushes, smooth low-speed torque and high peak torque for fast moves. The G-BLDC 57/80 series spans 30–400 W and 0.10–1.30 Nm continuous with up to 3.8 Nm peak, in NEMA 23/34 or IEC B14 mounting, and matched drivers accept 0–5 V analogue, PWM, RS-485 Modbus or CAN commands. Our <a href="/blog/how-to-select-bldc-motor-industrial-applications/">BLDC motor selection guide</a> covers sizing and driver choice.</p>
+<p>A BLDC motor under sinusoidal field-oriented control (FOC) with encoder feedback is the closest match to an industrial servo: no brushes, smooth low-speed torque and high peak torque for fast moves. Servo drivers for these motors commonly accept 0–5 V analogue, PWM, RS-485 Modbus or CAN commands.</p>
 
 <h3>Simple Point-to-Point Control</h3>
 
@@ -325,7 +325,7 @@ If the axis repeats well when approaching from one side but not from the other, 
 
 <h3>Holding Position With Power Off</h3>
 
-<p>A servo holds position actively, dithering within a count or two while drawing current. Vertical axes, and any axis that must not move on power loss or E-stop, need a fail-safe brake: our PMDC motors offer an electromagnetic fail-safe brake and our BLDC motors a spring-applied brake. Use the brake to hold, not to stop, so lining wear stays negligible, a point developed in our guide to motors for <a href="/blog/motor-for-frequent-start-stop-applications/">frequent start-stop applications</a>. A self-locking worm gear resists back-driving but can creep under vibration and is no substitute for a safety brake.</p>
+<p>A servo holds position actively, dithering within a count or two while drawing current. Vertical axes, and any axis that must not move on power loss or E-stop, need a fail-safe brake, such as the electromagnetic fail-safe brake offered on our PMDC motors. Use the brake to hold, not to stop, so lining wear stays negligible, a point developed in our guide to motors for <a href="/blog/motor-for-frequent-start-stop-applications/">frequent start-stop applications</a>. A self-locking worm gear resists back-driving but can creep under vibration and is no substitute for a safety brake.</p>
 
 <hr/>
 
@@ -337,7 +337,7 @@ If the axis repeats well when approaching from one side but not from the other, 
 <li><strong>Resolution:</strong> a 1,000 PPR encoder gives \( \Delta x = 10/(1000 \times 4) = 0.0025\,\mathrm{mm} \) per count, eight times finer than the tolerance. A 250 PPR encoder gives 0.01 mm, only twice as fine, which is too coarse.</li>
 <li><strong>Speed:</strong> a triangular profile peaks at twice the average speed, \( 2 \times 300/1.5 = 400\,\mathrm{mm/s} \), or 40 rev/s (2,400 rpm), within a 3,000 rpm rated motor.</li>
 <li><strong>Inertia:</strong> carriage \( 8 \times (0.010/2\pi)^2 = 2.03 \times 10^{-5}\,\mathrm{kg\cdot m^2} \); steel screw about \( 2.02 \times 10^{-5}\,\mathrm{kg\cdot m^2} \); total 4.05 × 10<sup>−5</sup> kg·m². With an assumed rotor inertia of 1.2 × 10<sup>−5</sup> kg·m² (use the real data-sheet value), the ratio is about 3.4:1.</li>
-<li><strong>Torque:</strong> reaching 400 mm/s in 0.75 s gives \( \alpha = 0.533 \times 2\pi/0.010 \approx 335\,\mathrm{rad/s^2} \), so \( T_{acc} = 5.25 \times 10^{-5} \times 335 \approx 0.018\,\mathrm{Nm} \). The pressing force needs \( T = FL/(2\pi\eta) = 40 \times 0.010/(2\pi \times 0.9) \approx 0.071\,\mathrm{Nm} \). Both sit below the 0.10 Nm continuous rating at the bottom of the G-BLDC range, so resolution, inertia and speed drive this choice, not torque.</li>
+<li><strong>Torque:</strong> reaching 400 mm/s in 0.75 s gives \( \alpha = 0.533 \times 2\pi/0.010 \approx 335\,\mathrm{rad/s^2} \), so \( T_{acc} = 5.25 \times 10^{-5} \times 335 \approx 0.018\,\mathrm{Nm} \). The pressing force needs \( T = FL/(2\pi\eta) = 40 \times 0.010/(2\pi \times 0.9) \approx 0.071\,\mathrm{Nm} \). Both are small torques for a servo motor, so resolution, inertia and speed drive this choice, not torque.</li>
 </ol>
 
 <div class="table-responsive">
@@ -357,7 +357,7 @@ If the axis repeats well when approaching from one side but not from the other, 
 </table>
 </div>
 
-<p>Repeatability of about ±0.0075 mm comfortably meets ±0.02 mm, but absolute accuracy is dominated by lead error and thermal growth, which no motor or encoder can correct. The specification is therefore a 57-frame G-BLDC motor with encoder feedback of at least 1,000 PPR, a sinusoidal FOC drive, a preloaded ball nut, and a spring-applied brake if the axis were vertical.</p>
+<p>Repeatability of about ±0.0075 mm comfortably meets ±0.02 mm, but absolute accuracy is dominated by lead error and thermal growth, which no motor or encoder can correct. The specification is therefore a small BLDC servo motor with encoder feedback of at least 1,000 PPR, a sinusoidal FOC drive, a preloaded ball nut, and a spring-applied brake if the axis were vertical.</p>
 
 <hr/>
 
@@ -376,7 +376,7 @@ If the axis repeats well when approaching from one side but not from the other, 
 <p>Backlash causes lost motion every time torque reverses, and its linear effect grows with radius. Just 1.5° of output backlash on a 200 mm arm is about 5.2 mm at the tip, far more than a motor encoder's resolution. Approaching the target from the same direction, or biasing the load with gravity or a spring, removes most of its effect on repeatability; otherwise use low-backlash gearing or output-side feedback.</p>
 
 <h3>Q5. Can a BLDC motor be used as a servo motor?</h3>
-<p>Yes. A <a href="/products-bldc-motors/">BLDC motor</a> driven by a sinusoidal field-oriented controller with encoder feedback behaves as a servo, with smooth low-speed torque and no brushes to wear. Hall sensors alone give only six states per electrical revolution, enough for commutation and coarse positioning through a gearbox but not for fine work. For precise axes, specify an encoder and a controller that closes the position loop.</p>
+<p>Yes. A BLDC motor driven by a sinusoidal field-oriented controller with encoder feedback behaves as a servo, with smooth low-speed torque and no brushes to wear. Hall sensors alone give only six states per electrical revolution, enough for commutation and coarse positioning through a gearbox but not for fine work. For precise axes, specify an encoder and a controller that closes the position loop.</p>
 
 <h3>Q6. Do I need a brake on a positioning motor?</h3>
 <p>You need one wherever the axis must not move with the power off: vertical axes, axes holding a process force, and machines where an E-stop must leave the load secured. A fail-safe brake engages when its coil is de-energised. Use it to hold position after the controller has stopped the motor, not as the main stopping device, and never treat a self-locking worm gear as a safety brake.</p>
@@ -385,14 +385,14 @@ If the axis repeats well when approaching from one side but not from the other, 
 
 <h2>Conclusion and Engineering Next Steps</h2>
 
-<p>Precise positioning is a system property. Define the requirement at the load, compute resolution at the output, budget honestly for backlash, compliance and thermal growth, keep the inertia ratio sensible, and decide how the axis holds with power off. The motor choice then follows, and in most industrial axes it comes down to a geared PMDC motor with an encoder or a BLDC servo, as compared in our <a href="/blog/pmdc-vs-bldc-motor-application-fit-guide/">PMDC vs BLDC application fit guide</a>.</p>
+<p>Precise positioning is a system property. Define the requirement at the load, compute resolution at the output, budget honestly for backlash, compliance and thermal growth, keep the inertia ratio sensible, and decide how the axis holds with power off. The motor choice then follows, and in most industrial axes it comes down to a geared PMDC motor with an encoder or a BLDC servo, as compared in our <a href="/blog/pmdc-vs-bldc-motor-application-fit-guide/">PMDC vs BLDC application fit guide</a>. Globe Scott Motors makes brushed PMDC and geared motors; we do not manufacture BLDC motors.</p>
 
 <p>To turn your positioning requirement into a motor, feedback and brake specification, <a href="/contact-us/">send your stroke, tolerance, move profile and load data to our engineers</a>.</p>
 
 <div class="wp-block-columns are-vertically-aligned-center mr-top" style="background: #f8f9fa; border: 1px solid #dee2e6; border-radius: 8px; padding: 25px; margin: 30px 0;">
 <div class="wp-block-column is-vertically-aligned-center" style="flex-basis:66.66%">
 <h3 class="has-text-align-center" style="margin-top: 0;"><strong>Need a Motor That Hits the Same Position Every Cycle?</strong></h3>
-<p style="margin-bottom: 0;">Send Globe Scott&#x27;s engineers your stroke or angle, positioning tolerance, move profile, load and orientation. We will help you choose between a geared PMDC motor with encoder and a BLDC servo, and specify feedback, gearing and a fail-safe brake that suit your machine.</p>
+<p style="margin-bottom: 0;">Send Globe Scott&#x27;s engineers your stroke or angle, positioning tolerance, move profile, load and orientation. We will check whether a geared PMDC motor with an encoder suits the axis, and specify feedback, gearing and a fail-safe brake for your machine.</p>
 </div>
 <div class="wp-block-column is-vertically-aligned-center text-center" style="flex-basis:33.33%">
 <div class="wp-block-buttons">
@@ -444,7 +444,6 @@ If the axis repeats well when approaching from one side but not from the other, 
 <div class="widget mb-40 widget_recent_entries">
 <h3 class="widget-title">Related Technical Guides</h3>
 <ul>
-<li><a href="/blog/how-to-select-bldc-motor-industrial-applications/">How to Select a BLDC Motor for Industrial Use</a></li>
 <li><a href="/blog/dc-motor-speed-fluctuation-solutions/">How to Solve Speed Fluctuations in Machinery</a></li>
 <li><a href="/blog/compact-dc-motor-selection-limited-space/">Choosing a DC Motor When Space Is Limited</a></li>
 <li><a href="/blog/motor-for-frequent-start-stop-applications/">Motors for Frequent Start-Stop Applications</a></li>
@@ -455,7 +454,6 @@ If the axis repeats well when approaching from one side but not from the other, 
 <h3 class="widget-title">Engineered Motor Solutions</h3>
 <ul>
 <li><a href="/products-pmdc-motors/">PMDC Motors (15W &ndash; 1500W)</a></li>
-<li><a href="/products-bldc-motors/">Brushless DC (BLDC) Motors</a></li>
 <li><a href="/products-geared-motors/">Industrial Geared Motors</a></li>
 <li><a href="/products-pmdc-geared-motors/">PMDC Geared Motors</a></li>
 <li><a href="/products-pmdc-transaxle/">PMDC Transaxles</a></li>

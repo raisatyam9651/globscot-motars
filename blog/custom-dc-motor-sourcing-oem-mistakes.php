@@ -199,7 +199,7 @@ require_once __DIR__ . '/../includes/header.php';
 
 <p>For an OEM, the purchase order for a custom motor is where the risk starts, not where it ends. The most expensive mistakes in <strong>custom DC motor sourcing</strong> seldom show up in the quotation comparison. They surface months later as line rejects, warranty claims, a magnet grade that quietly changed between batches, or a drawing the OEM discovers it does not own.</p>
 
-<p>The decisions are the same whether you are buying a <a href="/products-pmdc-motors/">PMDC motor</a> for a mains-fed machine, a <a href="/products-pmdc-geared-motors/">PMDC geared motor</a> for a trolley, or a <a href="/products-bldc-motors/">BLDC motor</a> with its matched driver. This guide works through the mistakes procurement and engineering teams make most often, with a total-cost example in ₹, an incoming-inspection calculation and a supplier evaluation scorecard you can adapt.</p>
+<p>The decisions are the same whether you are buying a <a href="/products-pmdc-motors/">PMDC motor</a> for a mains-fed machine, a <a href="/products-pmdc-geared-motors/">PMDC geared motor</a> for a trolley, or a BLDC motor with its matched driver. This guide works through the mistakes procurement and engineering teams make most often, with a total-cost example in ₹, an incoming-inspection calculation and a supplier evaluation scorecard you can adapt.</p>
 
 <div class="alert alert-info gsm-quick-summary" style="background-color: #f0f7fd; border-left: 4px solid #0056b3; padding: 15px; margin: 25px 0;">
 <strong>Quick Summary:</strong> The costliest custom DC motor sourcing mistakes appear after the sample is approved. Avoid them by:
@@ -398,7 +398,7 @@ Fix the weights before quotations arrive, so that price cannot reshape them afte
 
 <p>Successful custom DC motor sourcing treats the purchase order as the start of a supply relationship. Compare suppliers on total cost of ownership, approve samples against written criteria and a golden sample, verify how consistency is tested, and put change notification, warranty, failure analysis, drawing ownership, packaging and lifecycle terms in writing before series supply begins.</p>
 
-<p>If you are evaluating suppliers for a new OEM programme, <a href="/contact-us/">share your specification, volumes and acceptance criteria with our engineering team</a>. Globe Scott Motors, founded in 1985, manufactures PMDC, geared and BLDC motors at its ISO 9001:2015 certified plant at Killa Pardi, Gujarat, and our engineers can review your acceptance criteria against our standard test sequence.</p>
+<p>If you are evaluating suppliers for a new OEM programme, <a href="/contact-us/">share your specification, volumes and acceptance criteria with our engineering team</a>. Globe Scott Motors, founded in 1985, manufactures PMDC and geared motors at its ISO 9001:2015 certified plant at Killa Pardi, Gujarat, and our engineers can review your acceptance criteria against our standard test sequence.</p>
 
 <div class="wp-block-columns are-vertically-aligned-center mr-top" style="background: #f8f9fa; border: 1px solid #dee2e6; border-radius: 8px; padding: 25px; margin: 30px 0;">
 <div class="wp-block-column is-vertically-aligned-center" style="flex-basis:66.66%">
@@ -466,7 +466,6 @@ Fix the weights before quotations arrive, so that price cannot reshape them afte
 <h3 class="widget-title">Engineered Motor Solutions</h3>
 <ul>
 <li><a href="/products-pmdc-motors/">PMDC Motors (15W &ndash; 1500W)</a></li>
-<li><a href="/products-bldc-motors/">Brushless DC (BLDC) Motors</a></li>
 <li><a href="/products-geared-motors/">Industrial Geared Motors</a></li>
 <li><a href="/products-pmdc-geared-motors/">PMDC Geared Motors</a></li>
 <li><a href="/products-pmdc-transaxle/">PMDC Transaxles</a></li>

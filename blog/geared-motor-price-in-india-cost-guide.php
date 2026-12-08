@@ -450,8 +450,8 @@ Price the output torque, not the motor wattage. Two 200 W geared motors at 9:1 a
 </div>
 <div class="col-md-6">
 <div class="post-next">
-<a class="single-post-nav" href="/blog/bldc-motor-price-in-india-cost-factors/">
-<h4 class="post-title">BLDC Motor Price in India: What a 250W to 3kW Motor Costs and Why</h4>
+<a class="single-post-nav" href="/blog/dc-motor-hsn-code-gst-rate/">
+<h4 class="post-title">DC Motor HSN Code and GST Rate: 8501, Geared Motors and Controllers Explained</h4>
 <h3 class="post-nav-title icon-right"><i class="fa fa-long-arrow-right"></i> Next Post</h3>
 </a>
 </div>
@@ -475,7 +475,6 @@ Price the output torque, not the motor wattage. Two 200 W geared motors at 9:1 a
 <h3 class="widget-title">Related Technical Guides</h3>
 <ul>
 <li><a href="/blog/dc-motor-hsn-code-gst-rate/">DC Motor HSN Code and GST Rate</a></li>
-<li><a href="/blog/bldc-motor-price-in-india-cost-factors/">BLDC Motor Price in India</a></li>
 <li><a href="/blog/worm-gear-motor-working-efficiency-selection/">Worm Gear Motor: Efficiency &amp; Self-Locking</a></li>
 <li><a href="/blog/custom-motor-specification-checklist-first-call/">Custom Motor Specification Checklist</a></li>
 <li><a href="/blog/motor-manufacturing-lead-times-explained/">Motor Manufacturing Lead Times Explained</a></li>
@@ -485,7 +484,6 @@ Price the output torque, not the motor wattage. Two 200 W geared motors at 9:1 a
 <h3 class="widget-title">Engineered Motor Solutions</h3>
 <ul>
 <li><a href="/products-pmdc-motors/">PMDC Motors (15W &ndash; 1500W)</a></li>
-<li><a href="/products-bldc-motors/">Brushless DC (BLDC) Motors</a></li>
 <li><a href="/products-geared-motors/">Industrial Geared Motors</a></li>
 <li><a href="/products-pmdc-geared-motors/">PMDC Geared Motors</a></li>
 <li><a href="/products-pmdc-transaxle/">PMDC Transaxles</a></li>

@@ -3,6 +3,16 @@
     RewriteEngine On
     RewriteBase /
 
+    # --- Removed BLDC content ---------------------------------------------
+    # Globe Scott does not make BLDC motors; these URLs go to the home page.
+    # Kept above blog routing so /blog/<slug>/ is redirected, not 404'd.
+    RewriteRule ^products-bldc-motors(/|\.php)?$ / [R=301,L]
+    RewriteRule ^blog/(bldc-motor-price-in-india-cost-factors|bldc-motor-manufacturer-in-india-guide|e-rickshaw-motor-bldc-1000w-1200w-guide|how-to-select-bldc-motor-industrial-applications|bldc-motor-lifespan-how-long-do-they-last|hall-sensor-vs-sensorless-bldc-motor|bldc-vs-induction-motor-efficiency-cost)(/|\.php)?$ / [R=301,L]
+    RewriteRule ^(what-is-bldc-motor|advantages-of-using-bldc-motor-for-micro-and-macro-applications)(/|\.php)?$ / [R=301,L]
+    # Broken root duplicate of the PMDC article
+    RewriteRule ^what-is-pmdc-motor(/|\.php)?$ /blog/what-is-pmdc-motor/ [R=301,L]
+
+
     # --- Blog post routing -------------------------------------------------
     # /blog/<slug>/ and /blog/<slug> are served from /blog/<slug>.php
     #

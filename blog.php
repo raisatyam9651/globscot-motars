@@ -1,7 +1,7 @@
 <?php
 $current_page = 'blog';
-$page_title = 'DC & BLDC Motor Blog & Resources | Globe Scott Motors';
-$meta_description = 'Articles and guides on DC motors, BLDC motors, geared motors and maintenance from Globe Scott Motors — a manufacturer of industrial motors in India since 1985.';
+$page_title = 'DC & Geared Motor Blog & Resources | Globe Scott Motors';
+$meta_description = 'Articles and guides on DC motors, geared motors and maintenance from Globe Scott Motors — a manufacturer of industrial motors in India since 1985.';
 $body_class = 'blog wpb-js-composer js-comp-ver-6.1 vc_responsive';
 
 require_once __DIR__ . '/includes/header.php';
@@ -52,10 +52,10 @@ require_once __DIR__ . '/includes/header.php';
 <div class="author">
                   by GLOBE SCOTT MOTORS </div>
 </div>
-<h4><a href="/what-is-pmdc-motor/">What Is a PMDC Motor? Working, Advantages, Applications & Selection Guide</a></h4>
+<h4><a href="/blog/what-is-pmdc-motor/">What Is a PMDC Motor? Working, Advantages, Applications & Selection Guide</a></h4>
 <p>Permanent Magnet Direct Current (PMDC) motors are a cornerstone of modern motion-control systems. Learn how PMDC motors work, Lorentz force physics, key advantages, industrial applications, FAQs, and a step-by-step selection guide…</p>
 <div class="entry-meta-footer">
-<a class="read-more" href="/what-is-pmdc-motor/">Continue Reading</a>
+<a class="read-more" href="/blog/what-is-pmdc-motor/">Continue Reading</a>
 </div>
 </div>
 </div>
@@ -75,44 +75,6 @@ require_once __DIR__ . '/includes/header.php';
 <p>Indian Railways: More than 200,000 on the Indian Rail Tracks400V AC successfully supplied more than 1000 motorsIP67 production and testing stage The Client For the last few years Globe Scott Motors has been successfully manufacturing…</p>
 <div class="entry-meta-footer">
 <a class="read-more" href="case-study/">Continue Reading</a>
-</div>
-</div>
-</div>
-</article>
-</div>
-<div class="col-lg-12">
-<article class="post-2332 post type-post status-publish format-standard has-post-thumbnail hentry category-bldcmotor category-dcmotors category-motors tag-bldc-motor tag-brushless-motor tag-dc-motors tag-motors" id="post-2332">
-<div class="blog-wrap mb-30">
-<div class="blog-thumb">
-<img alt="ADVANTAGES OF USING BLDC MOTOR FOR MICRO AND MACRO APPLICATIONS" class="img-fluid wp-post-image" height="550" loading="lazy" sizes="(max-width: 750px) 100vw, 750px" src="wp-content/uploads/2020/02/blog-image-min.png" srcset="wp-content/uploads/2020/02/blog-image-min.png 750w, wp-content/uploads/2020/02/blog-image-min-300x220.png 300w, wp-content/uploads/2020/02/blog-image-min-80x59.png 80w" width="750"/> </div>
-<div class="blog-content">
-<div class="entry-meta">
-<div class="author">
-                  by GLOB SCOTT MOTORS </div>
-</div>
-<h4><a href="advantages-of-using-bldc-motor-for-micro-and-macro-applications/">Advantages of using bldc motor for micro and macro applications.</a></h4>
-<p>Background:         The industrial revolution was transition from induction motor to the new concept for constant and variable speed application to obtain maximum efficiency over a wide speed range (cost-efficient). All the industries needed more efficient…</p>
-<div class="entry-meta-footer">
-<a class="read-more" href="advantages-of-using-bldc-motor-for-micro-and-macro-applications/">Continue Reading</a>
-</div>
-</div>
-</div>
-</article>
-</div>
-<div class="col-lg-12">
-<article class="post-2329 post type-post status-publish format-standard has-post-thumbnail hentry category-bldcmotor category-dcmotors category-motors tag-bldc-motor tag-brushless-motor tag-dc-motors tag-motors" id="post-2329">
-<div class="blog-wrap mb-30">
-<div class="blog-thumb">
-<img alt="WHAT IS BLDC MOTOR" class="img-fluid wp-post-image" height="550" loading="lazy" sizes="(max-width: 750px) 100vw, 750px" src="wp-content/uploads/2020/02/blog1-min-1.png" srcset="wp-content/uploads/2020/02/blog1-min-1.png 750w, wp-content/uploads/2020/02/blog1-min-1-300x220.png 300w, wp-content/uploads/2020/02/blog1-min-1-80x59.png 80w" width="750"/> </div>
-<div class="blog-content">
-<div class="entry-meta">
-<div class="author">
-                  by GLOB SCOTT MOTORS </div>
-</div>
-<h4><a href="what-is-bldc-motor/">What is bldc motor?</a></h4>
-<p>BLDC stands for Brushless DC motor. BLDC motor is a synchronous motor, which is electronically commutated (no physical commutator is required). The stator consists of three coils which are energized sequentially with the help of…</p>
-<div class="entry-meta-footer">
-<a class="read-more" href="what-is-bldc-motor/">Continue Reading</a>
 </div>
 </div>
 </div>
@@ -212,12 +174,6 @@ require_once __DIR__ . '/includes/header.php';
 <a href="case-study/">Case Study</a>
 </li>
 <li>
-<a href="advantages-of-using-bldc-motor-for-micro-and-macro-applications/">Advantages of using bldc motor for micro and macro applications.</a>
-</li>
-<li>
-<a href="what-is-bldc-motor/">What is bldc motor?</a>
-</li>
-<li>
 <a href="dc-motor-maintenance/">DC motor maintenance.</a>
 </li>
 <li>
@@ -235,22 +191,6 @@ require_once __DIR__ . '/includes/header.php';
 </div>
 <div class="rc-post-content">
 <h4><a href="case-study/">Case Study</a></h4>
-</div>
-</li>
-<li>
-<div class="rc-post-thumb">
-<a href="advantages-of-using-bldc-motor-for-micro-and-macro-applications/"><img alt="ADVANTAGES OF USING BLDC MOTOR FOR MICRO AND MACRO APPLICATIONS" class="attachment-rounding-thumb size-rounding-thumb wp-post-image" height="80" loading="lazy" src="wp-content/uploads/2020/02/blog-image-min-100x80.png" width="100"/></a>
-</div>
-<div class="rc-post-content">
-<h4><a href="advantages-of-using-bldc-motor-for-micro-and-macro-applications/">Advantages of using bldc motor for micro and macro applications.</a></h4>
-</div>
-</li>
-<li>
-<div class="rc-post-thumb">
-<a href="what-is-bldc-motor/"><img alt="WHAT IS BLDC MOTOR" class="attachment-rounding-thumb size-rounding-thumb wp-post-image" height="80" loading="lazy" src="wp-content/uploads/2020/02/blog1-min-1-100x80.png" width="100"/></a>
-</div>
-<div class="rc-post-content">
-<h4><a href="what-is-bldc-motor/">What is bldc motor?</a></h4>
 </div>
 </li>
 </ul>

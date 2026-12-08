@@ -199,7 +199,7 @@ require_once __DIR__ . '/../includes/header.php';
 
 <h2>1. High Starting Torque Without a Controller</h2>
 
-<p>In a permanent magnet DC motor the field is fixed by the magnets, so torque is directly proportional to armature current. Apply voltage and the motor pulls hard immediately, with no soft-start logic and no current-vector control. For conveyors that start under load, indexing drives, barriers and hydraulic power packs, that behaviour is the whole reason the motor was chosen. The underlying physics is covered in our overview of <a href="/what-is-pmdc-motor/">how a PMDC motor works</a>.</p>
+<p>In a permanent magnet DC motor the field is fixed by the magnets, so torque is directly proportional to armature current. Apply voltage and the motor pulls hard immediately, with no soft-start logic and no current-vector control. For conveyors that start under load, indexing drives, barriers and hydraulic power packs, that behaviour is the whole reason the motor was chosen. The underlying physics is covered in our overview of <a href="/blog/what-is-pmdc-motor/">how a PMDC motor works</a>.</p>
 
 <h2>2. Speed Control That Costs Almost Nothing</h2>
 
@@ -324,7 +324,6 @@ require_once __DIR__ . '/../includes/header.php';
 <h3 class="widget-title">Explore Our Motors</h3>
 <ul>
 <li><a href="/products-pmdc-motors/">PMDC Motors (25W&ndash;3000W)</a></li>
-<li><a href="/products-bldc-motors/">BLDC Motors</a></li>
 <li><a href="/products-geared-motors/">Geared Motors</a></li>
 <li><a href="/products-pmdc-geared-motors/">PMDC Geared Motors</a></li>
 <li><a href="/products-pmdc-transaxle/">PMDC Transaxles</a></li>

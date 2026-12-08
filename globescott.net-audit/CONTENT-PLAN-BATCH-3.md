@@ -2,6 +2,8 @@
 
 _Prepared 8 December 2026 for globescott.net. Publish date for the batch: 8 December 2026._
 
+> **Update, 8 December 2026:** Globe Scott Motors does not make BLDC motors. Posts 10, 11, 12, 14 and 27 (hall sensor vs sensorless, BLDC vs induction, BLDC lifespan, e-rickshaw BLDC motor and BLDC motor price) were deleted and 301-redirected to the home page, and the remaining posts no longer present BLDC as a Globe Scott product. Don't plan BLDC buyer-intent topics.
+
 ## How the keywords were chosen
 
 - **Demand validation:** every primary keyword appears in **Google Autocomplete for India** (`gl=in`). Autocomplete only suggests queries that real users type at meaningful volume, so each topic has proven search demand. About 60 seed terms were expanded with a–w suffixes, giving roughly 4,500 real queries to mine.

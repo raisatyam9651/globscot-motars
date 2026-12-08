@@ -138,7 +138,7 @@ require_once __DIR__ . '/../includes/header.php';
 <li><strong>Enclosure Protection:</strong> Custom IP65/IP67 seals, O-rings, and potted junction boxes for outdoor washdown machinery. See <a href="/applications/">industrial and automotive motor applications</a> for real-world setups.</li>
 </ul>
 
-<p>For maintenance procedures on custom brushed motors, refer to our <a href="/dc-motor-maintenance/">DC motor maintenance and brush inspection guide</a>. For a core overview of PMDC principles, read our foundational guide on <a href="/blog/what-is-pmdc-motor/">what is a PMDC motor and its working principle</a> or compare brushed drives with our <a href="/products-bldc-motors/">brushless DC (BLDC) motor series</a>.</p>
+<p>For maintenance procedures on custom brushed motors, refer to our <a href="/dc-motor-maintenance/">DC motor maintenance and brush inspection guide</a>. For a core overview of PMDC principles, read our foundational guide on <a href="/blog/what-is-pmdc-motor/">what is a PMDC motor and its working principle</a>.</p>
 
 <hr/>
 
@@ -196,8 +196,8 @@ require_once __DIR__ . '/../includes/header.php';
 <div class="row no-gutters">
 <div class="col-md-6">
 <div class="post-previous">
-<a class="single-post-nav" href="/blog/bldc-motor-manufacturer-in-india-guide/">
-<h4 class="post-title">BLDC Motor Manufacturer in India Guide</h4>
+<a class="single-post-nav" href="/blog/bldc-motor-vs-pmdc-motor-efficiency-cost-maintenance/">
+<h4 class="post-title">BLDC vs PMDC Efficiency Comparison</h4>
 <h3 class="post-nav-title icon-left"><i class="fa fa-long-arrow-left"></i> Previous Post</h3>
 </a>
 </div>

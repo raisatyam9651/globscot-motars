@@ -1,7 +1,7 @@
 <?php
 $current_page = 'applications';
-$page_title = 'Industrial & OEM Motor Applications | PMDC & BLDC Motors India | Globe Scott Motors';
-$meta_description = 'Discover industrial motor applications from Globe Scott Motors — a premier PMDC & BLDC motor manufacturer in India supplying automotive, railway, medical & pump drives.';
+$page_title = 'Industrial & OEM Motor Applications | PMDC & Geared Motors India | Globe Scott Motors';
+$meta_description = 'Discover industrial motor applications from Globe Scott Motors — a premier PMDC motor manufacturer in India supplying automotive, railway, medical & pump drives.';
 $body_class = 'page-template page-template-page-template page-template-blank-page-sidebar page-template-page-templateblank-page-sidebar-php page page-id-2878 wpb-js-composer js-comp-ver-6.1 vc_responsive';
 $extra_head_content = <<<'EOD'
 <style data-type="vc_shortcodes-custom-css">.vc_custom_1581656403275{margin-top: 90px !important;}.vc_custom_1581656403275{margin-top: 90px !important;}.vc_custom_1581657796666{margin-top: 90px !important;margin-bottom: 90px !important;}.vc_custom_1581657796666{margin-top: 90px !important;margin-bottom: 90px !important;}</style>

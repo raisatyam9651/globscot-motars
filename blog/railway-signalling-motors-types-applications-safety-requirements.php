@@ -104,7 +104,7 @@ require_once __DIR__ . '/../includes/header.php';
 <li><strong>High Surge & Vibration Resistance:</strong> Trackside installations endure constant shock waves from passing heavy freight trains. Reinforced end-bells and heavy-duty ball bearings are mandatory. For maintenance guidelines, review our <a href="/dc-motor-maintenance/">DC motor maintenance and brush inspection guide</a>.</li>
 </ul>
 
-<p>For more on basic motor fundamentals, see our guide on <a href="/benefits-of-using-dc-motors/">key benefits of using DC motors</a> or read our detailed overview of <a href="/blog/what-is-pmdc-motor/">what is a PMDC motor and its selection guide</a>. For brushless alternatives, browse our <a href="/products-bldc-motors/">BLDC Motor Manufacturer in India</a> page.</p>
+<p>For more on basic motor fundamentals, see our guide on <a href="/benefits-of-using-dc-motors/">key benefits of using DC motors</a> or read our detailed overview of <a href="/blog/what-is-pmdc-motor/">what is a PMDC motor and its selection guide</a>.</p>
 
 <hr/>
 

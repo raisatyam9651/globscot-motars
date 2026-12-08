@@ -133,10 +133,10 @@ $extra_head_content = <<<'GSMJSONLD'
         },
         {
           "@type": "Question",
-          "name": "Do you manufacture both PMDC and BLDC motors?",
+          "name": "What motors does Globe Scott Motors build?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes. Globe Scott Motors builds permanent magnet brushed DC motors from 25 W to 3000 W and brushless DC motors to customer specification, both at our plant in Killa Pardi, Gujarat. We have no commercial reason to steer a customer toward one topology over the other."
+            "text": "Globe Scott Motors builds permanent magnet brushed DC motors, PMDC geared motors, industrial geared motors and PMDC transaxles to customer specification at our plant in Killa Pardi, Gujarat."
           }
         }
       ]
@@ -209,7 +209,7 @@ require_once __DIR__ . '/../includes/header.php';
 
 <h2>1. How a PMDC Motor Is Built, and Where Its Torque Curve Helps You</h2>
 
-<p>In a permanent magnet DC motor, ferrite or neodymium magnets are bonded to the stationary housing and provide the field. The armature windings rotate, and current reaches them through carbon brushes sliding on a segmented copper commutator. Construction detail is in our explainer on <a href="/what-is-pmdc-motor/">how a PMDC motor works</a>.</p>
+<p>In a permanent magnet DC motor, ferrite or neodymium magnets are bonded to the stationary housing and provide the field. The armature windings rotate, and current reaches them through carbon brushes sliding on a segmented copper commutator. Construction detail is in our explainer on <a href="/blog/what-is-pmdc-motor/">how a PMDC motor works</a>.</p>
 
 <p>Because the field is constant, the behaviour is unusually simple. Torque is proportional to armature current, and speed is proportional to back-EMF:</p>
 
@@ -235,7 +235,7 @@ require_once __DIR__ . '/../includes/header.php';
 
 <h2>2. How a BLDC Motor Is Built, and Where Controller Cost Changes the Equation</h2>
 
-<p>A brushless motor inverts the architecture. Windings sit on the stationary outer stator, magnets rotate on the rotor, and commutation is performed electronically by a three-phase inverter switching in sync with Hall sensor or back-EMF feedback. Background is in <a href="/what-is-bldc-motor/">what a BLDC motor is</a>.</p>
+<p>A brushless motor inverts the architecture. Windings sit on the stationary outer stator, magnets rotate on the rotor, and commutation is performed electronically by a three-phase inverter switching in sync with Hall sensor or back-EMF feedback. Construction is compared side by side in our <a href="/blog/pmdc-motor-vs-bldc-motor-comparison/">PMDC motor vs BLDC motor comparison</a>.</p>
 
 <p>Two structural advantages follow. Heat is generated in the outer stator and conducts straight into the casing rather than radiating across an air gap, which makes continuous-duty thermal behaviour markedly better. And with no brush friction or contact voltage drop, efficiency lands in the <strong>85&ndash;95%</strong> band against <strong>78&ndash;88%</strong> for a brushed machine.</p>
 
@@ -244,7 +244,7 @@ require_once __DIR__ . '/../includes/header.php';
 <p><strong>PMDC system = motor + (optional PWM chopper)</strong><br/>
 <strong>BLDC system = motor + inverter + sensors + firmware + EMC work</strong></p>
 
-<p>On a one-off machine that difference may be immaterial. Across ten thousand units it is a programme-level decision. Our <a href="/products-bldc-motors/">BLDC motor range</a> is built to customer specification where the duty justifies that investment.</p>
+<p>On a one-off machine that difference may be immaterial. Across ten thousand units it is a programme-level decision.</p>
 
 <h2>3. Duty Cycle: The Criterion That Usually Decides It</h2>
 
@@ -302,7 +302,7 @@ require_once __DIR__ . '/../includes/header.php';
 
 <p>Brushed permanent magnet motors dominate <a href="/blog/dc-motors-for-automatic-doors-and-gates-selection-guide/">automatic doors and gates</a>, <a href="/blog/dc-gear-motors-for-winches-torque-speed-load-selection-guide/">winches and hoists</a>, <a href="/blog/electric-motors-for-material-handling-equipment-types-selection/">material handling equipment</a> and the <a href="/products-pmdc-transaxle/">transaxle drives</a> used in <a href="/blog/motors-for-industrial-cleaning-machines-pmdc-transaxle-applications/">industrial cleaning machines</a>. Brushless wins in continuous ventilation, high-speed spindles, battery-powered mobile equipment and anything sold on an energy label.</p>
 
-<p>Globe Scott Motors builds both at Killa Pardi, so if you are genuinely undecided, we have no stake in which way it goes. Send the duty profile and we will tell you what the numbers say. If you are still shortlisting suppliers, our <a href="/blog/select-industrial-motor-manufacturer-in-india-custom-requirements/">guide to selecting an industrial motor manufacturer in India</a> is a useful next read.</p>
+<p>If you are genuinely undecided, send the duty profile and we will tell you what the numbers say. If you are still shortlisting suppliers, our <a href="/blog/select-industrial-motor-manufacturer-in-india-custom-requirements/">guide to selecting an industrial motor manufacturer in India</a> is a useful next read.</p>
 
 <hr/>
 
@@ -329,8 +329,8 @@ require_once __DIR__ . '/../includes/header.php';
 <h3>Q7. Which motor has higher starting torque?</h3>
 <p>A PMDC motor delivers very high stall torque, limited only by supply voltage and armature resistance, with no special control. A brushless motor can match it but needs a current-limiting driver to do so without risking demagnetisation.</p>
 
-<h3>Q8. Do you manufacture both PMDC and BLDC motors?</h3>
-<p>Yes. Globe Scott Motors builds permanent magnet brushed DC motors from 25 W to 3000 W and brushless DC motors to customer specification, both at our plant in Killa Pardi, Gujarat. We have no commercial reason to steer a customer toward one topology over the other.</p>
+<h3>Q8. What motors does Globe Scott Motors build?</h3>
+<p>Globe Scott Motors builds permanent magnet brushed DC motors, PMDC geared motors, industrial geared motors and PMDC transaxles to customer specification at our plant in Killa Pardi, Gujarat.</p>
 
 <hr/>
 
@@ -341,7 +341,7 @@ require_once __DIR__ . '/../includes/header.php';
 <div class="wp-block-columns are-vertically-aligned-center mr-top">
 <div class="wp-block-column is-vertically-aligned-center" style="flex-basis:66.66%">
 <h3 class="has-text-align-center"><strong>Still weighing PMDC against BLDC for a new design?</strong></h3>
-<p>Send your duty profile, running hours and volume. We build both, so you will get a straight answer.</p>
+<p>Send your duty profile, running hours and volume. Globe Scott Motors makes brushed PMDC and geared motors; we do not manufacture BLDC motors. If the numbers point to brushless, we will say so.</p>
 </div>
 <div class="wp-block-column is-vertically-aligned-center" style="flex-basis:33.33%">
 <div class="wp-block-buttons">
@@ -402,7 +402,6 @@ require_once __DIR__ . '/../includes/header.php';
 <h3 class="widget-title">Explore Our Motors</h3>
 <ul>
 <li><a href="/products-pmdc-motors/">PMDC Motors (25W&ndash;3000W)</a></li>
-<li><a href="/products-bldc-motors/">BLDC Motors</a></li>
 <li><a href="/products-geared-motors/">Geared Motors</a></li>
 <li><a href="/products-pmdc-geared-motors/">PMDC Geared Motors</a></li>
 <li><a href="/products-pmdc-transaxle/">PMDC Transaxles</a></li>

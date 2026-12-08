@@ -207,7 +207,7 @@ require_once __DIR__ . '/../includes/header.php';
 
 <p>The catalogue motor has the right torque and speed, but its body is 12 mm too long for the chassis, the shaft stops 6 mm short of the coupling and the cable leaves on the side that faces a wall. At that point most OEM teams ask for <strong>custom motor design</strong>, and the useful question is no longer "can it be customised?" but "what is the smallest change that makes it fit?" Some changes are a different machining operation on a standard part; others mean new lamination or housing tooling. Knowing which is which keeps a project simple.</p>
 
-<p>This guide ranks the common customisations by engineering effort, gives the checks each one triggers, and works through a tolerance stack-up. The examples use permanent magnet DC motors such as our <a href="/products-pmdc-motors/">PMDC motors (15 W to 1,500 W, B3, B5 and B14 mountings)</a>, but the logic applies equally to <a href="/products-bldc-motors/">BLDC motors</a> and geared units.</p>
+<p>This guide ranks the common customisations by engineering effort, gives the checks each one triggers, and works through a tolerance stack-up. The examples use permanent magnet DC motors such as our <a href="/products-pmdc-motors/">PMDC motors (15 W to 1,500 W, B3, B5 and B14 mountings)</a>, but the logic applies equally to BLDC motors and geared units.</p>
 
 <div class="alert alert-info gsm-quick-summary" style="background-color: #f0f7fd; border-left: 4px solid #0056b3; padding: 15px; margin: 25px 0;">
 <strong>Quick Summary:</strong> When no standard motor fits, work up an effort ladder and stop at the first rung that solves the problem:
@@ -353,7 +353,7 @@ Size every custom shaft feature against the highest torque the drive can deliver
 
 <p>Bolting a separate brake, encoder or gearbox around a standard motor often creates the envelope problem in the first place. Integrating them shortens the stack of parts and removes couplings. Our PMDC motors are available with electromagnetic fail-safe brakes and encoder-ready builds, and our <a href="/products-geared-motors/">geared motors</a> add reduction gears, encoders and EMI suppression filters. For traction and trolley drives, our <a href="/products-pmdc-geared-motors/">PMDC geared motors</a> use parallel-exit steel gearboxes with exit axles up to 20 mm.</p>
 
-<p>Sealing is the integration change most often underestimated. Our PMDC range is IP20 to IP44 as standard (IP54 optional on the A60 series), while our BLDC motors are built from IP54 to IP67 with IP67 connectors available. Lip seals add friction and raise no-load current, and a sealed enclosure sheds less heat, so a sealing upgrade should be followed by a temperature-rise retest.</p>
+<p>Sealing is the integration change most often underestimated. Our PMDC range is IP20 to IP44 as standard (IP54 optional on the A60 series). Lip seals add friction and raise no-load current, and a sealed enclosure sheds less heat, so a sealing upgrade should be followed by a temperature-rise retest.</p>
 
 <hr/>
 
@@ -402,7 +402,7 @@ Send a STEP model of the mating parts and the available envelope, plus a 2D inte
 <div class="wp-block-columns are-vertically-aligned-center mr-top" style="background: #f8f9fa; border: 1px solid #dee2e6; border-radius: 8px; padding: 25px; margin: 30px 0;">
 <div class="wp-block-column is-vertically-aligned-center" style="flex-basis:66.66%">
 <h3 class="has-text-align-center" style="margin-top: 0;"><strong>Does Your Equipment Need a Motor That Standard Sizes Cannot Fit?</strong></h3>
-<p style="margin-bottom: 0;">Send our engineers your envelope drawing or STEP model, the interface dimensions with tolerances, and your torque, speed, voltage and duty data. We will identify the least invasive change to a standard Globe Scott PMDC, BLDC or geared motor frame that meets your requirement.</p>
+<p style="margin-bottom: 0;">Send our engineers your envelope drawing or STEP model, the interface dimensions with tolerances, and your torque, speed, voltage and duty data. We will identify the least invasive change to a standard Globe Scott PMDC or geared motor frame that meets your requirement.</p>
 </div>
 <div class="wp-block-column is-vertically-aligned-center text-center" style="flex-basis:33.33%">
 <div class="wp-block-buttons">
@@ -465,7 +465,6 @@ Send a STEP model of the mating parts and the available envelope, plus a 2D inte
 <h3 class="widget-title">Engineered Motor Solutions</h3>
 <ul>
 <li><a href="/products-pmdc-motors/">PMDC Motors (15W &ndash; 1500W)</a></li>
-<li><a href="/products-bldc-motors/">Brushless DC (BLDC) Motors</a></li>
 <li><a href="/products-geared-motors/">Industrial Geared Motors</a></li>
 <li><a href="/products-pmdc-geared-motors/">PMDC Geared Motors</a></li>
 <li><a href="/products-pmdc-transaxle/">PMDC Transaxles</a></li>

@@ -386,7 +386,7 @@ If a DC motor continuously draws more than 105% of its rated nameplate current d
 <li>Clean the commutator using industrial lint-free wipes and non-conductive solvent. Clean out carbon soot bridging commutator slots.</li>
 <li>Re-stone and true the commutator on a lathe, ensuring mica is undercut cleanly by 0.8 mm to 1.2 mm below the copper bar level.</li>
 <li>Replace brushes when they reach 1/3 of their original manufactured length, ensuring correct seating across 100% of the contact arc.</li>
-<li>If repetitive brush maintenance and spark-generated heat are unacceptable in your application, consider transitioning to an electronically commutated motor: read our comparison on <a href="/blog/brushed-vs-brushless-motor-maintenance-comparison/">brushed vs brushless motor maintenance</a> or evaluate <a href="/products-bldc-motors/">Globe Scott industrial BLDC motors</a>.</li>
+<li>If repetitive brush maintenance and spark-generated heat are unacceptable in your application, consider transitioning to an electronically commutated motor: read our comparison on <a href="/blog/brushed-vs-brushless-motor-maintenance-comparison/">brushed vs brushless motor maintenance</a>.</li>
 </ul>
 
 <hr/>
@@ -549,7 +549,7 @@ Frequent starting and reversing triggers severe heat. A DC motor draws <strong>4
 <p>It can, but not by raising current. In a DC motor, torque is set by armature current (T = Kt × Ia), so on a constant-torque load a lower voltage mainly reduces speed while current and I²R copper loss stay about the same. Heating rises indirectly: a shaft-mounted fan moves less air at the lower speed, each cycle takes longer so the motor stays loaded longer, and a sagging supply often carries ripple that adds losses. If the motor also draws more current, look for a rising load torque rather than blaming the voltage.</p>
 
 <h3>Q3. Does overheating permanently damage permanent magnets in PMDC motors?</h3>
-<p>It depends on the magnet. Ferrite magnets, used in most <a href="/what-is-pmdc-motor/">PMDC</a> motors, lose roughly 0.2% of their flux per °C while hot but recover on cooling; they are most at risk of permanent demagnetisation when cold, under heavy stall or reversing current. Rare-earth NdFeB magnets, common in BLDC motors, behave the other way: above their grade's maximum working temperature they lose flux permanently. Either way, check no-load speed and current against the test sheet after a severe overheat or stall.</p>
+<p>It depends on the magnet. Ferrite magnets, used in most <a href="/blog/what-is-pmdc-motor/">PMDC</a> motors, lose roughly 0.2% of their flux per °C while hot but recover on cooling; they are most at risk of permanent demagnetisation when cold, under heavy stall or reversing current. Rare-earth NdFeB magnets, common in BLDC motors, behave the other way: above their grade's maximum working temperature they lose flux permanently. Either way, check no-load speed and current against the test sheet after a severe overheat or stall.</p>
 
 <h3>Q4. Why does a DC motor overheat even with no mechanical load attached?</h3>
 <p>Overheating under no-load conditions typically points to an electrical or internal mechanical defect: an inter-turn short circuit in the armature coils, severe supply overvoltage causing core saturation, severe AC ripple from an unfiltered power supply, excessive brush spring tension, or seized/over-greased bearings.</p>
@@ -558,7 +558,7 @@ Frequent starting and reversing triggers severe heat. A DC motor draws <strong>4
 <p>Check the motor rating plate for the duty rating: S1 represents continuous duty, while S2 (short-time) and S3 (intermittent periodic) specify maximum run times and minimum rest cooling periods. Running an S2 15-minute or S3 25% duty motor continuously prevents heat dissipation, quickly driving thermal saturation and winding burnout.</p>
 
 <h3>Q6. When should I switch from a brushed DC motor to a BLDC motor to avoid overheating?</h3>
-<p>If overheating in your application is primarily driven by high-speed brush friction, continuous 24/7 duty cycles, enclosed non-ventilated IP65/IP67 housings, or heavy carbon dust buildup, upgrading to a <a href="/products-bldc-motors/">Brushless DC (BLDC) motor</a> eliminates commutators and brushes entirely, dissipating heat much more efficiently directly through the outer stator housing.</p>
+<p>If overheating in your application is primarily driven by high-speed brush friction, continuous 24/7 duty cycles, enclosed non-ventilated IP65/IP67 housings, or heavy carbon dust buildup, upgrading to a Brushless DC (BLDC) motor eliminates commutators and brushes entirely, dissipating heat much more efficiently directly through the outer stator housing.</p>
 
 <hr/>
 
@@ -568,7 +568,7 @@ Frequent starting and reversing triggers severe heat. A DC motor draws <strong>4
 <div class="wp-block-columns are-vertically-aligned-center mr-top" style="background: #f8f9fa; border: 1px solid #dee2e6; border-radius: 8px; padding: 25px; margin: 30px 0;">
 <div class="wp-block-column is-vertically-aligned-center" style="flex-basis:66.66%">
 <h3 class="has-text-align-center" style="margin-top: 0;"><strong>Experiencing Chronic Motor Overheating in Your Equipment?</strong></h3>
-<p style="margin-bottom: 0;">Globe Scott Motors has engineered custom, high-reliability PMDC, BLDC, and Geared Motors in India since 1985. Share your mechanical load requirements, ambient envelope, and duty cycle with our design engineers for a custom-sized thermal solution.</p>
+<p style="margin-bottom: 0;">Globe Scott Motors has engineered custom, high-reliability PMDC and Geared Motors in India since 1985; we do not manufacture BLDC motors. Share your mechanical load requirements, ambient envelope, and duty cycle with our design engineers for a custom-sized thermal solution.</p>
 </div>
 <div class="wp-block-column is-vertically-aligned-center text-center" style="flex-basis:33.33%">
 <div class="wp-block-buttons">
@@ -631,7 +631,6 @@ Frequent starting and reversing triggers severe heat. A DC motor draws <strong>4
 <h3 class="widget-title">Engineered Motor Solutions</h3>
 <ul>
 <li><a href="/products-pmdc-motors/">PMDC Motors (25W &ndash; 3000W)</a></li>
-<li><a href="/products-bldc-motors/">Brushless DC (BLDC) Motors</a></li>
 <li><a href="/products-geared-motors/">Industrial Geared Motors</a></li>
 <li><a href="/products-pmdc-geared-motors/">PMDC Geared Motors</a></li>
 <li><a href="/products-pmdc-transaxle/">PMDC Transaxles</a></li>

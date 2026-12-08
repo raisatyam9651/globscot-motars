@@ -92,7 +92,7 @@ require_once __DIR__ . '/../includes/header.php';
 </tbody>
 </table>
 
-<p>For custom reduction gear maintenance, view our <a href="/products-pmdc-geared-motors/">PMDC Geared Motor Manufacturer in India</a> catalog and <a href="/products-geared-motors/">Geared Motor Manufacturer in India</a> range. For transaxle maintenance, see our <a href="/products-pmdc-transaxle/">PMDC Transaxle Motor Manufacturer in India</a> page. For railway motors, browse our <a href="/products-railway-signalling-products/">Railway Signalling Motor Manufacturer in India</a> section. Read more about DC motor advantages in our guide on <a href="/benefits-of-using-dc-motors/">key benefits of using DC motors</a> or review <a href="/blog/what-is-pmdc-motor/">what is a PMDC motor and its selection guide</a>. For brushless options, explore our <a href="/products-bldc-motors/">BLDC Motor Manufacturer in India</a> series.</p>
+<p>For custom reduction gear maintenance, view our <a href="/products-pmdc-geared-motors/">PMDC Geared Motor Manufacturer in India</a> catalog and <a href="/products-geared-motors/">Geared Motor Manufacturer in India</a> range. For transaxle maintenance, see our <a href="/products-pmdc-transaxle/">PMDC Transaxle Motor Manufacturer in India</a> page. For railway motors, browse our <a href="/products-railway-signalling-products/">Railway Signalling Motor Manufacturer in India</a> section. Read more about DC motor advantages in our guide on <a href="/benefits-of-using-dc-motors/">key benefits of using DC motors</a> or review <a href="/blog/what-is-pmdc-motor/">what is a PMDC motor and its selection guide</a>.</p>
 
 <hr/>
 

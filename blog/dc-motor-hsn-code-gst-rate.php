@@ -286,7 +286,7 @@ require_once __DIR__ . '/../includes/header.php';
 
 <h2>Brushless DC Motor HSN Code</h2>
 
-<p>A BLDC motor is an electric motor, so it belongs in heading 8501 and attracts 18 % GST whichever sub-heading applies. The sub-heading needs more care, because the tariff does not name brushless motors. The DC lines by rated output (8501 31 19 up to 750 W, 8501 32 10 above it) are the natural fit for a BLDC motor sold to run from a DC supply through its controller, such as our 12&ndash;96 V and 310 V DC <a href="/products-bldc-motors/">BLDC motors</a>. A unit with integrated electronics running directly from AC mains raises a different question.</p>
+<p>A BLDC motor is an electric motor, so it belongs in heading 8501 and attracts 18 % GST whichever sub-heading applies. The sub-heading needs more care, because the tariff does not name brushless motors. The DC lines by rated output (8501 31 19 up to 750 W, 8501 32 10 above it) are the natural fit for a BLDC motor sold to run from a DC supply through its controller. A unit with integrated electronics running directly from AC mains raises a different question.</p>
 
 <p>For imports, or if an officer disputes the sub-heading, take a written opinion or an advance ruling, and describe the motor type, rated output, supply voltage and electronics precisely.</p>
 
@@ -394,7 +394,7 @@ This guide summarises the codes and rates we checked on 8 December 2026 for gene
 <li><strong>Copying a supplier's code blindly:</strong> if description and code disagree, the goods decide.</li>
 </ul>
 
-<p>For a wider view of buying brushed motors, our <a href="/blog/pmdc-motor-manufacturer-in-india-buyers-guide/">PMDC motor buyer's guide</a> covers specification and supplier checks, and our <a href="/blog/bldc-motor-price-in-india-cost-factors/">BLDC motor price guide</a> explains what drives brushless motor cost.</p>
+<p>For a wider view of buying brushed motors, our <a href="/blog/pmdc-motor-manufacturer-in-india-buyers-guide/">PMDC motor buyer's guide</a> covers specification and supplier checks.</p>
 
 <hr/>
 
@@ -424,12 +424,12 @@ This guide summarises the codes and rates we checked on 8 December 2026 for gene
 
 <p>For most DC motors the answer is short: heading 8501, an 8-digit line chosen by rated output, and 18 % GST. The care goes into the edges: the 37.5 W and 750 W boundaries, geared motors versus loose gearboxes, controllers, spares, and the 5 % exceptions. Describe the goods precisely and record the notification you relied on.</p>
 
-<p>If you need the right motor first, share your requirement through our <a href="/contact-us/">engineering enquiry page</a> and we will propose a PMDC, BLDC or geared motor with a precise product description.</p>
+<p>If you need the right motor first, share your requirement through our <a href="/contact-us/">engineering enquiry page</a> and we will propose a PMDC or geared motor with a precise product description.</p>
 
 <div class="wp-block-columns are-vertically-aligned-center mr-top" style="background: #f8f9fa; border: 1px solid #dee2e6; border-radius: 8px; padding: 25px; margin: 30px 0;">
 <div class="wp-block-column is-vertically-aligned-center" style="flex-basis:66.66%">
 <h3 class="has-text-align-center" style="margin-top: 0;"><strong>Need the Right Motor Specification Behind the Code?</strong></h3>
-<p style="margin-bottom: 0;">Send us your application, supply voltage, output power, speed, gearbox and brake requirements. Globe Scott engineers will propose a PMDC, BLDC or geared motor and confirm the product description (rated output, voltage and construction) your purchase and accounts teams need.</p>
+<p style="margin-bottom: 0;">Send us your application, supply voltage, output power, speed, gearbox and brake requirements. Globe Scott engineers will propose a PMDC or geared motor and confirm the product description (rated output, voltage and construction) your purchase and accounts teams need.</p>
 </div>
 <div class="wp-block-column is-vertically-aligned-center text-center" style="flex-basis:33.33%">
 <div class="wp-block-buttons">
@@ -449,8 +449,8 @@ This guide summarises the codes and rates we checked on 8 December 2026 for gene
 <div class="row no-gutters">
 <div class="col-md-6">
 <div class="post-previous">
-<a class="single-post-nav" href="/blog/bldc-motor-price-in-india-cost-factors/">
-<h4 class="post-title">BLDC Motor Price in India: What a 250W to 3kW Motor Costs and Why</h4>
+<a class="single-post-nav" href="/blog/geared-motor-price-in-india-cost-guide/">
+<h4 class="post-title">Geared Motor Price in India: What Drives the Cost and How to Get an Accurate Quote</h4>
 <h3 class="post-nav-title icon-left"><i class="fa fa-long-arrow-left"></i> Previous Post</h3>
 </a>
 </div>
@@ -458,7 +458,7 @@ This guide summarises the codes and rates we checked on 8 December 2026 for gene
 <div class="col-md-6">
 <div class="post-next">
 <a class="single-post-nav" href="/blog/dc-motor-manufacturer-in-gujarat/">
-<h4 class="post-title">DC Motor Manufacturer in Gujarat: Sourcing PMDC, BLDC and Geared Motors</h4>
+<h4 class="post-title">DC Motor Manufacturer in Gujarat: Sourcing PMDC and Geared Motors</h4>
 <h3 class="post-nav-title icon-right"><i class="fa fa-long-arrow-right"></i> Next Post</h3>
 </a>
 </div>
@@ -481,7 +481,6 @@ This guide summarises the codes and rates we checked on 8 December 2026 for gene
 <div class="widget mb-40 widget_recent_entries">
 <h3 class="widget-title">Related Technical Guides</h3>
 <ul>
-<li><a href="/blog/bldc-motor-price-in-india-cost-factors/">BLDC Motor Price in India: Cost Factors</a></li>
 <li><a href="/blog/geared-motor-price-in-india-cost-guide/">Geared Motor Price in India</a></li>
 <li><a href="/blog/pmdc-motor-manufacturer-in-india-buyers-guide/">PMDC Motor Manufacturer in India: Buyer&#8217;s Guide</a></li>
 <li><a href="/blog/geared-motor-vs-standard-dc-motor-key-differences/">Geared Motor vs Standard DC Motor</a></li>
@@ -492,7 +491,6 @@ This guide summarises the codes and rates we checked on 8 December 2026 for gene
 <h3 class="widget-title">Engineered Motor Solutions</h3>
 <ul>
 <li><a href="/products-pmdc-motors/">PMDC Motors (15W &ndash; 1500W)</a></li>
-<li><a href="/products-bldc-motors/">Brushless DC (BLDC) Motors</a></li>
 <li><a href="/products-geared-motors/">Industrial Geared Motors</a></li>
 <li><a href="/products-pmdc-geared-motors/">PMDC Geared Motors</a></li>
 <li><a href="/products-pmdc-transaxle/">PMDC Transaxles</a></li>

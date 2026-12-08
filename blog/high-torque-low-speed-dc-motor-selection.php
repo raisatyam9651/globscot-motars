@@ -364,7 +364,7 @@ Redraw the torque&ndash;speed curve at the output shaft by dividing motor speed 
 
 <p>Direct drive brings zero backlash, no gear wear or lubricant, low noise and, with field-oriented control and an encoder, smooth low-speed rotation. It costs diameter, mass, magnet material and a high-current drive, and because copper loss still follows torque while output power stays small, it is not automatically more efficient at 30 rpm than a good geared drive. It pays off where backlash or noise is unacceptable.</p>
 
-<p>For most industrial loads the practical brushless route is a geared BLDC. Option A's 0.58 Nm continuous requirement sits inside the rating of our <a href="/products-bldc-motors/">G-BLDC 57/80 series BLDC motors</a> (30&ndash;400 W, 3,000 rpm rated, 0.10&ndash;1.30 Nm continuous), which can be paired with planetary or helical gearboxes and spring-applied brakes, removing brush maintenance on S1 duty. Where brushed is preferred, our <a href="/products-pmdc-motors/">PMDC motors</a> from 15 W to 1,500 W provide the base motor.</p>
+<p>For most industrial loads the practical brushless route is a geared BLDC: a small motor sized for option A's 0.58 Nm continuous requirement, paired with a planetary or helical gearbox and a spring-applied brake, removes brush maintenance on S1 duty. Globe Scott Motors makes brushed PMDC and geared motors; we do not manufacture BLDC motors. Where brushed is preferred, our <a href="/products-pmdc-motors/">PMDC motors</a> from 15 W to 1,500 W provide the base motor.</p>
 
 <hr/>
 
@@ -399,7 +399,7 @@ Redraw the torque&ndash;speed curve at the output shaft by dividing motor speed 
 <div class="wp-block-columns are-vertically-aligned-center mr-top" style="background: #f8f9fa; border: 1px solid #dee2e6; border-radius: 8px; padding: 25px; margin: 30px 0;">
 <div class="wp-block-column is-vertically-aligned-center" style="flex-basis:66.66%">
 <h3 class="has-text-align-center" style="margin-top: 0;"><strong>Need High Torque at Low Speed for Your Machine?</strong></h3>
-<p style="margin-bottom: 0;">Send us your output torque, speed, peak load, duty cycle and mounting envelope. Globe Scott engineers will check motor base speed, gear ratio, gear type and brake sizing across our PMDC, BLDC and geared motor ranges, and propose a standard or custom drive.</p>
+<p style="margin-bottom: 0;">Send us your output torque, speed, peak load, duty cycle and mounting envelope. Globe Scott engineers will check motor base speed, gear ratio, gear type and brake sizing across our PMDC and geared motor ranges, and propose a standard or custom drive.</p>
 </div>
 <div class="wp-block-column is-vertically-aligned-center text-center" style="flex-basis:33.33%">
 <div class="wp-block-buttons">
@@ -462,7 +462,6 @@ Redraw the torque&ndash;speed curve at the output shaft by dividing motor speed 
 <h3 class="widget-title">Engineered Motor Solutions</h3>
 <ul>
 <li><a href="/products-pmdc-motors/">PMDC Motors (15W &ndash; 1500W)</a></li>
-<li><a href="/products-bldc-motors/">Brushless DC (BLDC) Motors</a></li>
 <li><a href="/products-geared-motors/">Industrial Geared Motors</a></li>
 <li><a href="/products-pmdc-geared-motors/">PMDC Geared Motors</a></li>
 <li><a href="/products-pmdc-transaxle/">PMDC Transaxles</a></li>

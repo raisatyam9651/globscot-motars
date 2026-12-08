@@ -138,14 +138,14 @@ require_once __DIR__ . '/../includes/header.php';
 <li><strong>Noise & Vibration Spectrum Analysis:</strong> Ensuring decibel levels remain within acceptable quiet-room thresholds (<60 dBA).</li>
 </ol>
 
-<p>If you are also evaluating brushless technology for maintenance-free operation, review our comprehensive breakdown of the <a href="/blog/what-is-pmdc-motor/">working principle of PMDC motors</a> or compare them directly with our <a href="/products-bldc-motors/">brushless DC (BLDC) motor series</a>.</p>
+<p>If you are also evaluating brushless technology for maintenance-free operation, review our comprehensive breakdown of the <a href="/blog/what-is-pmdc-motor/">working principle of PMDC motors</a> or compare the two directly in our <a href="/blog/pmdc-motor-vs-bldc-motor-comparison/">PMDC vs BLDC motor comparison</a>.</p>
 
 <hr/>
 
 <h2>6. Frequently Asked Questions (FAQs)</h2>
 
 <h3>Q1: Who is a leading PMDC motor manufacturer in India?</h3>
-<p>Globe Scott Motors Pvt. Ltd. is a premier manufacturer based in India with over 35 years of expertise in designing and manufacturing high-quality PMDC motors, PMDC geared motors, BLDC motors, and custom industrial drives.</p>
+<p>Globe Scott Motors Pvt. Ltd. is a premier manufacturer based in India with over 35 years of expertise in designing and manufacturing high-quality PMDC motors, PMDC geared motors, and custom industrial drives.</p>
 
 <h3>Q2: What DC voltage options are available for PMDC motors made in India?</h3>
 <p>Indian manufacturers typically supply PMDC motors rated for 12V, 24V, 36V, 48V, 90V, 110V, and 180V DC, supporting both battery-powered mobile systems and rectified AC-line power supplies.</p>
@@ -231,7 +231,6 @@ require_once __DIR__ . '/../includes/header.php';
 <li><a href="/blog/pmdc-motor-manufacturer-in-india-buyers-guide/">PMDC Motor Manufacturer in India: Complete Buyer’s Guide</a></li>
 <li><a href="/blog/what-is-pmdc-motor/">What Is a PMDC Motor? Working, Advantages, Applications & Selection Guide</a></li>
 <li><a href="/case-study/">Case Study</a></li>
-<li><a href="/what-is-bldc-motor/">What is bldc motor?</a></li>
 </ul>
 </div>
 </aside>

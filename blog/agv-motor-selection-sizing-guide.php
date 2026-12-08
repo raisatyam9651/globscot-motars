@@ -347,7 +347,7 @@ Size the AGV drive motor's continuous rating on RMS torque plus about 20 %, and 
 
 <p>Hall sensors give 6 states per electrical revolution, so an 8-pole (4 pole-pair) motor gives 24 edges per motor revolution. Through 20:1 on a 0.10 m wheel, one motor revolution is 31.4 mm of travel, or 1.3 mm per edge. At a 0.05 m/s docking crawl the motor turns 95 rpm and the edges arrive every 26 ms, too slowly for a smooth speed loop. A 1,024-line encoder (4,096 counts) gives 7.7 &micro;m per count and about 6,500 counts per second at the same crawl.</p>
 
-<p>Halls are adequate for simple path-following AGVs; encoders suit AMR odometry and precise docking. See <a href="/blog/hall-sensor-vs-sensorless-bldc-motor/">hall sensor vs sensorless BLDC motors</a> and our <a href="/blog/motor-position-control-selection-guide/">motor position control selection guide</a>.</p>
+<p>Halls are adequate for simple path-following AGVs; encoders suit AMR odometry and precise docking. See our <a href="/blog/motor-position-control-selection-guide/">motor position control selection guide</a>.</p>
 
 <div style="background: #e8f4f8; border: 1px solid #bee5eb; padding: 15px; border-radius: 6px; margin: 20px 0;">
 <strong>Design Guidance:</strong><br/>
@@ -399,7 +399,7 @@ Isolate the battery and lock out the charger before working on drive units: a pa
 
 <h2>Globe Scott Drive Motors for AGVs and AMRs</h2>
 
-<p>Our <a href="/products-bldc-motors/">G-BLDC 57/80 series BLDC motors</a> are built for this duty: 12&ndash;48 V DC, 30&ndash;400 W continuous S1, 3,000 rpm rated, 0.10&ndash;1.30 Nm continuous with peaks up to 3.80 Nm, three 120&deg; hall sensors as standard with an optional incremental encoder, IP54 standard (IP65 optional) and Class F insulation. The worked example's 0.9 Nm continuous and 2.0 Nm peak sit in the upper part of that range. Options include planetary or spur gearboxes, fail-safe electromagnetic brakes and IP67 connectors. Heavier AGVs and tuggers move to the G-BLDC 86/110 series (48 V and above, 500&ndash;3,500 W, 1.6&ndash;11.2 Nm continuous). Every motor is surge and hi-pot tested and dynamometer checked at our Killa Pardi, Gujarat plant.</p>
+<p>Globe Scott Motors makes brushed PMDC and geared motors; we do not manufacture BLDC motors. Our fit is the geared PMDC row of the comparison above: low-duty, cost-sensitive carts with simple controllers. <a href="/products-pmdc-geared-motors/">PMDC geared motors</a> with parallel-shaft steel gearboxes go up to 600 W, and <a href="/products-pmdc-motors/">PMDC motors</a> from 15 W to 1,500 W at 12&ndash;220 V DC can be fitted with spring-applied electromagnetic brakes, incremental encoders and reduction gearboxes. Slow tugs and material-handling carts can use our <a href="/products-pmdc-transaxle/">PMDC transaxles</a>, which combine the motor with 7:1 or 10:1 reduction and an optional brake. Every PMDC motor is dynamometer checked at our Killa Pardi, Gujarat plant.</p>
 
 <hr/>
 
@@ -434,7 +434,7 @@ Isolate the battery and lock out the charger before working on drive units: a pa
 <div class="wp-block-columns are-vertically-aligned-center mr-top" style="background: #f8f9fa; border: 1px solid #dee2e6; border-radius: 8px; padding: 25px; margin: 30px 0;">
 <div class="wp-block-column is-vertically-aligned-center" style="flex-basis:66.66%">
 <h3 class="has-text-align-center" style="margin-top: 0;"><strong>Sizing Drive Motors for an AGV or AMR?</strong></h3>
-<p style="margin-bottom: 0;">Send us your payload, vehicle mass, wheel size, drive layout, top speed, acceleration, steepest ramp, docking accuracy, battery voltage and duty cycle. Globe Scott engineers will size the geared BLDC motor, brake and encoder, and return the peak, RMS and brake torque checks for your vehicle.</p>
+<p style="margin-bottom: 0;">Send us your payload, vehicle mass, wheel size, drive layout, top speed, acceleration, steepest ramp, docking accuracy, battery voltage and duty cycle. Where the duty suits a brushed motor, Globe Scott engineers will size a geared PMDC motor, brake and encoder, and return the peak, RMS and brake torque checks for your vehicle.</p>
 </div>
 <div class="wp-block-column is-vertically-aligned-center text-center" style="flex-basis:33.33%">
 <div class="wp-block-buttons">
@@ -488,7 +488,6 @@ Isolate the battery and lock out the charger before working on drive units: a pa
 <ul>
 <li><a href="/blog/electric-motors-for-material-handling-equipment-types-selection/">Motors for Material Handling Equipment</a></li>
 <li><a href="/blog/motor-position-control-selection-guide/">Motor Position Control Selection Guide</a></li>
-<li><a href="/blog/hall-sensor-vs-sensorless-bldc-motor/">Hall Sensor vs Sensorless BLDC Motors</a></li>
 <li><a href="/blog/planetary-gear-motor-working-ratios-selection/">Planetary Gear Motor Ratios &amp; Selection</a></li>
 <li><a href="/blog/dc-motor-electromagnetic-brake-sizing-wiring/">Electromagnetic Brake Sizing &amp; Wiring</a></li>
 </ul>
@@ -497,7 +496,6 @@ Isolate the battery and lock out the charger before working on drive units: a pa
 <h3 class="widget-title">Engineered Motor Solutions</h3>
 <ul>
 <li><a href="/products-pmdc-motors/">PMDC Motors (15W &ndash; 1500W)</a></li>
-<li><a href="/products-bldc-motors/">Brushless DC (BLDC) Motors</a></li>
 <li><a href="/products-geared-motors/">Industrial Geared Motors</a></li>
 <li><a href="/products-pmdc-geared-motors/">PMDC Geared Motors</a></li>
 <li><a href="/products-pmdc-transaxle/">PMDC Transaxles</a></li>

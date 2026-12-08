@@ -50,7 +50,7 @@ $extra_head_content = <<<'GSMJSONLD'
       "contentUrl": "https://www.globescott.net/wp-content/uploads/2026/10/dc-motor-vibration-problems-how-to-identify.jpg",
       "width": 1200,
       "height": 675,
-      "caption": "Industrial brushless DC motor used to illustrate vibration measurement and frequency-based fault diagnosis."
+      "caption": "Industrial DC motor used to illustrate vibration measurement and frequency-based fault diagnosis."
     },
     {
       "@type": "BreadcrumbList",
@@ -185,7 +185,7 @@ require_once __DIR__ . '/../includes/header.php';
 <div class="blog-details-content">
 <article class="post-2421 post type-post status-publish format-standard has-post-thumbnail hentry category-motors category-engineering tag-dc-motor-vibration tag-vibration-analysis tag-rotor-balancing tag-shaft-alignment tag-pmdc-motors tag-globe-scott-motors" id="post-2421">
 
-<img alt="Industrial BLDC motor used to illustrate how to identify DC motor vibration problems by measurement and frequency" class="img-fluid full-thumb-img" src="/wp-content/uploads/2026/10/dc-motor-vibration-problems-how-to-identify.jpg" width="1200" height="675" loading="eager" fetchpriority="high"/>
+<img alt="Industrial DC motor used to illustrate how to identify DC motor vibration problems by measurement and frequency" class="img-fluid full-thumb-img" src="/wp-content/uploads/2026/10/dc-motor-vibration-problems-how-to-identify.jpg" width="1200" height="675" loading="eager" fetchpriority="high"/>
 
 <div class="blog-meta-info mb-15">
 <ul>
@@ -199,7 +199,7 @@ require_once __DIR__ . '/../includes/header.php';
 
 <p>Every rotating machine vibrates; the questions are whether it vibrates more than it should, and why. <strong>DC motor vibration problems</strong> rarely announce their cause. A motor shaking on its base could have an unbalanced armature, a misaligned coupling, a soft foot, a failing bearing, an out-of-round commutator or a bracket resonating at running speed. Each leaves a distinct fingerprint in frequency, direction and behaviour, and reading that fingerprint is far cheaper than replacing parts in turn.</p>
 
-<p>This guide explains how to judge severity against ISO and IEC limits, how to measure properly, and how to link each frequency signature to its cause and fix. It applies to <a href="/products-pmdc-motors/">PMDC motors</a>, <a href="/products-bldc-motors/">BLDC motors</a> and the motor end of <a href="/products-geared-motors/">geared motors</a>; gear-mesh noise has its own guide on why a <a href="/blog/geared-motor-making-noise-causes-diagnosis-solutions/">geared motor is making noise</a>.</p>
+<p>This guide explains how to judge severity against ISO and IEC limits, how to measure properly, and how to link each frequency signature to its cause and fix. It applies to <a href="/products-pmdc-motors/">PMDC motors</a>, BLDC motors and the motor end of <a href="/products-geared-motors/">geared motors</a>; gear-mesh noise has its own guide on why a <a href="/blog/geared-motor-making-noise-causes-diagnosis-solutions/">geared motor is making noise</a>.</p>
 
 <div class="alert alert-info gsm-quick-summary" style="background-color: #f0f7fd; border-left: 4px solid #0056b3; padding: 15px; margin: 25px 0;">
 <strong>Quick Summary:</strong> Judge severity first: for motors up to 15 kW, ISO 10816-1 guidance treats more than 1.8 mm/s RMS as unsatisfactory for long-term running and more than 4.5 mm/s as damaging. Then identify the cause by frequency: steady 1× running speed points to unbalance, 2× with high axial vibration to misalignment, non-synchronous peaks to bearing defects, bar-passing frequency to the commutator, and vibration that vanishes the instant power is cut to a current-driven electrical source. Fix the cause, then re-measure.
@@ -227,7 +227,7 @@ require_once __DIR__ . '/../includes/header.php';
 </table>
 </div>
 
-<p>A motor can meet grade A at the factory and still sit in zone C on your machine, because the installed reading includes everything it is bolted to. Ask suppliers which vibration grade and balance grade a motor is built to; our BLDC rotors, for example, are balanced to ISO 1940 grade G2.5. Our article on <a href="/blog/electric-motor-testing-standards-before-a-unit-ships/">motor testing before a unit ships</a> lists further questions worth asking.</p>
+<p>A motor can meet grade A at the factory and still sit in zone C on your machine, because the installed reading includes everything it is bolted to. Ask suppliers which vibration grade and balance grade a motor is built to. Our article on <a href="/blog/electric-motor-testing-standards-before-a-unit-ships/">motor testing before a unit ships</a> lists further questions worth asking.</p>
 
 <hr/>
 
@@ -321,7 +321,7 @@ A 5.5-fold rise in force gives roughly a 5.5-fold rise in 1× vibration on the s
 <ul>
 <li><strong>Rectifier ripple:</strong> a PMDC motor fed from a single-phase full-wave bridge on 50 Hz mains sees current, and therefore torque, ripple at 100 Hz. It vanishes on a battery or well-smoothed supply.</li>
 <li><strong>Cogging:</strong> magnets attracting armature teeth cause torque pulsations at \( \mathrm{LCM}(Z, 2p) \times N/60 \) for \( Z \) slots and \( 2p \) poles, most noticeable at low speed and felt as detents when the shaft is turned by hand. Skewed slots reduce it.</li>
-<li><strong>BLDC commutation ripple:</strong> six-step trapezoidal drive ripples at six times electrical frequency; the sinusoidal FOC drivers offered with our BLDC motors reduce it markedly.</li>
+<li><strong>BLDC commutation ripple:</strong> six-step trapezoidal drive ripples at six times electrical frequency; a sinusoidal FOC driver reduces it markedly.</li>
 <li><strong>PWM:</strong> switching in the audible band excites magnetic forces at the carrier frequency; moving it above roughly 16–20 kHz takes them out of hearing range.</li>
 </ul>
 <p>Ripple, commutation and PWM effects disappear the instant power is cut, which is the fastest way to confirm a current-driven cause. Cogging does not, because the magnet field remains, but its low-speed character and the detents felt by hand make it easy to recognise.</p>
@@ -389,7 +389,7 @@ A 5.5-fold rise in force gives roughly a 5.5-fold rise in 1× vibration on the s
 
 <p>Vibration is a symptom with a signature. Judge severity against ISO zones, measure in three directions at both bearings, separate electrical from mechanical with the power-cut and uncoupled tests, then let the frequency point to the cause: 1× for unbalance, 2× and axial for misalignment, non-synchronous peaks for bearings, bar-passing for the commutator. Fix the cause and re-measure against your baseline.</p>
 
-<p>If vibration traces back to the motor's design (rotor balance, cogging at low speed, or a mounting that does not suit your frame), our engineers can recommend a better-matched PMDC, geared or BLDC motor. <a href="/contact-us/">Share your speed range, mounting and vibration readings with our team</a>.</p>
+<p>If vibration traces back to the motor's design (rotor balance, cogging at low speed, or a mounting that does not suit your frame), our engineers can recommend a better-matched PMDC or geared motor. <a href="/contact-us/">Share your speed range, mounting and vibration readings with our team</a>.</p>
 
 <div class="wp-block-columns are-vertically-aligned-center mr-top" style="background: #f8f9fa; border: 1px solid #dee2e6; border-radius: 8px; padding: 25px; margin: 30px 0;">
 <div class="wp-block-column is-vertically-aligned-center" style="flex-basis:66.66%">
@@ -457,7 +457,6 @@ A 5.5-fold rise in force gives roughly a 5.5-fold rise in 1× vibration on the s
 <h3 class="widget-title">Engineered Motor Solutions</h3>
 <ul>
 <li><a href="/products-pmdc-motors/">PMDC Motors (15W &ndash; 1500W)</a></li>
-<li><a href="/products-bldc-motors/">Brushless DC (BLDC) Motors</a></li>
 <li><a href="/products-geared-motors/">Industrial Geared Motors</a></li>
 <li><a href="/products-pmdc-geared-motors/">PMDC Geared Motors</a></li>
 <li><a href="/products-pmdc-transaxle/">PMDC Transaxles</a></li>

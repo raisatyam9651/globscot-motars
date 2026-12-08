@@ -272,7 +272,7 @@ require_once __DIR__ . '/../includes/header.php';
 <p>A helical or spur stage loses only a few per cent, but worm stages, misaligned chains and dry bearings lose far more. On wheeled machines, rolling resistance \( F = C_{rr} \, m \, g \) dominates: an 800 kg tug with \( C_{rr} = 0.015 \) needs 118 N, but soft tyres or a dragging brake raising \( C_{rr} \) to 0.020 add a third. A spring-balance towing test, with the brake released, measures this directly. The <a href="/blog/pmdc-transaxle-motors-for-golf-carts-and-small-evs/">PMDC transaxle guide for golf carts and small EVs</a> covers drivetrain layout for these vehicles.</p>
 
 <h3>Brushed Versus BLDC Efficiency</h3>
-<p>Typical bands are 78&ndash;88 % for PMDC and 85&ndash;95 % for BLDC motors, as explained in our article on <a href="/blog/motor-efficiency-ratings-explained-for-equipment-buyers/">motor efficiency ratings</a>. A BLDC motor has no brush drop, which costs a 24 V brushed motor 4&ndash;8 % on its own, no brush friction, and usually a wider high-efficiency region. Our <a href="/products-bldc-motors/">BLDC motors</a>, wound for 12&ndash;96 V battery systems, have a stated efficiency of 88&ndash;94 % or higher. For high-hour machines the gain pays back; for light, occasional duty a well-matched PMDC remains economical.</p>
+<p>Typical bands are 78&ndash;88 % for PMDC and 85&ndash;95 % for BLDC motors, as explained in our article on <a href="/blog/motor-efficiency-ratings-explained-for-equipment-buyers/">motor efficiency ratings</a>. A BLDC motor has no brush drop, which costs a 24 V brushed motor 4&ndash;8 % on its own, no brush friction, and usually a wider high-efficiency region. For high-hour machines the gain pays back; for light, occasional duty a well-matched PMDC remains economical.</p>
 
 <h3>Regenerative Braking and System Voltage</h3>
 <p>Kinetic energy is \( E = \tfrac{1}{2} m v^2 \): an 800 kg tug at 2 m/s carries only 1.6 kJ (0.44 Wh). Even recovering half of it at 200 stops a shift returns about 44 Wh against roughly 2 kWh consumed, around 2 %. Gradients are different: descending a ramp 3 m high releases \( m g h \approx 23.5\,\mathrm{kJ} \) (6.5 Wh) each time. Regeneration needs a regenerative (two- or four-quadrant) controller and a battery able to accept charge. A higher system voltage cuts current, cable loss and the brush-drop share; the trade-offs are covered in our article on <a href="/blog/wrong-motor-voltage-problems-solutions/">wrong motor voltage problems</a>.</p>
@@ -370,7 +370,7 @@ Before buying a bigger battery, log watt-hours per shift and compare them with t
 <p>Peukert's law describes how a battery's deliverable capacity falls as discharge current rises. Runtime equals H × (C ÷ (I × H)) raised to the power k, where C is the rated capacity over H hours and k is the Peukert exponent, typically 1.1–1.3 for lead-acid. A 100 Ah (C20) lead-acid battery discharged at 25 A with k = 1.2 delivers only about 72.5 Ah, so reducing current extends runtime more than proportionally.</p>
 
 <h3>Q3. Is a BLDC motor more efficient than a brushed DC motor on battery power?</h3>
-<p>Usually, yes. Typical efficiency bands are 85–95 % for <a href="/products-bldc-motors/">BLDC motors</a> and 78–88 % for brushed PMDC motors. A BLDC motor has no brush voltage drop, which alone costs a 24 V brushed motor around 4–8 %, no brush friction, and usually a wider high-efficiency region. The gain matters most on high-hour machines; on light, occasional duty a well-matched PMDC motor can remain the more economical choice.</p>
+<p>Usually, yes. Typical efficiency bands are 85–95 % for BLDC motors and 78–88 % for brushed PMDC motors. A BLDC motor has no brush voltage drop, which alone costs a 24 V brushed motor around 4–8 %, no brush friction, and usually a wider high-efficiency region. The gain matters most on high-hour machines; on light, occasional duty a well-matched PMDC motor can remain the more economical choice.</p>
 
 <h3>Q4. Will a bigger motor improve battery runtime?</h3>
 <p>Not necessarily. A PMDC motor reaches peak efficiency at a fairly light load, often around a tenth of its stall current, and efficiency falls on either side. A motor that is too small works at high current with heavy I²R loss, while one that is far too large idles at a few per cent of stall where friction and iron losses dominate. Match the motor and gear ratio so the typical cruise current sits near the peak.</p>
@@ -387,12 +387,12 @@ Before buying a bigger battery, log watt-hours per shift and compare them with t
 
 <p>Poor runtime is rarely one fault. It is the product of battery rate effects and a chain of efficiencies, each of which looks acceptable on its own. Measure the energy actually used, separate battery capacity from system losses, and correct the largest losses first, starting with the motor's operating point, mechanical drag and wiring. Only then size the battery.</p>
 
-<p>If your equipment is falling short of a shift, our engineers can review the duty cycle, voltage system and motor operating point, and recommend a matched PMDC transaxle, <a href="/products-pmdc-motors/">PMDC motor</a> or BLDC drive. Share your data through the <a href="/contact-us/">Globe Scott contact page</a>.</p>
+<p>If your equipment is falling short of a shift, our engineers can review the duty cycle, voltage system and motor operating point, and recommend a matched PMDC transaxle or <a href="/products-pmdc-motors/">PMDC motor</a>. Globe Scott Motors makes brushed PMDC and geared motors; we do not manufacture BLDC motors. Share your data through the <a href="/contact-us/">Globe Scott contact page</a>.</p>
 
 <div class="wp-block-columns are-vertically-aligned-center mr-top" style="background: #f8f9fa; border: 1px solid #dee2e6; border-radius: 8px; padding: 25px; margin: 30px 0;">
 <div class="wp-block-column is-vertically-aligned-center" style="flex-basis:66.66%">
 <h3 class="has-text-align-center" style="margin-top: 0;"><strong>Is Your Battery Equipment Falling Short of a Shift?</strong></h3>
-<p style="margin-bottom: 0;">Send us your battery type and capacity, system voltage, vehicle or tool load, duty cycle and any logged current data. Globe Scott engineers will review the motor operating point and drivetrain losses, then recommend a matched PMDC transaxle, PMDC motor or BLDC drive.</p>
+<p style="margin-bottom: 0;">Send us your battery type and capacity, system voltage, vehicle or tool load, duty cycle and any logged current data. Globe Scott engineers will review the motor operating point and drivetrain losses, then recommend a matched PMDC transaxle or PMDC motor.</p>
 </div>
 <div class="wp-block-column is-vertically-aligned-center text-center" style="flex-basis:33.33%">
 <div class="wp-block-buttons">
@@ -455,7 +455,6 @@ Before buying a bigger battery, log watt-hours per shift and compare them with t
 <h3 class="widget-title">Engineered Motor Solutions</h3>
 <ul>
 <li><a href="/products-pmdc-motors/">PMDC Motors (15W &ndash; 1500W)</a></li>
-<li><a href="/products-bldc-motors/">Brushless DC (BLDC) Motors</a></li>
 <li><a href="/products-geared-motors/">Industrial Geared Motors</a></li>
 <li><a href="/products-pmdc-geared-motors/">PMDC Geared Motors</a></li>
 <li><a href="/products-pmdc-transaxle/">PMDC Transaxles</a></li>

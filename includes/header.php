@@ -301,7 +301,7 @@ $gs_slug      = isset($canonical_path)
                 : (($current_page === 'index') ? '' : $current_page . '/');
 $gs_canonical = $gs_base . '/' . $gs_slug;
 $gs_desc      = isset($meta_description) ? $meta_description
-                : (SITE_NAME . ' – manufacturer of PMDC, BLDC, geared motors, PMDC transaxles and railway signalling products since 1985. ISO 9001:2015 certified, Killa Pardi, Gujarat, India.');
+                : (SITE_NAME . ' – manufacturer of PMDC motors, geared motors, PMDC transaxles and railway signalling products since 1985. ISO 9001:2015 certified, Killa Pardi, Gujarat, India.');
 $gs_ogimg     = isset($og_image) ? $og_image : $gs_base . '/wp-content/uploads/2020/02/globescott_LogoNew-e1581224444161.png';
 ?>
 <meta name="description" content="<?php echo htmlspecialchars($gs_desc); ?>"/>
@@ -415,14 +415,13 @@ $gs_ogimg     = isset($og_image) ? $og_image : $gs_base . '/wp-content/uploads/2
 <ul class="rounding-main-menu">
   <li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-10 <?php echo is_active_menu('index', $current_page); ?>" id="menu-item-10"><a href="/" title="Home">Home</a></li>
   <li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-12 <?php echo is_active_menu('about-us', $current_page); ?>" id="menu-item-12"><a href="/about-us/" title="About Us">About Us</a></li>
-  <li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-13 submenu-area <?php echo is_active_menu(['products', 'products-pmdc-motors', 'products-pmdc-geared-motors', 'products-pmdc-transaxle', 'products-railway-signalling-products', 'products-bldc-motors'], $current_page); ?>" id="menu-item-13">
+  <li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-13 submenu-area <?php echo is_active_menu(['products', 'products-pmdc-motors', 'products-pmdc-geared-motors', 'products-pmdc-transaxle', 'products-railway-signalling-products'], $current_page); ?>" id="menu-item-13">
     <a aria-haspopup="true" class="dropdown-toggle" data-toggle="submenu-area" href="/products/" title="Products">Products</a>
     <ul class="submenu">
       <li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-2287 <?php echo is_active_menu('products-pmdc-motors', $current_page); ?>" id="menu-item-2287"><a href="/products-pmdc-motors/" title="PMDC Motors">PMDC Motors</a></li>
       <li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-2289 <?php echo is_active_menu('products-pmdc-geared-motors', $current_page); ?>" id="menu-item-2289"><a href="/products-pmdc-geared-motors/" title="Geared PMDC Motors">Geared PMDC Motors</a></li>
       <li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-2290 <?php echo is_active_menu('products-pmdc-transaxle', $current_page); ?>" id="menu-item-2290"><a href="/products-pmdc-transaxle/" title="PMDC Transaxle">PMDC Transaxle</a></li>
       <li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-2291 <?php echo is_active_menu('products-railway-signalling-products', $current_page); ?>" id="menu-item-2291"><a href="/products-railway-signalling-products/" title="Railway Signaling Products">Railway Signaling Products</a></li>
-      <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-3051 <?php echo is_active_menu('products-bldc-motors', $current_page); ?>" id="menu-item-3051"><a href="/products-bldc-motors/" title="BLDC Motors">BLDC Motors</a></li>
     </ul>
   </li>
   <li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-14 <?php echo is_active_menu('applications', $current_page); ?>" id="menu-item-14"><a href="/applications/" title="Applications">Applications</a></li>

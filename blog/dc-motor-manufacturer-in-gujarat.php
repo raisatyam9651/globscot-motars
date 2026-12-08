@@ -20,15 +20,15 @@ $extra_head_content = <<<'GSMJSONLD'
       "mainEntityOfPage": {
         "@id": "https://www.globescott.net/blog/dc-motor-manufacturer-in-gujarat/"
       },
-      "headline": "DC Motor Manufacturer in Gujarat: Sourcing PMDC, BLDC and Geared Motors",
-      "name": "DC Motor Manufacturer in Gujarat: Sourcing PMDC, BLDC and Geared Motors",
+      "headline": "DC Motor Manufacturer in Gujarat: Sourcing PMDC and Geared Motors",
+      "name": "DC Motor Manufacturer in Gujarat: Sourcing PMDC and Geared Motors",
       "description": "Looking for a DC motor manufacturer in Gujarat? See Globe Scott's Killa Pardi plant, what to check on a factory audit, and how to go from sample to production.",
       "url": "https://www.globescott.net/blog/dc-motor-manufacturer-in-gujarat/",
       "datePublished": "2026-12-08",
       "dateModified": "2026-12-08",
       "inLanguage": "en-IN",
       "articleSection": "Buyer Guides, Company, Manufacturing",
-      "keywords": "dc motor manufacturer in gujarat, dc motor manufacturers in gujarat, bldc motor manufacturer in gujarat, dc motor manufacturer ahmedabad, geared motor manufacturer gujarat, pmdc motor manufacturer gujarat, dc motor supplier vapi",
+      "keywords": "dc motor manufacturer in gujarat, dc motor manufacturers in gujarat, dc motor manufacturer ahmedabad, geared motor manufacturer gujarat, pmdc motor manufacturer gujarat, pmdc transaxle manufacturer gujarat, dc motor supplier vapi",
       "wordCount": 2345,
       "image": {
         "@id": "https://www.globescott.net/blog/dc-motor-manufacturer-in-gujarat/#primaryimage"
@@ -90,10 +90,10 @@ $extra_head_content = <<<'GSMJSONLD'
         },
         {
           "@type": "Question",
-          "name": "Is there a BLDC motor manufacturer in Gujarat?",
+          "name": "Does Globe Scott make transaxles and railway products in Gujarat?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes. Globe Scott Motors makes BLDC motors at its Killa Pardi plant in Valsad district: the G-BLDC 57/80 range (12–48 V DC, 30–400 W) and the G-BLDC 86/110 range (48–96 V and 310 V DC, 500–3,500 W), alongside PMDC and geared motors."
+            "text": "Yes. The Killa Pardi plant in Valsad district builds PMDC transaxles of up to 600 W with 7:1 or 10:1 reduction and an optional electromagnetic brake, used in cleaning machines, material handling, golf cars and small vehicles. It also makes railway signalling products, including point machine motors and electric lifting barriers, which RDSO inspects at the plant before dispatch."
           }
         },
         {
@@ -166,7 +166,7 @@ require_once __DIR__ . '/../includes/header.php';
 <div class="row">
 <div class="col-12 text-center">
 <div class="page-title header1-height">
-<h1>DC Motor Manufacturer in Gujarat: Sourcing PMDC, BLDC and Geared Motors</h1>
+<h1>DC Motor Manufacturer in Gujarat: Sourcing PMDC and Geared Motors</h1>
 <nav aria-label="breadcrumb">
 <ol class="breadcrumb justify-content-center"><li class="breadcrumb-item"><a class="home" href="/">Home</a></li><li class="breadcrumb-item"><a href="/blog/">Blog</a></li><li class="breadcrumb-item active" aria-current="page">DC Motor Manufacturer in Gujarat</li></ol> </nav>
 </div>
@@ -183,7 +183,7 @@ require_once __DIR__ . '/../includes/header.php';
 <div class="col-lg-8 blog-post-content">
 <div class="blog-wrapper">
 <div class="blog-details-content">
-<article class="post-2473 post type-post status-publish format-standard has-post-thumbnail hentry category-buyer-guides category-company tag-dc-motor-manufacturer-in-gujarat tag-pmdc-motors tag-bldc-motors tag-geared-motors tag-factory-audit tag-globe-scott-motors" id="post-2473">
+<article class="post-2473 post type-post status-publish format-standard has-post-thumbnail hentry category-buyer-guides category-company tag-dc-motor-manufacturer-in-gujarat tag-pmdc-motors tag-pmdc-transaxles tag-geared-motors tag-factory-audit tag-globe-scott-motors" id="post-2473">
 
 <img alt="DC motor manufacturer in Gujarat: Globe Scott Motors plant at GIDC Killa Pardi, Valsad" class="img-fluid full-thumb-img" src="/wp-content/uploads/2026/12/dc-motor-manufacturer-in-gujarat.jpg" width="1200" height="675" loading="eager" fetchpriority="high"/>
 
@@ -199,10 +199,10 @@ require_once __DIR__ . '/../includes/header.php';
 
 <p>Buyers who search for a <strong>DC motor manufacturer in Gujarat</strong> usually want three things: a factory they can visit, short and predictable transit, and an engineering team that will adapt a motor to their machine. This guide explains what Gujarat offers as a sourcing base, introduces Globe Scott Motors and its plant at Killa Pardi in Valsad district, and gives you a factory audit checklist and a sample-to-production plan you can use with any supplier.</p>
 
-<p>We make PMDC, BLDC and geared motors, and this page describes our own plant. The audit method, questions and checks work for any motor supplier you visit.</p>
+<p>We make PMDC motors, geared motors, PMDC transaxles and railway signalling products, and this page describes our own plant. The audit method, questions and checks work for any motor supplier you visit.</p>
 
 <div class="alert alert-info gsm-quick-summary" style="background-color: #f0f7fd; border-left: 4px solid #0056b3; padding: 15px; margin: 25px 0;">
-<strong>Quick Summary:</strong> Gujarat is one of India's largest manufacturing states: in the Annual Survey of Industries 2024-25 it had the second-highest number of registered factories (33,084) and 14.10 % of national manufacturing GVA. Globe Scott Motors, founded in 1985 as an Indo-US joint venture, makes PMDC motors from 25 to 3,000 W, spur, planetary and worm geared motors, and BLDC motors up to 3,500 W at GIDC Killa Pardi, Valsad district. On a factory visit, check incoming magnet tests, winding and assembly control, dynamometer test records, design support and packing. Then move through sample, prototype approval, pilot batch and production with a frozen specification at each step.
+<strong>Quick Summary:</strong> Gujarat is one of India's largest manufacturing states: in the Annual Survey of Industries 2024-25 it had the second-highest number of registered factories (33,084) and 14.10 % of national manufacturing GVA. Globe Scott Motors, founded in 1985 as an Indo-US joint venture, makes PMDC motors from 25 to 3,000 W, spur, planetary and worm geared motors, PMDC transaxles and railway signalling products at GIDC Killa Pardi, Valsad district. On a factory visit, check incoming magnet tests, winding and assembly control, dynamometer test records, design support and packing. Then move through sample, prototype approval, pilot batch and production with a frozen specification at each step.
 </div>
 
 <h2>Why Buyers Look for a DC Motor Manufacturer in Gujarat</h2>
@@ -273,8 +273,8 @@ require_once __DIR__ . '/../includes/header.php';
 <tbody>
 <tr><td><strong>PMDC motors</strong></td><td>25&ndash;3,000 W; 12&ndash;220 V DC</td><td>Intermittent or continuous duty; EMI suppression standard on many motors; encoders and electromagnetic brakes on request</td></tr>
 <tr><td><strong>Geared motors</strong></td><td>Spur, planetary and worm gearboxes</td><td>Motor and gearbox assembled and tested as one unit</td></tr>
-<tr><td><strong>G-BLDC 57/80</strong></td><td>12&ndash;48 V DC; 30&ndash;400 W; 0.10&ndash;1.30 Nm</td><td>IP54 standard, IP65 optional; for AGVs, conveyors, medical pumps</td></tr>
-<tr><td><strong>G-BLDC 86/110</strong></td><td>48&ndash;96 V and 310 V DC; 500&ndash;3,500 W; 1.6&ndash;11.2 Nm</td><td>IP55/IP65/IP67; for e-rickshaws, winches, blowers, solar pumps</td></tr>
+<tr><td><strong>PMDC geared motors</strong></td><td>Up to 600 W; 7:1 and 10:1 reduction</td><td>Parallel-shaft steel gearbox; electromagnetic brake available; for trolleys, welding machines and small vehicles</td></tr>
+<tr><td><strong>PMDC transaxles</strong></td><td>Up to 600 W; 7:1 and 10:1 reduction; 20 mm axles</td><td>Electromagnetic brake available; for cleaning machines, material handling, golf cars and small vehicles</td></tr>
 <tr><td><strong>Railway signalling</strong></td><td>Point machine motors, lifting barriers</td><td>RDSO inspection at the plant before dispatch</td></tr>
 </tbody>
 </table>
@@ -337,7 +337,7 @@ require_once __DIR__ . '/../includes/header.php';
 <p>Ask to see winding parameters for a running job, how commutator or hall-sensor alignment is set, and how a wrong part is prevented from reaching the line. Look for work instructions at the station, not in a file in the office.</p>
 
 <h3>3. Testing and test records</h3>
-<p>Ask which tests every motor gets and which are done on samples. At Globe Scott every PMDC motor is run on a dynamometer to verify output and efficiency, with back-to-back test facilities and endurance runs at rated load for brush and bearing life. Our BLDC motors are surge and hi-pot tested at 2,500 V and dynamically balanced to ISO 1940 G2.5. Ask to take a sample test sheet away. Our article on <a href="/blog/electric-motor-testing-standards-before-a-unit-ships/">what happens before a unit ships</a> explains each test.</p>
+<p>Ask which tests every motor gets and which are done on samples. At Globe Scott every PMDC motor is run on a dynamometer to verify output and efficiency, with back-to-back test facilities and endurance runs at rated load for brush and bearing life. Our IP67 point machine motors for Indian Railways are tested 100 % by our in-house and RDSO teams to RDSO specification IRS:S 37/2022. Ask to take a sample test sheet away. Our article on <a href="/blog/electric-motor-testing-standards-before-a-unit-ships/">what happens before a unit ships</a> explains each test.</p>
 
 <h3>4. Engineering and design support</h3>
 <p>Ask who will own your drawing, how changes are controlled and how quickly a modified sample can be built. A tool room and machining on site shorten the loop for shafts, flanges and fixtures.</p>
@@ -417,8 +417,8 @@ Freeze the specification before you approve the pilot batch. Most delays in cust
 <h3>Q1. How do I choose a DC motor manufacturer in Gujarat?</h3>
 <p>Start with a written specification, then visit shortlisted plants. Check incoming magnet and material tests, winding and assembly control, which tests every motor gets, the test records for recent batches, design support and packing. Score each area, weight testing and process control heavily, and approve a pilot batch before committing to production.</p>
 
-<h3>Q2. Is there a BLDC motor manufacturer in Gujarat?</h3>
-<p>Yes. Globe Scott Motors makes BLDC motors at its Killa Pardi plant in Valsad district: the G-BLDC 57/80 range (12&ndash;48 V DC, 30&ndash;400 W) and the G-BLDC 86/110 range (48&ndash;96 V and 310 V DC, 500&ndash;3,500 W), alongside PMDC and geared motors.</p>
+<h3>Q2. Does Globe Scott make transaxles and railway products in Gujarat?</h3>
+<p>Yes. The Killa Pardi plant in Valsad district builds PMDC transaxles of up to 600 W with 7:1 or 10:1 reduction and an optional electromagnetic brake, used in cleaning machines, material handling, golf cars and small vehicles. It also makes railway signalling products, including point machine motors and electric lifting barriers, which RDSO inspects at the plant before dispatch.</p>
 
 <h3>Q3. Is Globe Scott a DC motor manufacturer near Ahmedabad?</h3>
 <p>Our plant is in south Gujarat at GIDC Killa Pardi, about 281 km south of Ahmedabad in a straight line, and further by road. Buyers in Ahmedabad can start with a specification and a sample, and arrange a plant visit to witness tests before approving production.</p>
@@ -438,12 +438,12 @@ Freeze the specification before you approve the pilot batch. Most delays in cust
 
 <p>Gujarat gives motor buyers a large, established manufacturing base, and the right supplier proves itself on the shop floor. Write the specification, visit, ask for evidence at each station, score what you see and move from sample to production with a frozen specification at every step.</p>
 
-<p>If our Killa Pardi plant is on your shortlist, share your requirement through our <a href="/contact-us/">engineering enquiry page</a> and we will propose a PMDC, BLDC or geared motor and arrange a visit.</p>
+<p>If our Killa Pardi plant is on your shortlist, share your requirement through our <a href="/contact-us/">engineering enquiry page</a> and we will propose a PMDC motor, geared motor or transaxle and arrange a visit.</p>
 
 <div class="wp-block-columns are-vertically-aligned-center mr-top" style="background: #f8f9fa; border: 1px solid #dee2e6; border-radius: 8px; padding: 25px; margin: 30px 0;">
 <div class="wp-block-column is-vertically-aligned-center" style="flex-basis:66.66%">
 <h3 class="has-text-align-center" style="margin-top: 0;"><strong>Planning to Source DC Motors from Gujarat?</strong></h3>
-<p style="margin-bottom: 0;">Send us your supply voltage, torque and speed, duty cycle, mounting and annual quantity. Globe Scott engineers will propose a PMDC, BLDC or geared motor with performance data and a drawing, and arrange a visit to our Killa Pardi plant.</p>
+<p style="margin-bottom: 0;">Send us your supply voltage, torque and speed, duty cycle, mounting and annual quantity. Globe Scott engineers will propose a PMDC or geared PMDC motor with performance data and a drawing, and arrange a visit to our Killa Pardi plant.</p>
 </div>
 <div class="wp-block-column is-vertically-aligned-center text-center" style="flex-basis:33.33%">
 <div class="wp-block-buttons">
@@ -453,7 +453,7 @@ Freeze the specification before you approve the pilot batch. Most delays in cust
 </div>
 
 <div class="tags-list">
-<strong>Tags:</strong> DC Motor Manufacturer in Gujarat, PMDC Motors, BLDC Motors, Geared Motors, Factory Audit, Globe Scott Motors
+<strong>Tags:</strong> DC Motor Manufacturer in Gujarat, PMDC Motors, PMDC Transaxles, Geared Motors, Factory Audit, Globe Scott Motors
 </div>
 
 </div>
@@ -506,7 +506,6 @@ Freeze the specification before you approve the pilot batch. Most delays in cust
 <h3 class="widget-title">Engineered Motor Solutions</h3>
 <ul>
 <li><a href="/products-pmdc-motors/">PMDC Motors (15W &ndash; 1500W)</a></li>
-<li><a href="/products-bldc-motors/">Brushless DC (BLDC) Motors</a></li>
 <li><a href="/products-geared-motors/">Industrial Geared Motors</a></li>
 <li><a href="/products-pmdc-geared-motors/">PMDC Geared Motors</a></li>
 <li><a href="/products-pmdc-transaxle/">PMDC Transaxles</a></li>

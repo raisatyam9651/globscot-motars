@@ -199,7 +199,7 @@ require_once __DIR__ . '/../includes/header.php';
 
 <p>Ask engineering students to list the <strong>types of DC motor</strong> and most will recite the textbook four: series, shunt, compound and permanent magnet. That list explains how the field is produced, but not what an Indian OEM buys today, when ceiling fans, e-rickshaws, hospital beds and railway lifting barriers all run on DC motors unlike the machines in a university lab.</p>
 
-<p>This guide covers both: each type with its torque&ndash;speed equation, where it is used, how speed regulation compares, and a selection flow from load to motor type. For deeper background, see our explainers on the <a href="/what-is-pmdc-motor/">PMDC motor</a> and the <a href="/what-is-bldc-motor/">BLDC motor</a>.</p>
+<p>This guide covers both: each type with its torque&ndash;speed equation, where it is used, how speed regulation compares, and a selection flow from load to motor type. For deeper background, see our explainer on the <a href="/blog/what-is-pmdc-motor/">PMDC motor</a> and our <a href="/blog/pmdc-motor-vs-bldc-motor-comparison/">PMDC vs BLDC motor comparison</a>.</p>
 
 <div class="alert alert-info gsm-quick-summary" style="background-color: #f0f7fd; border-left: 4px solid #0056b3; padding: 15px; margin: 25px 0;">
 <strong>Quick Summary:</strong> DC motors are classified by how the field is produced: wound-field (series, shunt, compound or separately excited), permanent magnet (PMDC) or brushless with electronic commutation (BLDC). Series motors give very high starting torque but race when unloaded; shunt and PMDC motors hold speed well; compound motors sit between them. Below a few kilowatts, PMDC and BLDC motors with electronic controllers have largely replaced wound-field designs because they are smaller, more efficient and easier to control.
@@ -278,7 +278,7 @@ require_once __DIR__ . '/../includes/header.php';
 
 <p>A BLDC motor turns the PMDC motor inside out: rotor magnets, stator windings and a controller that switches phase currents using hall sensors or back-EMF sensing. Through its controller it shows the same linear permanent magnet characteristic, without brush wear, sparking or commutator speed limits.</p>
 
-<p>BLDC has become the default for long-running and efficiency-sensitive loads. The Bureau of Energy Efficiency made star labelling mandatory for ceiling fans from 1 January 2023, and five-star fans, which use BLDC motors, draw roughly 30&ndash;35 W according to <a href="https://india.mongabay.com/2023/08/the-humble-ceiling-fan-could-save-money-and-emissions-but-mainstreaming-its-energy-efficiency-is-a-work-in-progress/" target="_blank" rel="noopener">reporting by Mongabay India</a>. BLDC motors also drive e-rickshaws, AGVs, solar pumps and HVAC blowers; our <a href="/products-bldc-motors/">BLDC motors</a> span 12&ndash;310 V DC and 30&ndash;3,500 W.</p>
+<p>BLDC has become the default for long-running and efficiency-sensitive loads. The Bureau of Energy Efficiency made star labelling mandatory for ceiling fans from 1 January 2023, and five-star fans, which use BLDC motors, draw roughly 30&ndash;35 W according to <a href="https://india.mongabay.com/2023/08/the-humble-ceiling-fan-could-save-money-and-emissions-but-mainstreaming-its-energy-efficiency-is-a-work-in-progress/" target="_blank" rel="noopener">reporting by Mongabay India</a>. BLDC motors also drive e-rickshaws, AGVs, solar pumps and HVAC blowers.</p>
 
 <h3>Coreless (Ironless) DC Motor</h3>
 
@@ -337,7 +337,7 @@ require_once __DIR__ . '/../includes/header.php';
 </table>
 </div>
 
-<p>Our own products show the modern split: our railway electric lifting barriers use a 90 W, 1,500 rpm PMDC motor in each pedestal, customers fit our PMDC motors in hospital bed actuators and pumping units, and our BLDC range serves EV traction, AGVs, fans and solar pumps.</p>
+<p>Our own products show where PMDC still fits: our railway electric lifting barriers use a 90 W, 1,500 rpm PMDC motor in each pedestal, and customers fit our PMDC motors in hospital bed actuators and pumping units.</p>
 
 <!-- In-Content Lead Magnet Callout Card -->
 <div class="gsm-lead-magnet-callout" style="background: linear-gradient(135deg, #0b2545 0%, #134074 100%); color: #ffffff; border-radius: 10px; padding: 25px 30px; margin: 35px 0; box-shadow: 0 10px 25px rgba(11, 37, 69, 0.15); display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 20px;">
@@ -438,12 +438,12 @@ Describe the load in torque and speed, not horsepower alone: two motors of equal
 
 <p>The textbook types of DC motor describe field connections, but the load decides the choice. Series motors give torque but must never run unloaded; shunt and separately excited motors hold speed; compound motors handle shock loads. For most new machines below a few kilowatts the decision narrows to PMDC or BLDC, with or without a gearbox, plus a controller that supplies the starting torque and speed control.</p>
 
-<p>Share your load profile and supply voltage through our <a href="/contact-us/">engineering enquiry page</a> and our engineers will suggest a motor type, frame and gear ratio.</p>
+<p>Share your load profile and supply voltage through our <a href="/contact-us/">engineering enquiry page</a> and our engineers will suggest a motor type, frame and gear ratio. Globe Scott Motors makes brushed PMDC and geared motors; we do not manufacture BLDC motors.</p>
 
 <div class="wp-block-columns are-vertically-aligned-center mr-top" style="background: #f8f9fa; border: 1px solid #dee2e6; border-radius: 8px; padding: 25px; margin: 30px 0;">
 <div class="wp-block-column is-vertically-aligned-center" style="flex-basis:66.66%">
 <h3 class="has-text-align-center" style="margin-top: 0;"><strong>Not Sure Which Type of DC Motor Fits Your Machine?</strong></h3>
-<p style="margin-bottom: 0;">Send us your load torque and speed, duty cycle, supply voltage, running hours per day and operating environment. Globe Scott engineers will recommend a PMDC, BLDC or geared motor from our 15 W to 3,500 W ranges and propose a standard or custom design.</p>
+<p style="margin-bottom: 0;">Send us your load torque and speed, duty cycle, supply voltage, running hours per day and operating environment. Globe Scott engineers will recommend a PMDC or geared motor from our ranges and propose a standard or custom design.</p>
 </div>
 <div class="wp-block-column is-vertically-aligned-center text-center" style="flex-basis:33.33%">
 <div class="wp-block-buttons">
@@ -506,7 +506,6 @@ Describe the load in torque and speed, not horsepower alone: two motors of equal
 <h3 class="widget-title">Engineered Motor Solutions</h3>
 <ul>
 <li><a href="/products-pmdc-motors/">PMDC Motors (15W &ndash; 1500W)</a></li>
-<li><a href="/products-bldc-motors/">Brushless DC (BLDC) Motors</a></li>
 <li><a href="/products-geared-motors/">Industrial Geared Motors</a></li>
 <li><a href="/products-pmdc-geared-motors/">PMDC Geared Motors</a></li>
 <li><a href="/products-pmdc-transaxle/">PMDC Transaxles</a></li>

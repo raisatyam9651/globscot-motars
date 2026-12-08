@@ -101,39 +101,11 @@ $all_posts = [
         'image' => '/wp-content/uploads/2026/12/motor-hp-to-kw-watts-conversion-chart.jpg'
     ],
     [
-        'title' => 'Hall Sensor vs Sensorless BLDC Motor: How Each Works and Which to Choose',
-        'url' => '/blog/hall-sensor-vs-sensorless-bldc-motor/',
-        'date' => '',
-        'excerpt' => 'How a hall sensor in BLDC motor control sets commutation, where sensorless start-up fails, plus a decision table for fans, pumps, EVs and AGVs.',
-        'image' => '/wp-content/uploads/2026/12/hall-sensor-vs-sensorless-bldc-motor.jpg'
-    ],
-    [
-        'title' => 'BLDC vs Induction Motor: Efficiency, Cost and Which Is Better',
-        'url' => '/blog/bldc-vs-induction-motor-efficiency-cost/',
-        'date' => '',
-        'excerpt' => 'BLDC vs induction motor with real numbers: fan and 1 kW blower running costs at ₹8/kWh, BEE star ratings, part-load efficiency and where induction still wins.',
-        'image' => '/wp-content/uploads/2026/12/bldc-vs-induction-motor-efficiency-cost.jpg'
-    ],
-    [
-        'title' => 'BLDC Motor Lifespan: How Long Do Brushless Motors Last and What Shortens It?',
-        'url' => '/blog/bldc-motor-lifespan-how-long-do-they-last/',
-        'date' => '',
-        'excerpt' => 'BLDC motor lifespan explained: bearing L10 life with the ISO 281 formula, grease, insulation and capacitor ageing, magnets, ingress and a long-life checklist.',
-        'image' => '/wp-content/uploads/2026/12/bldc-motor-lifespan-how-long-do-they-last.jpg'
-    ],
-    [
         'title' => 'Treadmill Motor AC vs DC: Which Is Better and What the HP Rating Really Means',
         'url' => '/blog/treadmill-motor-ac-vs-dc/',
         'date' => '',
         'excerpt' => 'Treadmill motor AC or DC? Compare 180 V PMDC, AC with VFD and BLDC drives, see why CHP beats peak HP, and size the motor with a worked 100 kg runner example.',
         'image' => '/wp-content/uploads/2026/12/treadmill-motor-ac-vs-dc.jpg'
-    ],
-    [
-        'title' => 'E-Rickshaw Motor Guide: BLDC vs PMDC, 1000W vs 1200W vs 1500W',
-        'url' => '/blog/e-rickshaw-motor-bldc-1000w-1200w-guide/',
-        'date' => '',
-        'excerpt' => 'E rickshaw motor sizing for Indian OEMs and fleets: BLDC vs PMDC, 1000W vs 1200W vs 1500W, 48V vs 60V, controller limits and a worked 1-in-10 ramp example.',
-        'image' => '/wp-content/uploads/2026/12/e-rickshaw-motor-bldc-1000w-1200w-guide.jpg'
     ],
     [
         'title' => 'Electric Wheelchair Motor: Choosing a 24V Geared DC Motor with Brake',
@@ -220,13 +192,6 @@ $all_posts = [
         'image' => '/wp-content/uploads/2026/12/geared-motor-price-in-india-cost-guide.jpg'
     ],
     [
-        'title' => 'BLDC Motor Price in India: What a 250W to 3kW Motor Costs and Why',
-        'url' => '/blog/bldc-motor-price-in-india-cost-factors/',
-        'date' => '',
-        'excerpt' => 'BLDC motor price in India explained: dated listing bands for 100 W to 3 kW, what magnets, controllers and testing add, and a payback example in rupees.',
-        'image' => '/wp-content/uploads/2026/12/bldc-motor-price-in-india-cost-factors.jpg'
-    ],
-    [
         'title' => 'DC Motor HSN Code and GST Rate: 8501, Geared Motors and Controllers Explained',
         'url' => '/blog/dc-motor-hsn-code-gst-rate/',
         'date' => '',
@@ -234,7 +199,7 @@ $all_posts = [
         'image' => '/wp-content/uploads/2026/12/dc-motor-hsn-code-gst-rate.jpg'
     ],
     [
-        'title' => 'DC Motor Manufacturer in Gujarat: Sourcing PMDC, BLDC and Geared Motors',
+        'title' => 'DC Motor Manufacturer in Gujarat: Sourcing PMDC and Geared Motors',
         'url' => '/blog/dc-motor-manufacturer-in-gujarat/',
         'date' => '',
         'excerpt' => 'Looking for a DC motor manufacturer in Gujarat? See Globe Scott\'s Killa Pardi plant, what to check on a factory audit, and how to go from sample to production.',
@@ -682,13 +647,6 @@ $all_posts = [
         'image' => '/wp-content/uploads/2020/02/material-handling-300x217-1.jpg'
     ],
     [
-        'title' => 'BLDC Motor Manufacturer in India: Applications, Benefits & Selection Guide',
-        'url' => '/blog/bldc-motor-manufacturer-in-india-guide/',
-        'date' => 'July 1, 2026',
-        'excerpt' => 'Buyer guide to Brushless DC (BLDC) motors in India. Covers high energy efficiency, low noise, maintenance-free operation, industrial applications, and sourcing tips.',
-        'image' => '/wp-content/uploads/2020/02/BRUSH-LESS-DC-MOTOR-FOR-RAILWAY-CARRIAGE-FANS-550x367.png'
-    ],
-    [
         'title' => 'BLDC Motor vs PMDC Motor: Efficiency, Cost, Speed & Maintenance Comparison',
         'url' => '/blog/bldc-motor-vs-pmdc-motor-efficiency-cost-maintenance/',
         'date' => 'June 28, 2026',
@@ -701,13 +659,6 @@ $all_posts = [
         'date' => 'June 25, 2026',
         'excerpt' => 'Engineering guide to selecting DC motors for automatic doors & sliding gates. Learn torque sizing, gear ratios, self-locking worm gearheads & encoder feedback.',
         'image' => '/wp-content/uploads/2020/02/PMDC-GEARED-MOTORS.png'
-    ],
-    [
-        'title' => 'How to Select a BLDC Motor for Industrial Applications',
-        'url' => '/blog/how-to-select-bldc-motor-industrial-applications/',
-        'date' => 'June 25, 2026',
-        'excerpt' => 'Step-by-step engineering roadmap for selecting Brushless DC motors. Learn how to calculate continuous vs peak torque, select Hall sensor drives, and match supply voltages.',
-        'image' => '/wp-content/uploads/2020/02/BRUSH-LESS-DC-MOTOR-FOR-RAILWAY-CARRIAGE-FANS-550x367.png'
     ],
     [
         'title' => 'PMDC Motors for Pumps: Benefits, Applications & Selection Guide',

@@ -68,8 +68,8 @@ require_once __DIR__ . '/includes/header.php';
 <strong>Tags:</strong> DC Motors </div>
 </div>
 </article><div class="post-navigation">
-<div class="row no-gutters"><div class="col-md-6"><div class="post-previous"> <a class="single-post-nav" href="advantages-of-using-bldc-motor-for-micro-and-macro-applications/">
-<h4 class="post-title">Advantages of using bldc motor for micro and macro applications.</h4>
+<div class="row no-gutters"><div class="col-md-6"><div class="post-previous"> <a class="single-post-nav" href="/dc-motor-maintenance/">
+<h4 class="post-title">DC motor maintenance.</h4>
 <h3 class="post-nav-title icon-left"><i class="fa fa-long-arrow-left"></i> Previous Post</h3>
 </a>
 </div></div><div class="col-md-6"><div class="post-next"></div></div></div></div> <div class="no-padding comment-area-page">
@@ -115,12 +115,6 @@ require_once __DIR__ . '/includes/header.php';
 <a aria-current="page" href="case-study/">Case Study</a>
 </li>
 <li>
-<a href="advantages-of-using-bldc-motor-for-micro-and-macro-applications/">Advantages of using bldc motor for micro and macro applications.</a>
-</li>
-<li>
-<a href="what-is-bldc-motor/">What is bldc motor?</a>
-</li>
-<li>
 <a href="dc-motor-maintenance/">DC motor maintenance.</a>
 </li>
 <li>
@@ -138,22 +132,6 @@ require_once __DIR__ . '/includes/header.php';
 </div>
 <div class="rc-post-content">
 <h4><a href="case-study/">Case Study</a></h4>
-</div>
-</li>
-<li>
-<div class="rc-post-thumb">
-<a href="advantages-of-using-bldc-motor-for-micro-and-macro-applications/"><img alt="ADVANTAGES OF USING BLDC MOTOR FOR MICRO AND MACRO APPLICATIONS" class="attachment-rounding-thumb size-rounding-thumb wp-post-image" height="80" loading="lazy" src="wp-content/uploads/2020/02/blog-image-min-100x80.png" width="100"/></a>
-</div>
-<div class="rc-post-content">
-<h4><a href="advantages-of-using-bldc-motor-for-micro-and-macro-applications/">Advantages of using bldc motor for micro and macro applications.</a></h4>
-</div>
-</li>
-<li>
-<div class="rc-post-thumb">
-<a href="what-is-bldc-motor/"><img alt="WHAT IS BLDC MOTOR" class="attachment-rounding-thumb size-rounding-thumb wp-post-image" height="80" loading="lazy" src="wp-content/uploads/2020/02/blog1-min-1-100x80.png" width="100"/></a>
-</div>
-<div class="rc-post-content">
-<h4><a href="what-is-bldc-motor/">What is bldc motor?</a></h4>
 </div>
 </li>
 </ul>

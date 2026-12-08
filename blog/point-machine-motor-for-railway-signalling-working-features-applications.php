@@ -97,7 +97,7 @@ require_once __DIR__ . '/../includes/header.php';
 <h2>3. Applications & RDSO Compliance in India</h2>
 <p>Point machine motors are used across mainline railway tracks, metro rail networks, industrial sidings, and freight corridors. In India, point machine motors must strictly adhere to **RDSO Specification IRS S-24 and S-37**.</p>
 
-<p>For high-torque industrial reduction drives, explore our <a href="/products-pmdc-geared-motors/">PMDC Geared Motor Manufacturer in India</a> range or browse our <a href="/products-geared-motors/">Geared Motor Manufacturer in India</a> collection. For maintenance protocols on brushed motors, see our <a href="/dc-motor-maintenance/">DC motor maintenance and brush inspection guide</a>. For a broader overview of DC motor benefits, read our guide on <a href="/benefits-of-using-dc-motors/">key benefits of using DC motors</a> or review <a href="/blog/what-is-pmdc-motor/">what is a PMDC motor and its working principle</a>. For brushless alternatives, check our <a href="/products-bldc-motors/">BLDC Motor Manufacturer in India</a> offerings.</p>
+<p>For high-torque industrial reduction drives, explore our <a href="/products-pmdc-geared-motors/">PMDC Geared Motor Manufacturer in India</a> range or browse our <a href="/products-geared-motors/">Geared Motor Manufacturer in India</a> collection. For maintenance protocols on brushed motors, see our <a href="/dc-motor-maintenance/">DC motor maintenance and brush inspection guide</a>. For a broader overview of DC motor benefits, read our guide on <a href="/benefits-of-using-dc-motors/">key benefits of using DC motors</a> or review <a href="/blog/what-is-pmdc-motor/">what is a PMDC motor and its working principle</a>.</p>
 
 <hr/>
 

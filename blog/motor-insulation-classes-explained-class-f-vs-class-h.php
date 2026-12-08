@@ -292,7 +292,7 @@ require_once __DIR__ . '/../includes/header.php';
 
 <h2>A Note on Brushed DC Machines Specifically</h2>
 
-<p>In a permanent magnet DC motor the windings are in the rotating armature, so their heat has to cross an air gap before it reaches the housing. That makes thermal management genuinely harder than in a brushless machine, where the windings sit on the outer stator and conduct straight into the casing. It is one reason continuous high-load duty tends to favour brushless, as set out in <a href="/blog/pmdc-vs-bldc-motor-application-fit-guide/">our PMDC versus BLDC application fit guide</a>. Where thermal duty rather than cost is the binding constraint, our <a href="/products-bldc-motors/">brushless DC motor range</a> is usually the better starting point, and the long-run service implications are compared in <a href="/blog/brushed-vs-brushless-motor-maintenance-comparison/">the brushed versus brushless maintenance article</a>.</p>
+<p>In a permanent magnet DC motor the windings are in the rotating armature, so their heat has to cross an air gap before it reaches the housing. That makes thermal management genuinely harder than in a brushless machine, where the windings sit on the outer stator and conduct straight into the casing. It is one reason continuous high-load duty tends to favour brushless, as set out in <a href="/blog/pmdc-vs-bldc-motor-application-fit-guide/">our PMDC versus BLDC application fit guide</a>. Where thermal duty rather than cost is the binding constraint, a brushless DC motor is usually the better starting point, and the long-run service implications are compared in <a href="/blog/brushed-vs-brushless-motor-maintenance-comparison/">the brushed versus brushless maintenance article</a>. Globe Scott Motors makes brushed PMDC and geared motors; we do not manufacture BLDC motors.</p>
 
 <p>Sustained overtemperature in a permanent magnet machine also risks the magnets themselves. Ferrite and NdFeB grades have their own maximum working temperatures, and irreversible demagnetisation above them permanently reduces torque. Magnet quality control is therefore part of thermal reliability, which is why residual flux density and coercive force are checked on incoming batches, as described in <a href="/blog/electric-motor-testing-standards-before-a-unit-ships/">our motor testing sequence</a>.</p>
 
@@ -398,7 +398,6 @@ require_once __DIR__ . '/../includes/header.php';
 <h3 class="widget-title">Explore Our Motors</h3>
 <ul>
 <li><a href="/products-pmdc-motors/">PMDC Motors (25W&ndash;3000W)</a></li>
-<li><a href="/products-bldc-motors/">BLDC Motors</a></li>
 <li><a href="/products-geared-motors/">Geared Motors</a></li>
 <li><a href="/products-pmdc-geared-motors/">PMDC Geared Motors</a></li>
 <li><a href="/products-pmdc-transaxle/">PMDC Transaxles</a></li>

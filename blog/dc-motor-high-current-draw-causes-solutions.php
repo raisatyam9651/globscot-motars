@@ -353,7 +353,7 @@ Use a Hall-effect clamp meter with a true DC range, zeroed before clamping; ordi
 <li><strong>Fuse or circuit breaker</strong> protects the cable and controller against short circuits. It must be rated for DC at the system voltage, must ride through legitimate starting current and must not exceed the cable's current rating.</li>
 </ul>
 
-<p>Our <a href="/products-geared-motors/">industrial geared motors</a> can be specified with electronic controls and EMI suppression filters, and <a href="/products-bldc-motors/">BLDC motors</a> come with matched drivers that manage current electronically. The <a href="/blog/electric-motor-testing-standards-before-a-unit-ships/">motor testing carried out before a unit ships</a> establishes the no-load and loaded currents that serve as your baseline.</p>
+<p>Our <a href="/products-geared-motors/">industrial geared motors</a> can be specified with electronic controls and EMI suppression filters, and BLDC motors come with matched drivers that manage current electronically. The <a href="/blog/electric-motor-testing-standards-before-a-unit-ships/">motor testing carried out before a unit ships</a> establishes the no-load and loaded currents that serve as your baseline.</p>
 
 <hr/>
 
@@ -449,7 +449,6 @@ Use a Hall-effect clamp meter with a true DC range, zeroed before clamping; ordi
 <h3 class="widget-title">Engineered Motor Solutions</h3>
 <ul>
 <li><a href="/products-pmdc-motors/">PMDC Motors (15W &ndash; 1500W)</a></li>
-<li><a href="/products-bldc-motors/">Brushless DC (BLDC) Motors</a></li>
 <li><a href="/products-geared-motors/">Industrial Geared Motors</a></li>
 <li><a href="/products-pmdc-geared-motors/">PMDC Geared Motors</a></li>
 <li><a href="/products-pmdc-transaxle/">PMDC Transaxles</a></li>

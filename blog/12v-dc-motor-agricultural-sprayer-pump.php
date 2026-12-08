@@ -385,7 +385,7 @@ At the end of every spraying day, run half a tank of clean water through the pum
 Measure current at your pump's real spraying pressure before choosing a battery or motor. Litres per charge equal usable battery energy times overall efficiency, divided by pressure, so efficiency and pressure setting matter more than motor wattage on the label.
 </div>
 
-<p>Globe Scott's A60 series PMDC motors cover 15&ndash;75 W at 12 V and higher voltages, with ferrite magnets, S1 to S3 duty, IP20&ndash;IP44 standard enclosures with IP54 optional, and a totally enclosed brush housing designed for quick brush replacement. That range fits single-pump knapsack sprayers. The A80 series (45&ndash;200 W) suits trolley and high-flow sprayers, and our G-BLDC 57/80 brushless series (12&ndash;48 V, 30&ndash;400 W, IP54 standard) covers brushless designs. We supply the motor; integration with your pump head, including shaft, flange and eccentric fit, is agreed during development. For pump duties in general, see our <a href="/blog/pmdc-motors-for-pumps-benefits-applications-selection-guide/">PMDC motors for pumps</a> guide.</p>
+<p>Globe Scott's A60 series PMDC motors cover 15&ndash;75 W at 12 V and higher voltages, with ferrite magnets, S1 to S3 duty, IP20&ndash;IP44 standard enclosures with IP54 optional, and a totally enclosed brush housing designed for quick brush replacement. That range fits single-pump knapsack sprayers. The A80 series (45&ndash;200 W) suits trolley and high-flow sprayers. We supply the motor; integration with your pump head, including shaft, flange and eccentric fit, is agreed during development. For pump duties in general, see our <a href="/blog/pmdc-motors-for-pumps-benefits-applications-selection-guide/">PMDC motors for pumps</a> guide.</p>
 
 <hr/>
 
@@ -418,7 +418,7 @@ Measure current at your pump's real spraying pressure before choosing a battery 
 <div class="wp-block-columns are-vertically-aligned-center mr-top" style="background: #f8f9fa; border: 1px solid #dee2e6; border-radius: 8px; padding: 25px; margin: 30px 0;">
 <div class="wp-block-column is-vertically-aligned-center" style="flex-basis:66.66%">
 <h3 class="has-text-align-center" style="margin-top: 0;"><strong>Building a Battery Sprayer Range?</strong></h3>
-<p style="margin-bottom: 0;">Send us your pump type and displacement, spraying and cut-out pressures, flow, measured current, battery type and capacity, target runtime, mounting and shaft details, and expected annual volumes. Globe Scott engineers will propose a 12 V PMDC or BLDC motor with the sealing, magnet and brush specification to match.</p>
+<p style="margin-bottom: 0;">Send us your pump type and displacement, spraying and cut-out pressures, flow, measured current, battery type and capacity, target runtime, mounting and shaft details, and expected annual volumes. Globe Scott engineers will propose a 12 V PMDC motor with the sealing, magnet and brush specification to match.</p>
 </div>
 <div class="wp-block-column is-vertically-aligned-center text-center" style="flex-basis:33.33%">
 <div class="wp-block-buttons">
@@ -481,7 +481,6 @@ Measure current at your pump's real spraying pressure before choosing a battery 
 <h3 class="widget-title">Engineered Motor Solutions</h3>
 <ul>
 <li><a href="/products-pmdc-motors/">PMDC Motors (15W &ndash; 1500W)</a></li>
-<li><a href="/products-bldc-motors/">Brushless DC (BLDC) Motors</a></li>
 <li><a href="/products-geared-motors/">Industrial Geared Motors</a></li>
 <li><a href="/products-pmdc-geared-motors/">PMDC Geared Motors</a></li>
 <li><a href="/products-pmdc-transaxle/">PMDC Transaxles</a></li>

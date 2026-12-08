@@ -125,7 +125,7 @@ $extra_head_content = <<<'GSMJSONLD'
           "name": "When does switching to a BLDC motor make sense for more torque?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "A BLDC motor is worth considering when the load has short, high torque peaks over a modest average, when speed must hold tightly under changing load, or when brush wear is already a maintenance burden. With a matched driver it offers flat torque up to rated speed and a peak capability that is often two to three times continuous torque, as with our BLDC motors ."
+            "text": "A BLDC motor is worth considering when the load has short, high torque peaks over a modest average, when speed must hold tightly under changing load, or when brush wear is already a maintenance burden. With a matched driver it offers flat torque up to rated speed and a peak capability that is often two to three times continuous torque."
           }
         },
         {
@@ -289,7 +289,7 @@ Use the motor as a torque transducer. Log the steady current \( I \) under load,
 
 <div class="gsm-equation">\[ V_{min} \ge K_e\,\omega_{pk} + I_{pk}\,R_a + V_{b} \]</div>
 
-<p>BLDC motors behave differently: torque is roughly flat up to rated speed, and the driver's current limit sets a peak often two to three times the continuous value. Our <a href="/products-bldc-motors/">BLDC motors</a> in the G-BLDC 57/80 series, for example, are rated up to 1.30 Nm continuous with 3.8 Nm peak.</p>
+<p>BLDC motors behave differently: torque is roughly flat up to rated speed, and the driver's current limit sets a peak often two to three times the continuous value.</p>
 
 <hr/>
 
@@ -415,7 +415,7 @@ Upsizing changes the problem. Put the new rotor inertia back into the calculatio
 <p>It can be, within limits. Available peak torque rises in proportion to the current limit, but heating rises with current squared, and very high current pulses can partially demagnetise the ferrite magnets of a PMDC motor and accelerate brush wear. Stay within the manufacturer's permitted peak current and confirm that the RMS torque of the cycle still sits inside the continuous rating.</p>
 
 <h3>Q6. When does switching to a BLDC motor make sense for more torque?</h3>
-<p>A BLDC motor is worth considering when the load has short, high torque peaks over a modest average, when speed must hold tightly under changing load, or when brush wear is already a maintenance burden. With a matched driver it offers flat torque up to rated speed and a peak capability that is often two to three times continuous torque, as with our <a href="/products-bldc-motors/">BLDC motors</a>.</p>
+<p>A BLDC motor is worth considering when the load has short, high torque peaks over a modest average, when speed must hold tightly under changing load, or when brush wear is already a maintenance burden. With a matched driver it offers flat torque up to rated speed and a peak capability that is often two to three times continuous torque.</p>
 
 <h3>Q7. What service factor should I use when upsizing a geared motor?</h3>
 <p>Apply the service factor to the gearbox rating rather than as a blanket multiplier on every calculation. Typical values run from about 1.0–1.25 for smooth, uniform loads to 1.25–1.5 for moderate shock and 1.75–2.0 for heavy shock or frequent reversing, rising with hours per day and starts per hour. Size the motor itself on RMS torque at 80–90 % of rating and peaks within the current-limited torque.</p>
@@ -426,12 +426,12 @@ Upsizing changes the problem. Put the new rotor inertia back into the calculatio
 
 <p>When a machine outgrows its drive, start with numbers rather than catalogues. Confirm the motor is healthy, measure breakaway, running and acceleration torque at the motor shaft, check peak and RMS against the torque-speed curve, and choose the cheapest change that clears both with margin. Then re-check, because a bigger motor brings a bigger rotor.</p>
 
-<p>Share your measured friction, inertia, cycle times and current logs through our <a href="/contact-us/">engineering enquiry page</a>, and our engineers will review the options with you, from a ratio change to a larger PMDC, geared or BLDC drive.</p>
+<p>Share your measured friction, inertia, cycle times and current logs through our <a href="/contact-us/">engineering enquiry page</a>, and our engineers will review the options with you, from a ratio change to a larger PMDC or geared motor. Globe Scott Motors makes brushed PMDC and geared motors; we do not manufacture BLDC motors.</p>
 
 <div class="wp-block-columns are-vertically-aligned-center mr-top" style="background: #f8f9fa; border: 1px solid #dee2e6; border-radius: 8px; padding: 25px; margin: 30px 0;">
 <div class="wp-block-column is-vertically-aligned-center" style="flex-basis:66.66%">
 <h3 class="has-text-align-center" style="margin-top: 0;"><strong>Has Your Machine Outgrown Its Motor?</strong></h3>
-<p style="margin-bottom: 0;">Share your measured breakaway and running torque, load inertia, cycle times, supply voltage and current logs with our engineers. We will help you compare a ratio change, a larger PMDC or geared motor, or a BLDC drive, and check peak, RMS and gearbox margins.</p>
+<p style="margin-bottom: 0;">Share your measured breakaway and running torque, load inertia, cycle times, supply voltage and current logs with our engineers. We will help you compare a ratio change with a larger PMDC or geared motor, and check peak, RMS and gearbox margins.</p>
 </div>
 <div class="wp-block-column is-vertically-aligned-center text-center" style="flex-basis:33.33%">
 <div class="wp-block-buttons">
@@ -494,7 +494,6 @@ Upsizing changes the problem. Put the new rotor inertia back into the calculatio
 <h3 class="widget-title">Engineered Motor Solutions</h3>
 <ul>
 <li><a href="/products-pmdc-motors/">PMDC Motors (15W &ndash; 1500W)</a></li>
-<li><a href="/products-bldc-motors/">Brushless DC (BLDC) Motors</a></li>
 <li><a href="/products-geared-motors/">Industrial Geared Motors</a></li>
 <li><a href="/products-pmdc-geared-motors/">PMDC Geared Motors</a></li>
 <li><a href="/products-pmdc-transaxle/">PMDC Transaxles</a></li>

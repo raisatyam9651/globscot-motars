@@ -281,7 +281,7 @@ require_once __DIR__ . '/../includes/header.php';
 
 <p>If efficiency genuinely matters for your machine, say so at enquiry stage and give the duty point rather than asking for a headline figure. Send annual running hours, load torque and speed, supply voltage and your energy tariff. A winding designed around your operating point will beat a catalogue motor chosen on its peak-efficiency claim.</p>
 
-<p>Our <a href="/products-pmdc-motors/">PMDC motor range</a> covers 25 W to 3000 W and our <a href="/products-bldc-motors/">BLDC motor range</a> is built to specification where continuous duty justifies it. The information we need is listed in <a href="/blog/custom-motor-specification-checklist-first-call/">the custom motor specification checklist</a>.</p>
+<p>Our <a href="/products-pmdc-motors/">PMDC motor range</a> covers 25 W to 3000 W. Globe Scott Motors makes brushed PMDC and geared motors; we do not manufacture BLDC motors. The information we need is listed in <a href="/blog/custom-motor-specification-checklist-first-call/">the custom motor specification checklist</a>.</p>
 
 <hr/>
 
@@ -381,7 +381,6 @@ require_once __DIR__ . '/../includes/header.php';
 <h3 class="widget-title">Explore Our Motors</h3>
 <ul>
 <li><a href="/products-pmdc-motors/">PMDC Motors (25W&ndash;3000W)</a></li>
-<li><a href="/products-bldc-motors/">BLDC Motors</a></li>
 <li><a href="/products-geared-motors/">Geared Motors</a></li>
 <li><a href="/products-pmdc-geared-motors/">PMDC Geared Motors</a></li>
 <li><a href="/products-pmdc-transaxle/">PMDC Transaxles</a></li>

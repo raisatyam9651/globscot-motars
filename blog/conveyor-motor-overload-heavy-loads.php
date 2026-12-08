@@ -375,7 +375,7 @@ A loaded incline conveyor will run backwards if the drive lets go when power is 
 <li><strong>Control changes:</strong> soft-start and stop ramps on the DC speed controller, a current limit matched to the motor's permitted peak, and queue sensors that stop the belt instead of letting product accumulate.</li>
 <li><strong>Re-ratio:</strong> only where throughput can tolerate the lower belt speed.</li>
 <li><strong>Larger geared motor and brake:</strong> when running torque exceeds the continuous rating, re-size the drive and, on inclines, add a fail-safe brake. Our guide to <a href="/blog/motor-insufficient-torque-under-load-how-to-choose/">choosing a motor when a machine cannot handle the load</a> sets out the full re-sizing method.</li>
-<li><strong>BLDC geared drive:</strong> for long continuous duty with tight speed regulation and no brush maintenance, our <a href="/products-bldc-motors/">BLDC motors</a> with matched drivers suit conveyors well.</li>
+<li><strong>BLDC geared drive:</strong> for long continuous duty with tight speed regulation and no brush maintenance, a brushless motor with a matched driver suits conveyors well.</li>
 </ol>
 
 <p>For conveyors still on the drawing board, our overview of <a href="/blog/electric-motors-for-material-handling-equipment-types-selection/">motors for material handling equipment</a> and the guide to avoiding <a href="/blog/undersized-motor-problems-how-to-avoid/">undersized motor problems</a> help you get the sizing right first time.</p>
@@ -479,7 +479,6 @@ A loaded incline conveyor will run backwards if the drive lets go when power is 
 <h3 class="widget-title">Engineered Motor Solutions</h3>
 <ul>
 <li><a href="/products-pmdc-motors/">PMDC Motors (15W &ndash; 1500W)</a></li>
-<li><a href="/products-bldc-motors/">Brushless DC (BLDC) Motors</a></li>
 <li><a href="/products-geared-motors/">Industrial Geared Motors</a></li>
 <li><a href="/products-pmdc-geared-motors/">PMDC Geared Motors</a></li>
 <li><a href="/products-pmdc-transaxle/">PMDC Transaxles</a></li>

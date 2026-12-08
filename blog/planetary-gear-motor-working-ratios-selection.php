@@ -50,7 +50,7 @@ $extra_head_content = <<<'GSMJSONLD'
       "contentUrl": "https://www.globescott.net/wp-content/uploads/2026/12/planetary-gear-motor-working-ratios-selection.jpg",
       "width": 1200,
       "height": 675,
-      "caption": "A BLDC motor with a two-stage planetary gearbox: sun, planet and ring gears on one axis."
+      "caption": "An electric motor with a two-stage planetary gearbox: sun, planet and ring gears on one axis."
     },
     {
       "@type": "BreadcrumbList",
@@ -185,7 +185,7 @@ require_once __DIR__ . '/../includes/header.php';
 <div class="blog-details-content">
 <article class="post-2468 post type-post status-publish format-standard has-post-thumbnail hentry category-gearing category-bldc-motors category-motor-selection tag-planetary-gear-motor tag-planetary-gearbox tag-bldc-motors tag-geared-motors tag-gear-ratio tag-globe-scott-motors" id="post-2468">
 
-<img alt="Planetary gear motor: BLDC motor with a coaxial two-stage planetary gearbox showing sun, planet and ring gears" class="img-fluid full-thumb-img" src="/wp-content/uploads/2026/12/planetary-gear-motor-working-ratios-selection.jpg" width="1200" height="675" loading="eager" fetchpriority="high"/>
+<img alt="Planetary gear motor: electric motor with a coaxial two-stage planetary gearbox showing sun, planet and ring gears" class="img-fluid full-thumb-img" src="/wp-content/uploads/2026/12/planetary-gear-motor-working-ratios-selection.jpg" width="1200" height="675" loading="eager" fetchpriority="high"/>
 
 <div class="blog-meta-info mb-15">
 <ul>
@@ -361,7 +361,7 @@ Use the fewest stages that reach the ratio with the motor near its rated speed. 
 
 <p>Now rate the gearbox against three torques. With a 1.25 service factor for a uniform conveyor load, its nominal output rating must be at least 15 Nm, and its acceleration rating at least 24 Nm. The third torque is the one most often missed. Choose a motor rated about 0.64 Nm continuous (25 % margin); if its peak is three times that, about 1.9 Nm, a jam could put 1.9 &times; 25 &times; 0.94 &asymp; 45 Nm on the output. Either the gearbox's emergency-stop rating covers that, or the controller's current limit caps motor torque at about 1.28 Nm, holding output torque to 30 Nm. Our article on <a href="/blog/motor-gearbox-sizing-problems-output/">motor and gearbox sizing problems</a> covers what happens when these checks are skipped.</p>
 
-<p>Finally, the sprocket pull is 2 &times; 12/0.1 = 240 N running and 480 N at start, plus chain pre-tension; check both against the overhung-load rating at the sprocket's actual position. A 0.64 Nm, 24 V requirement sits inside our G-BLDC 57/80 series, and if your own duty is defined, <a href="/contact-us/">send us the specification</a> for a matched motor, gearbox, brake and feedback proposal.</p>
+<p>Finally, the sprocket pull is 2 &times; 12/0.1 = 240 N running and 480 N at start, plus chain pre-tension; check both against the overhung-load rating at the sprocket's actual position. If your own duty is defined, <a href="/contact-us/">send us the specification</a> for a PMDC motor, planetary gearhead, brake and feedback proposal.</p>
 
 <div style="background: #e8f4f8; border: 1px solid #bee5eb; padding: 15px; border-radius: 6px; margin: 20px 0;">
 <strong>Design Guidance:</strong><br/>
@@ -398,9 +398,9 @@ Check every planetary gearbox against continuous torque &times; service factor, 
 
 <hr/>
 
-<h2>Globe Scott BLDC and Geared Motors with Planetary Gearboxes</h2>
+<h2>Globe Scott PMDC and Geared Motors with Planetary Gearboxes</h2>
 
-<p>Our <a href="/products-bldc-motors/">BLDC motors</a> can be supplied with planetary or spur gearboxes, fail-safe electromagnetic brakes, hall sensors or optical encoders and IP67 connectors. The G-BLDC 57/80 series covers 12&ndash;48 V and 30&ndash;400 W S1, rated at 1,500 or 3,000 rpm with 0.10&ndash;1.30 Nm continuous (3.80 Nm peak). The G-BLDC 86/110 series covers 48&ndash;96 V and 310 V DC, 500&ndash;3,500 W and 1.6&ndash;11.2 Nm continuous (32 Nm peak). Testing includes 2,500 V surge and hi-pot, dynamometer curves and ISO 1940 G2.5 rotor balancing. For brushed drives, our <a href="/products-geared-motors/">geared motor ranges</a> and PMDC motors with direct-coupled planetary gearheads cover 12&ndash;220 V DC.</p>
+<p>Our <a href="/products-pmdc-motors/">PMDC motors</a> can be supplied with direct-coupled planetary or worm gearheads, power-off spring-applied fail-safe brakes and optical or magnetic incremental encoders, from 15 W to 1,500 W. Together with our <a href="/products-geared-motors/">geared motor ranges</a>, they cover brushed drives from 12&ndash;220 V DC. Globe Scott Motors makes brushed PMDC and geared motors; we do not manufacture BLDC motors.</p>
 
 <hr/>
 
@@ -433,7 +433,7 @@ Check every planetary gearbox against continuous torque &times; service factor, 
 <div class="wp-block-columns are-vertically-aligned-center mr-top" style="background: #f8f9fa; border: 1px solid #dee2e6; border-radius: 8px; padding: 25px; margin: 30px 0;">
 <div class="wp-block-column is-vertically-aligned-center" style="flex-basis:66.66%">
 <h3 class="has-text-align-center" style="margin-top: 0;"><strong>Specifying a Planetary Gear Motor for an AGV, Robot or Conveyor?</strong></h3>
-<p style="margin-bottom: 0;">Send us the output torque and speed, peak and jam loads, duty cycle, supply voltage, backlash requirement, feedback type and shaft loads. Globe Scott engineers will match a BLDC or PMDC motor with a planetary gearbox, brake and encoder, and confirm the ratings.</p>
+<p style="margin-bottom: 0;">Send us the output torque and speed, peak and jam loads, duty cycle, supply voltage, backlash requirement, feedback type and shaft loads. Globe Scott engineers will match a PMDC motor with a planetary gearbox, brake and encoder, and confirm the ratings.</p>
 </div>
 <div class="wp-block-column is-vertically-aligned-center text-center" style="flex-basis:33.33%">
 <div class="wp-block-buttons">
@@ -489,14 +489,12 @@ Check every planetary gearbox against continuous torque &times; service factor, 
 <li><a href="/blog/high-torque-low-speed-dc-motor-selection/">High Torque Low Speed DC Motor Selection</a></li>
 <li><a href="/blog/agv-motor-selection-sizing-guide/">AGV Motor Selection and Sizing</a></li>
 <li><a href="/blog/motor-gearbox-sizing-problems-output/">Motor and Gearbox Sizing Problems</a></li>
-<li><a href="/blog/hall-sensor-vs-sensorless-bldc-motor/">Hall Sensor vs Sensorless BLDC Motor</a></li>
 </ul>
 </div>
 <div class="widget mb-40 widget_categories">
 <h3 class="widget-title">Engineered Motor Solutions</h3>
 <ul>
 <li><a href="/products-pmdc-motors/">PMDC Motors (15W &ndash; 1500W)</a></li>
-<li><a href="/products-bldc-motors/">Brushless DC (BLDC) Motors</a></li>
 <li><a href="/products-geared-motors/">Industrial Geared Motors</a></li>
 <li><a href="/products-pmdc-geared-motors/">PMDC Geared Motors</a></li>
 <li><a href="/products-pmdc-transaxle/">PMDC Transaxles</a></li>

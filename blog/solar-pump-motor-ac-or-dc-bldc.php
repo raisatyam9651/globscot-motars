@@ -199,7 +199,7 @@ require_once __DIR__ . '/../includes/header.php';
 
 <p>Pump manufacturers and EPC integrators ask the same question at the start of every solar project: <strong>solar pump motor AC or DC</strong>? For new designs the practical answer is DC, meaning a brushless permanent-magnet motor (BLDC or PMSM) driven by an MPPT controller. It lifts more water from the same array, keeps its efficiency at part load and suits sealed submersible construction. AC induction motors with a solar VFD remain a valid option that costs less to repair locally, and India's MNRE specification permits both.</p>
 
-<p>This guide compares the two on MNRE's water-output benchmarks, weak-sun behaviour, submersible construction and array sizing, then gives a worked example and the specification to send to a supplier such as our <a href="/products-bldc-motors/">BLDC motor</a> team.</p>
+<p>This guide compares the two on MNRE's water-output benchmarks, weak-sun behaviour, submersible construction and array sizing, then gives a worked example and the specification to send to a motor supplier.</p>
 
 <div class="alert alert-info gsm-quick-summary" style="background-color: #f0f7fd; border-left: 4px solid #0056b3; padding: 15px; margin: 25px 0;">
 <strong>Quick Summary:</strong> On the same PV array a brushless DC (BLDC or PMSM) pump set is expected to lift more water than an AC induction set. MNRE's specification sets minimum daily outputs 7&ndash;17 % higher for DC sets across heads of 10&ndash;100 m, and BARC quotes about 20 % more water for its 5 HP BLDC pump. DC also suits sealed submersibles. AC induction with a solar VFD is cheaper to repair in the field. Size the system from daily volume and head, then check the array against MNRE's litres-per-watt-peak benchmark.
@@ -219,7 +219,7 @@ require_once __DIR__ . '/../includes/header.php';
 <p>The familiar three-phase pump motor, driven by what is essentially a VFD with MPPT. It is robust, any rewinding shop can repair it, and pump makers can reuse existing hydraulic ends. Its losses work against it on solar power: slip induces rotor current, the stator draws magnetising current at any load, and both matter more as power falls. MNRE also limits harmonic distortion at the motor terminals to under 3 %, which may need an output filter.</p>
 
 <h3>DC Brushless Motor (BLDC or PMSM)</h3>
-<p>A permanent-magnet rotor needs no magnetising current and has no rotor copper loss. The controller switches the stator phases in step with rotor position (six-step for a BLDC, sinusoidal for a PMSM), giving high efficiency over a wide speed range. The trade-offs are a matched controller, magnet cost and OEM-level repair; see our guide to <a href="/blog/bldc-vs-induction-motor-efficiency-cost/">BLDC vs induction motor efficiency and cost</a>.</p>
+<p>A permanent-magnet rotor needs no magnetising current and has no rotor copper loss. The controller switches the stator phases in step with rotor position (six-step for a BLDC, sinusoidal for a PMSM), giving high efficiency over a wide speed range. The trade-offs are a matched controller, magnet cost and OEM-level repair.</p>
 
 <h3>Where Brushed PMDC Motors Fit</h3>
 <p>Brushed motors are not on the MNRE list for scheme pumps, but they suit small, low-voltage surface pumps where brushes are easy to replace, as our article on <a href="/blog/pmdc-motors-for-pumps-benefits-applications-selection-guide/">PMDC motors for pumps</a> explains.</p>
@@ -262,7 +262,7 @@ require_once __DIR__ . '/../includes/header.php';
 
 <p>Water flows only once \( H_0(N) \) exceeds the static lift. With 25 m of static head and a pump whose rated shut-off head is 45 m, the threshold is \( \sqrt{25/45} \approx 0.75 \), or 75 % of rated speed. Because pump power rises roughly with the cube of speed, that needs about \( 0.75^3 \approx 0.41 \), or 41 % of rated power, before the first litre arrives.</p>
 
-<p>Both motor types face this threshold. Around it, a permanent-magnet motor keeps most of its efficiency at 40&ndash;60 % load, while an induction motor's magnetising and slip losses take a bigger share of a hazy morning's energy. Start-up differs too: a sensorless BLDC must align and ramp its rotor before back-EMF can be read, so controller tuning matters (see <a href="/blog/hall-sensor-vs-sensorless-bldc-motor/">hall sensor vs sensorless BLDC control</a>). Under passing cloud, MPPT speed matters more than motor type.</p>
+<p>Both motor types face this threshold. Around it, a permanent-magnet motor keeps most of its efficiency at 40&ndash;60 % load, while an induction motor's magnetising and slip losses take a bigger share of a hazy morning's energy. Start-up differs too: a sensorless BLDC must align and ramp its rotor before back-EMF can be read, so controller tuning matters. Under passing cloud, MPPT speed matters more than motor type.</p>
 
 <div style="background: #fff3cd; border: 1px solid #ffeeba; padding: 15px; border-radius: 6px; margin: 20px 0;">
 <strong>Field Rule of Thumb:</strong><br/>
@@ -332,7 +332,7 @@ Before blaming the motor for poor morning output, compare the pump's shut-off he
 </table>
 </div>
 
-<p>Under these assumptions the brushless set needs 12.5 % less array for the same water (the ratio 0.90/0.80), between MNRE's built-in gap at 30 m and BARC's 20 % claim. Our 0.80 derate for summer heat and dust gives a larger array than the MNRE benchmark; the standard 4.8 kWp model covers both. If you already have head, flow and array targets for a pump range, send them through our <a href="/contact-us/">engineering enquiry page</a> and we will propose a matching winding and voltage.</p>
+<p>Under these assumptions the brushless set needs 12.5 % less array for the same water (the ratio 0.90/0.80), between MNRE's built-in gap at 30 m and BARC's 20 % claim. Our 0.80 derate for summer heat and dust gives a larger array than the MNRE benchmark; the standard 4.8 kWp model covers both. If you already have head, flow and supply voltage targets for a small, low-voltage surface pump where a brushed PMDC motor fits, send them through our <a href="/contact-us/">engineering enquiry page</a> and we will propose a matching winding and voltage.</p>
 
 <hr/>
 
@@ -378,7 +378,7 @@ Ask motor suppliers for efficiency at 30 %, 50 % and 100 % of rated power, not j
 <li>Surge and hi-pot test levels, and the guarantee period your tender requires.</li>
 </ul>
 
-<p>Our <a href="/products-bldc-motors/">G-BLDC 86/110 series</a> runs on 48&ndash;96 V or 310 V DC, covers 500&ndash;3,500 W at 1,500 or 3,000 rpm rated (custom windings up to 5,000 rpm), and comes in IP55, IP65 or IP67 cast-aluminium housings with Class H winding wire. Solar pumping with MPPT brushless controller cards is a listed application, alongside those on our <a href="/applications/">applications page</a>. At 3.5 kW it reaches about 4.7 HP, so it suits surface and monoblock pumps up to that size; higher ratings or water-filled submersible construction are custom developments.</p>
+<p>Globe Scott's own pump motors are brushed <a href="/products-pmdc-motors/">PMDC motors</a> from 15 W to 1,500 W at 12&ndash;220 V DC, with IP20&ndash;IP44 enclosures as standard and IP54 optional on some series. They are not on the MNRE list for scheme pumps and cannot be serviced down a borewell, so they suit small, low-voltage surface pumps and battery-powered pumps where the brushes are easy to reach.</p>
 
 <hr/>
 
@@ -410,8 +410,8 @@ Ask motor suppliers for efficiency at 30 %, 50 % and 100 % of rated power, not j
 
 <div class="wp-block-columns are-vertically-aligned-center mr-top" style="background: #f8f9fa; border: 1px solid #dee2e6; border-radius: 8px; padding: 25px; margin: 30px 0;">
 <div class="wp-block-column is-vertically-aligned-center" style="flex-basis:66.66%">
-<h3 class="has-text-align-center" style="margin-top: 0;"><strong>Need a Brushless Motor for a Solar Pump Range?</strong></h3>
-<p style="margin-bottom: 0;">Send us the pump type (surface or submersible), duty head and flow, shut-off head, shaft power and speed, array voltage range, ambient temperature, enclosure and IP needs, controller arrangement and expected annual volumes. Globe Scott engineers will match a BLDC winding, voltage and housing from our G-BLDC range or propose a custom design.</p>
+<h3 class="has-text-align-center" style="margin-top: 0;"><strong>Need a PMDC Motor for a Small Pump Range?</strong></h3>
+<p style="margin-bottom: 0;">Globe Scott Motors makes brushed PMDC and geared motors; we do not manufacture BLDC motors. If your pump is a small, low-voltage surface or battery-powered design, send us the duty head and flow, shut-off head, shaft power and speed, supply voltage range, ambient temperature, enclosure and IP needs and expected annual volumes, and our engineers will propose a matching PMDC pump motor.</p>
 </div>
 <div class="wp-block-column is-vertically-aligned-center text-center" style="flex-basis:33.33%">
 <div class="wp-block-buttons">
@@ -463,8 +463,6 @@ Ask motor suppliers for efficiency at 30 %, 50 % and 100 % of rated power, not j
 <div class="widget mb-40 widget_recent_entries">
 <h3 class="widget-title">Related Technical Guides</h3>
 <ul>
-<li><a href="/blog/bldc-vs-induction-motor-efficiency-cost/">BLDC vs Induction Motor: Efficiency &amp; Cost</a></li>
-<li><a href="/blog/hall-sensor-vs-sensorless-bldc-motor/">Hall Sensor vs Sensorless BLDC Motor</a></li>
 <li><a href="/blog/pmdc-motors-for-pumps-benefits-applications-selection-guide/">PMDC Motors for Pumps: Selection Guide</a></li>
 <li><a href="/blog/motor-ip-rating-chart-ip54-ip55-ip65-ip67/">Motor IP Rating Chart: IP54 to IP67</a></li>
 <li><a href="/blog/india-electric-motor-market-statistics/">India Electric Motor Market Statistics</a></li>
@@ -474,7 +472,6 @@ Ask motor suppliers for efficiency at 30 %, 50 % and 100 % of rated power, not j
 <h3 class="widget-title">Engineered Motor Solutions</h3>
 <ul>
 <li><a href="/products-pmdc-motors/">PMDC Motors (15W &ndash; 1500W)</a></li>
-<li><a href="/products-bldc-motors/">Brushless DC (BLDC) Motors</a></li>
 <li><a href="/products-geared-motors/">Industrial Geared Motors</a></li>
 <li><a href="/products-pmdc-geared-motors/">PMDC Geared Motors</a></li>
 <li><a href="/products-pmdc-transaxle/">PMDC Transaxles</a></li>

@@ -150,7 +150,7 @@ require_once __DIR__ . '/../includes/header.php';
 <h3>Step 4: Check Overhung & Thrust Load Ratings</h3>
 <p>Verify that the output shaft bearings can safely withstand radial belt tension (<b>F_{radial}</b>) and axial push/pull thrust loads (<b>F_{thrust}</b>). Routine maintenance protects gear sets; review our <a href="/dc-motor-maintenance/">DC motor maintenance and brush inspection guide</a>.</p>
 
-<p>For background on brushed vs. brushless choices, read our comparison on <a href="/blog/pmdc-motor-vs-bldc-motor-comparison/">PMDC vs BLDC motors</a> or explore our <a href="/products-bldc-motors/">brushless DC (BLDC) motor series</a>.</p>
+<p>For background on brushed vs. brushless choices, read our comparison on <a href="/blog/pmdc-motor-vs-bldc-motor-comparison/">PMDC vs BLDC motors</a>.</p>
 
 <hr/>
 

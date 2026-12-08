@@ -346,7 +346,7 @@ Record the manual push force at commissioning. If a later push test needs more t
 
 <h2>Specifying a Replacement Drive That Will Not Repeat the Fault</h2>
 
-<p>A replacement should remove the root cause, not copy the old motor. Size its continuous rating on the neglected-track, windy-day running force &ndash; that margin lets obstruction detection stay sensitive without false trips &ndash; and its duty rating on the busiest hour. Add an electromagnetic fail-safe brake wherever the leaf must hold position or the gearbox is not self-locking, and encoder feedback for repeatable position learning. Outdoor gate operators also face driving rain and monsoon water-logging, so mount the drive above flood level and match the motor's IP code to where it actually sits, not to the brochure for the operator housing. Our <a href="/products-pmdc-motors/">PMDC motors</a> (15 W&ndash;1,500 W, 12&ndash;220 V DC) can be supplied with a fail-safe electromagnetic brake and are encoder-ready, while our A80/A92 geared motors with ratios up to 61:1 offer electromagnetic brakes, encoders and EMI suppression filters. For very high-traffic entrances, a <a href="/products-bldc-motors/">BLDC motor with a matched driver</a> removes brush wear entirely; our <a href="/blog/brushed-vs-brushless-motor-maintenance-comparison/">brushed vs brushless maintenance comparison</a> sets out the trade-off.</p>
+<p>A replacement should remove the root cause, not copy the old motor. Size its continuous rating on the neglected-track, windy-day running force &ndash; that margin lets obstruction detection stay sensitive without false trips &ndash; and its duty rating on the busiest hour. Add an electromagnetic fail-safe brake wherever the leaf must hold position or the gearbox is not self-locking, and encoder feedback for repeatable position learning. Outdoor gate operators also face driving rain and monsoon water-logging, so mount the drive above flood level and match the motor's IP code to where it actually sits, not to the brochure for the operator housing. Our <a href="/products-pmdc-motors/">PMDC motors</a> (15 W&ndash;1,500 W, 12&ndash;220 V DC) can be supplied with a fail-safe electromagnetic brake and are encoder-ready, while our A80/A92 geared motors with ratios up to 61:1 offer electromagnetic brakes, encoders and EMI suppression filters. For very high-traffic entrances, a BLDC motor with a matched driver removes brush wear entirely; our <a href="/blog/brushed-vs-brushless-motor-maintenance-comparison/">brushed vs brushless maintenance comparison</a> sets out the trade-off.</p>
 
 <div style="background: #e8f4f8; border: 1px solid #bee5eb; padding: 15px; border-radius: 6px; margin: 20px 0;">
 <strong>Design Guidance:</strong><br/>
@@ -387,7 +387,7 @@ Record push force, running current in each direction and full-travel time at com
 <div class="wp-block-columns are-vertically-aligned-center mr-top" style="background: #f8f9fa; border: 1px solid #dee2e6; border-radius: 8px; padding: 25px; margin: 30px 0;">
 <div class="wp-block-column is-vertically-aligned-center" style="flex-basis:66.66%">
 <h3 class="has-text-align-center" style="margin-top: 0;"><strong>Is Your Door or Gate Drive Failing Repeatedly?</strong></h3>
-<p style="margin-bottom: 0;">Globe Scott Motors has manufactured motors in India since 1985 and today builds geared PMDC and BLDC motors. Share your leaf mass, travel length, opening time, cycles per hour, supply or battery voltage and site exposure, and our engineers will help you specify a drive with the right torque margin, brake and duty rating.</p>
+<p style="margin-bottom: 0;">Globe Scott Motors has manufactured motors in India since 1985 and today builds PMDC and geared PMDC motors. Share your leaf mass, travel length, opening time, cycles per hour, supply or battery voltage and site exposure, and our engineers will help you specify a drive with the right torque margin, brake and duty rating.</p>
 </div>
 <div class="wp-block-column is-vertically-aligned-center text-center" style="flex-basis:33.33%">
 <div class="wp-block-buttons">
@@ -450,7 +450,6 @@ Record push force, running current in each direction and full-travel time at com
 <h3 class="widget-title">Engineered Motor Solutions</h3>
 <ul>
 <li><a href="/products-pmdc-motors/">PMDC Motors (15W &ndash; 1500W)</a></li>
-<li><a href="/products-bldc-motors/">Brushless DC (BLDC) Motors</a></li>
 <li><a href="/products-geared-motors/">Industrial Geared Motors</a></li>
 <li><a href="/products-pmdc-geared-motors/">PMDC Geared Motors</a></li>
 <li><a href="/products-pmdc-transaxle/">PMDC Transaxles</a></li>

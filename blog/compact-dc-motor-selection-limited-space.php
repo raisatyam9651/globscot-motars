@@ -207,7 +207,7 @@ require_once __DIR__ . '/../includes/header.php';
 
 <p>The drive has to fit in a pocket the size of a soft-drink can, next to a heater, behind a panel that technicians rarely open. The first instinct is to search catalogues for the most powerful small motor, but <strong>compact DC motor selection</strong> is governed by torque, not power. A motor's size is set by the torque it must produce continuously and by how well its frame sheds heat, so the winning design is often a smaller motor running faster through a gearhead, not a larger motor running slowly.</p>
 
-<p>This guide explains the scaling laws behind motor size, works through a direct-drive versus motor-plus-gearhead comparison in the same envelope, and covers gearhead geometry, the choice between ferrite <a href="/products-pmdc-motors/">PMDC motors</a> and rare-earth <a href="/products-bldc-motors/">BLDC motors</a>, the thermal penalty of small frames and the envelope details that decide whether the motor really fits.</p>
+<p>This guide explains the scaling laws behind motor size, works through a direct-drive versus motor-plus-gearhead comparison in the same envelope, and covers gearhead geometry, the choice between ferrite <a href="/products-pmdc-motors/">PMDC motors</a> and rare-earth BLDC motors, the thermal penalty of small frames and the envelope details that decide whether the motor really fits.</p>
 
 <div class="alert alert-info gsm-quick-summary" style="background-color: #f0f7fd; border-left: 4px solid #0056b3; padding: 15px; margin: 25px 0;">
 <strong>Quick Summary:</strong> In a tight space, motor size is set by continuous torque, which scales with rotor volume \( (D^2 L) \) and with the frame's ability to shed heat. To fit more output into less space:
@@ -292,7 +292,7 @@ require_once __DIR__ . '/../includes/header.php';
 </table>
 </div>
 
-<p>Our <a href="/products-geared-motors/">industrial geared motors</a> pair PMDC frames with ratios from 9:1 to 61:1 on the A80 and A92 series, our PMDC geared traction motors use parallel-exit steel gearboxes with exit axles up to 20 mm, and our BLDC motors can be built with planetary or helical gearboxes.</p>
+<p>Our <a href="/products-geared-motors/">industrial geared motors</a> pair PMDC frames with ratios from 9:1 to 61:1 on the A80 and A92 series, our PMDC geared traction motors use parallel-exit steel gearboxes with exit axles up to 20 mm.</p>
 
 <hr/>
 
@@ -300,7 +300,7 @@ require_once __DIR__ . '/../includes/header.php';
 
 <p>Two physical differences give rare-earth brushless motors higher torque density. Sintered NdFeB magnets have roughly three times the remanence of ferrite, so the same air gap carries more flux. And a BLDC motor's windings sit in the stator, conducting heat straight into the housing, so they tolerate higher current loading for the same temperature. A brushed PMDC motor also spends axial length on its commutator and brush gear.</p>
 
-<p>The trade-offs are system-level. A BLDC motor needs a driver, which may need its own space, plus a harness carrying three phase leads and the Hall-sensor signal and supply wires. Our BLDC range runs from 12 V to 310 V DC with matched drivers and IP54–IP67 sealing; the G-BLDC 57/80 series covers 30–400 W at 3,000 rpm rated, with 0.10–1.30 Nm continuous torque and NEMA 23/34 or IEC B14 mounting. Ferrite PMDC motors remain simpler and cheaper where the duty is intermittent and the supply is plain DC. Our <a href="/blog/pmdc-vs-bldc-motor-application-fit-guide/">PMDC vs BLDC application fit guide</a> covers the full decision.</p>
+<p>The trade-offs are system-level. A BLDC motor needs a driver, which may need its own space, plus a harness carrying three phase leads and the Hall-sensor signal and supply wires. Ferrite PMDC motors remain simpler and cheaper where the duty is intermittent and the supply is plain DC. Our <a href="/blog/pmdc-vs-bldc-motor-application-fit-guide/">PMDC vs BLDC application fit guide</a> covers the full decision.</p>
 
 <!-- In-Content Lead Magnet Callout Card -->
 <div class="gsm-lead-magnet-callout" style="background: linear-gradient(135deg, #0b2545 0%, #134074 100%); color: #ffffff; border-radius: 10px; padding: 25px 30px; margin: 35px 0; box-shadow: 0 10px 25px rgba(11, 37, 69, 0.15); display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 20px;">
@@ -387,12 +387,12 @@ If the envelope is length-limited, look first at a wider, shorter motor; if it i
 
 <p>Compact motor selection starts with output torque, not power. Convert the load into continuous and peak torque, use a gearhead to move the motor to a higher speed where its rotor can be small, choose gear geometry that matches the shape of the free space, and check temperature rise with the real conduction path and enclosure ambient. Then dimension the full envelope, connectors and service access included.</p>
 
-<p>If you have a pocket drawing and a load requirement, <a href="/contact-us/">send them to our engineers</a> and we will compare PMDC, BLDC and geared configurations that fit the envelope.</p>
+<p>If you have a pocket drawing and a load requirement, <a href="/contact-us/">send them to our engineers</a> and we will compare PMDC and geared PMDC configurations that fit the envelope. Globe Scott Motors makes brushed PMDC and geared motors; we do not manufacture BLDC motors.</p>
 
 <div class="wp-block-columns are-vertically-aligned-center mr-top" style="background: #f8f9fa; border: 1px solid #dee2e6; border-radius: 8px; padding: 25px; margin: 30px 0;">
 <div class="wp-block-column is-vertically-aligned-center" style="flex-basis:66.66%">
 <h3 class="has-text-align-center" style="margin-top: 0;"><strong>Short of Space for the Drive Inside Your Machine?</strong></h3>
-<p style="margin-bottom: 0;">Send our engineers your envelope drawing or STEP model, the output torque and speed, supply voltage, duty cycle and enclosure ambient. We will compare PMDC, BLDC and geared motor configurations that fit the space and check their thermal margin before you commit.</p>
+<p style="margin-bottom: 0;">Send our engineers your envelope drawing or STEP model, the output torque and speed, supply voltage, duty cycle and enclosure ambient. We will compare PMDC and geared PMDC motor configurations that fit the space and check their thermal margin before you commit.</p>
 </div>
 <div class="wp-block-column is-vertically-aligned-center text-center" style="flex-basis:33.33%">
 <div class="wp-block-buttons">
@@ -455,7 +455,6 @@ If the envelope is length-limited, look first at a wider, shorter motor; if it i
 <h3 class="widget-title">Engineered Motor Solutions</h3>
 <ul>
 <li><a href="/products-pmdc-motors/">PMDC Motors (15W &ndash; 1500W)</a></li>
-<li><a href="/products-bldc-motors/">Brushless DC (BLDC) Motors</a></li>
 <li><a href="/products-geared-motors/">Industrial Geared Motors</a></li>
 <li><a href="/products-pmdc-geared-motors/">PMDC Geared Motors</a></li>
 <li><a href="/products-pmdc-transaxle/">PMDC Transaxles</a></li>

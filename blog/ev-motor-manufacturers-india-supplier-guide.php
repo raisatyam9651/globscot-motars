@@ -125,7 +125,7 @@ $extra_head_content = <<<'GSMJSONLD'
             "name": "Which motor does a 3 wheeler EV use?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "E-rickshaws and e-carts, limited to 2,000 W net power and 25 km/h, typically use 48 V or 60 V BLDC motors of about 1000–1500 W on a rear differential. Faster L5 electric autos and goods carriers use higher-power permanent magnet motors at higher pack voltages. Size the motor on the steepest laden gradient, as our e-rickshaw motor guide shows, and check the controller's power limit against the type-approval test."
+              "text": "E-rickshaws and e-carts, limited to 2,000 W net power and 25 km/h, typically use 48 V or 60 V BLDC motors of about 1000–1500 W on a rear differential. Faster L5 electric autos and goods carriers use higher-power permanent magnet motors at higher pack voltages. Size the motor on the steepest laden gradient and check the controller's power limit against the type-approval test."
             }
           }
         ]
@@ -217,12 +217,12 @@ require_once __DIR__ . '/../includes/header.php';
 </tr>
 </thead>
 <tbody>
-<tr><td><strong>E-rickshaws and e-carts</strong></td><td>48 V or 60 V BLDC on a rear differential, within 2,000 W net</td><td>Gradeability, heat, monsoon sealing, cost</td><td>Core fit: G-BLDC 86/110</td></tr>
-<tr><td><strong>Golf, campus and utility vehicles</strong></td><td>PMDC transaxle or BLDC with reduction</td><td>Low-speed torque, simplicity, brake</td><td>PMDC transaxles to 600 W; BLDC 0.5&ndash;3.5 kW</td></tr>
-<tr><td><strong>Industrial EVs</strong> (cleaning machines, tugs, trolleys)</td><td>Geared PMDC, transaxle or BLDC, low voltage</td><td>Duty cycle, holding brake, IP</td><td>Strong fit</td></tr>
-<tr><td><strong>AGVs and AMRs</strong></td><td>Geared BLDC with encoder and brake</td><td>Control, holding, compactness</td><td>G-BLDC 57/80 and 86/110</td></tr>
-<tr><td><strong>Electric two-wheelers</strong></td><td>Hub BLDC or mid-drive permanent magnet motor</td><td>Torque density, cost, waterproofing</td><td>Hub motors outside our range; mid-drive up to 3.5 kW by discussion</td></tr>
-<tr><td><strong>L5 e-autos and goods carriers</strong></td><td>Higher-power permanent magnet motors at higher pack voltage</td><td>Peak power, efficiency, homologation</td><td>Above 3.5 kW is outside our standard range</td></tr>
+<tr><td><strong>E-rickshaws and e-carts</strong></td><td>48 V or 60 V BLDC on a rear differential, within 2,000 W net</td><td>Gradeability, heat, monsoon sealing, cost</td><td>Outside our range</td></tr>
+<tr><td><strong>Golf, campus and utility vehicles</strong></td><td>PMDC transaxle or BLDC with reduction</td><td>Low-speed torque, simplicity, brake</td><td>PMDC transaxles to 600 W</td></tr>
+<tr><td><strong>Industrial EVs</strong> (cleaning machines, tugs, trolleys)</td><td>Geared PMDC, transaxle or BLDC, low voltage</td><td>Duty cycle, holding brake, IP</td><td>Strong fit for geared PMDC and PMDC transaxles</td></tr>
+<tr><td><strong>AGVs and AMRs</strong></td><td>Geared BLDC with encoder and brake</td><td>Control, holding, compactness</td><td>Geared PMDC with brake for slow, low-duty carts</td></tr>
+<tr><td><strong>Electric two-wheelers</strong></td><td>Hub BLDC or mid-drive permanent magnet motor</td><td>Torque density, cost, waterproofing</td><td>Outside our range</td></tr>
+<tr><td><strong>L5 e-autos and goods carriers</strong></td><td>Higher-power permanent magnet motors at higher pack voltage</td><td>Peak power, efficiency, homologation</td><td>Outside our range</td></tr>
 <tr><td><strong>E-cars, e-buses, e-trucks</strong></td><td>High-voltage PMSM, tens to hundreds of kW</td><td>Power density, functional safety</td><td>Not our field</td></tr>
 </tbody>
 </table>
@@ -232,7 +232,7 @@ require_once __DIR__ . '/../includes/header.php';
 
 <p>A <strong>BLDC motor for an electric vehicle</strong> has a trapezoidal back-EMF and is traditionally driven in six steps from three hall sensors, which keeps the controller simple and cheap. A permanent magnet synchronous motor (PMSM) has a sinusoidal back-EMF and runs with field-oriented control from an encoder or resolver, giving smoother torque, lower noise and better field weakening at speed. The line is blurred because many BLDC motors now run on FOC controllers, so specify the back-EMF shape, the sensor and the controller rather than the label.</p>
 
-<p>Brushed PMDC motors still earn their place in slow, low-voltage vehicles where a simple controller, an integral brake and easy field repair outweigh brush maintenance. Our article on <a href="/blog/bldc-motor-manufacturer-in-india-guide/">choosing a BLDC motor manufacturer in India</a> covers brushless sourcing in more depth.</p>
+<p>Brushed PMDC motors still earn their place in slow, low-voltage vehicles where a simple controller, an integral brake and easy field repair outweigh brush maintenance. Our article on <a href="/blog/pmdc-transaxle-motors-for-golf-carts-and-small-evs/">PMDC transaxle motors for golf carts and small EVs</a> covers that duty in more depth.</p>
 
 <hr/>
 
@@ -265,7 +265,7 @@ require_once __DIR__ . '/../includes/header.php';
 <li><strong>Continuous and peak ratings:</strong> peak torque with its permitted duration and the cool-down needed before repeating it. A "peak power" figure without a duration is marketing.</li>
 <li><strong>Thermal:</strong> temperature rise at your duty cycle at 45&ndash;50 &deg;C ambient, and the sensor (PTC or KTY84) feeding the controller.</li>
 <li><strong>Ingress:</strong> an IP test report covering the motor <em>and</em> its connectors and cable glands.</li>
-<li><strong>EMC:</strong> conducted and radiated emissions measured with your controller and harness; e-rickshaw type approval adds EMI/EMC tests from April 2027, as our <a href="/blog/e-rickshaw-motor-bldc-1000w-1200w-guide/">e-rickshaw motor guide</a> explains.</li>
+<li><strong>EMC:</strong> conducted and radiated emissions measured with your controller and harness; e-rickshaw type approval adds EMI/EMC tests from April 2027.</li>
 <li><strong>End-of-line records:</strong> 100 % hi-pot, surge, winding resistance, back-EMF and hall timing results traceable to serial numbers. Our guide to <a href="/blog/electric-motor-testing-standards-before-a-unit-ships/">motor testing before a unit ships</a> lists what each test catches.</li>
 </ul>
 
@@ -299,7 +299,7 @@ require_once __DIR__ . '/../includes/header.php';
 Treat a score of 1 on thermal data, localisation documentation or end-of-line testing as disqualifying, however good the price. These are the three gaps that turn into field failures, lost incentives and warranty disputes after launch.
 </div>
 
-<p>If you are drafting an RFQ now, <a href="/contact-us/">send us your traction motor specification</a> and we will return a scored response with data against each line.</p>
+<p>If you are drafting an RFQ for a slow, low-voltage vehicle, <a href="/contact-us/">send us your traction motor specification</a> and we will return a scored response for a PMDC motor or transaxle drive, with data against each line.</p>
 
 <!-- In-Content Lead Magnet Callout Card -->
 <div class="gsm-lead-magnet-callout" style="background: linear-gradient(135deg, #0b2545 0%, #134074 100%); color: #ffffff; border-radius: 10px; padding: 25px 30px; margin: 35px 0; box-shadow: 0 10px 25px rgba(11, 37, 69, 0.15); display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 20px;">
@@ -368,15 +368,15 @@ Visit the line before you sign. Watch a stator being wound and a rotor being bal
 
 <h2>Where Globe Scott Fits, and Where It Does Not</h2>
 
-<p>Globe Scott Motors was established in 1985 as an Indo-US joint venture with technical collaboration from Scott Motors Inc., USA, and builds at its ISO 9001:2015 certified plant in Killa Pardi, Gujarat. Our fit is low-voltage traction and industrial EVs:</p>
+<p>Globe Scott Motors was established in 1985 as an Indo-US joint venture with technical collaboration from Scott Motors Inc., USA, and builds at its ISO 9001:2015 certified plant in Killa Pardi, Gujarat. Our fit is slow, low-voltage vehicles driven by brushed PMDC motors:</p>
 
 <ul>
-<li><a href="/products-bldc-motors/">G-BLDC 86/110 BLDC motors</a>: 48, 60, 72, 96 and 310 V DC, 500&ndash;3,500 W, 1.6&ndash;11.2 Nm continuous with peaks up to 32 Nm, IP55/IP65/IP67, Class H wire, PTC or KTY84 sensors, regeneration-capable controllers.</li>
-<li>G-BLDC 57/80 BLDC motors for AGVs and AMRs: 12&ndash;48 V, 30&ndash;400 W, with gearboxes, brakes and encoders; see our <a href="/blog/agv-motor-selection-sizing-guide/">AGV motor sizing guide</a>.</li>
 <li><a href="/products-pmdc-transaxle/">PMDC transaxles</a> and geared traction motors up to 600 W with 7:1 or 10:1 reduction and electromagnetic brakes, for golf cars, cleaning machines and material handling.</li>
+<li>D 144 series <a href="/products-pmdc-motors/">PMDC motors</a> for heavier low-speed traction: 500&ndash;1,500 W at 12&ndash;48 V DC, with a spring-applied electromagnetic brake available.</li>
+<li><a href="/products-pmdc-geared-motors/">PMDC geared motors</a> with brakes for slow, low-duty AGVs and trolleys; see our <a href="/blog/agv-motor-selection-sizing-guide/">AGV motor sizing guide</a>.</li>
 </ul>
 
-<p>Every BLDC motor is dyno tested, surge and hi-pot tested at 2,500 V and balanced to ISO 1940 G2.5. We are not the right supplier for high-voltage car, bus or truck traction, for hub motors or for L5 drives above 3.5 kW, and we will say so at the first call.</p>
+<p>Every PMDC motor is run on a dynamometer before dispatch. Globe Scott Motors makes brushed PMDC and geared motors; we do not manufacture BLDC motors. That rules us out for e-rickshaw, two-wheeler and L5 traction and for high-voltage car, bus and truck drives, and we will say so at the first call.</p>
 
 <hr/>
 
@@ -398,7 +398,7 @@ Visit the line before you sign. Watch a stator being wound and a rotor being bal
 <p>A single supplier simplifies tuning, warranty and fault diagnosis, but it is not essential. If you buy separately, require a joint dyno test of the exact motor and controller pair, agree who owns hall timing and current-limit settings, and split warranty responsibility in writing. Under PM E-DRIVE the controller must also be assembled in India, so check both suppliers' PMP evidence.</p>
 
 <h3>Q6. Which motor does a 3 wheeler EV use?</h3>
-<p>E-rickshaws and e-carts, limited to 2,000 W net power and 25 km/h, typically use 48 V or 60 V BLDC motors of about 1000–1500 W on a rear differential. Faster L5 electric autos and goods carriers use higher-power permanent magnet motors at higher pack voltages. Size the motor on the steepest laden gradient, as our <a href="/blog/e-rickshaw-motor-bldc-1000w-1200w-guide/">e-rickshaw motor guide</a> shows, and check the controller's power limit against the type-approval test.</p>
+<p>E-rickshaws and e-carts, limited to 2,000 W net power and 25 km/h, typically use 48 V or 60 V BLDC motors of about 1000–1500 W on a rear differential. Faster L5 electric autos and goods carriers use higher-power permanent magnet motors at higher pack voltages. Size the motor on the steepest laden gradient and check the controller's power limit against the type-approval test.</p>
 
 <hr/>
 
@@ -406,12 +406,12 @@ Visit the line before you sign. Watch a stator being wound and a rotor being bal
 
 <p>The right EV motor company for your programme is the one whose evidence matches your duty and whose process will hold your PM E-DRIVE eligibility through years of production. Place your vehicle in its segment, demand IS 18073-style test data at your voltage, score suppliers on weighted criteria, run a PPAP-style validation and write change control into the contract.</p>
 
-<p>If you are building a low-voltage EV, an industrial vehicle or an AGV, share your RFQ through our <a href="/contact-us/">engineering enquiry page</a>.</p>
+<p>If you are building a slow, low-voltage vehicle such as a golf car, cleaning machine, tug or AGV, share your RFQ through our <a href="/contact-us/">engineering enquiry page</a>.</p>
 
 <div class="wp-block-columns are-vertically-aligned-center mr-top" style="background: #f8f9fa; border: 1px solid #dee2e6; border-radius: 8px; padding: 25px; margin: 30px 0;">
 <div class="wp-block-column is-vertically-aligned-center" style="flex-basis:66.66%">
 <h3 class="has-text-align-center" style="margin-top: 0;"><strong>Shortlisting a Traction Motor Supplier?</strong></h3>
-<p style="margin-bottom: 0;">Send us your vehicle segment, pack voltage, continuous and peak torque with duration, speed range, mounting interface, IP and ambient requirements, PM E-DRIVE needs and annual volume. Globe Scott engineers will reply with dyno-backed data against each line of your RFQ, or tell you honestly if the duty is outside our range.</p>
+<p style="margin-bottom: 0;">Send us your vehicle segment, pack voltage, continuous and peak torque with duration, speed range, mounting interface, IP and ambient requirements, PM E-DRIVE needs and annual volume. Globe Scott engineers will reply with dyno-backed data for a PMDC motor or transaxle drive against each line of your RFQ, or tell you honestly if the duty is outside our range.</p>
 </div>
 <div class="wp-block-column is-vertically-aligned-center text-center" style="flex-basis:33.33%">
 <div class="wp-block-buttons">
@@ -463,8 +463,6 @@ Visit the line before you sign. Watch a stator being wound and a rotor being bal
 <div class="widget mb-40 widget_recent_entries">
 <h3 class="widget-title">Related Technical Guides</h3>
 <ul>
-<li><a href="/blog/e-rickshaw-motor-bldc-1000w-1200w-guide/">E-Rickshaw Motor Guide: 1000W vs 1200W</a></li>
-<li><a href="/blog/bldc-motor-manufacturer-in-india-guide/">BLDC Motor Manufacturer in India Guide</a></li>
 <li><a href="/blog/custom-dc-motor-sourcing-oem-mistakes/">Custom Motor Sourcing Mistakes OEMs Make</a></li>
 <li><a href="/blog/electric-motor-testing-standards-before-a-unit-ships/">Motor Testing Before a Unit Ships</a></li>
 <li><a href="/blog/agv-motor-selection-sizing-guide/">AGV Motor Selection &amp; Sizing</a></li>
@@ -474,7 +472,6 @@ Visit the line before you sign. Watch a stator being wound and a rotor being bal
 <h3 class="widget-title">Engineered Motor Solutions</h3>
 <ul>
 <li><a href="/products-pmdc-motors/">PMDC Motors (15W &ndash; 1500W)</a></li>
-<li><a href="/products-bldc-motors/">Brushless DC (BLDC) Motors</a></li>
 <li><a href="/products-geared-motors/">Industrial Geared Motors</a></li>
 <li><a href="/products-pmdc-geared-motors/">PMDC Geared Motors</a></li>
 <li><a href="/products-pmdc-transaxle/">PMDC Transaxles</a></li>

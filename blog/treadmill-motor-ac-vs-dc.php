@@ -244,7 +244,7 @@ require_once __DIR__ . '/../includes/header.php';
 
 <p><strong>Why gyms use AC with an inverter:</strong> a commercial treadmill may run most of the day, every day. An induction motor has no brushes, tolerates continuous duty and, with an inverter running vector control, holds speed well at walking pace. The cost is a heavier motor and a more expensive drive.</p>
 
-<p><strong>Where brushless fits:</strong> a BLDC or PMSM drive gives DC-like control with no brush wear and high efficiency, at the price of a matched three-phase controller. Our comparison of <a href="/blog/bldc-vs-induction-motor-efficiency-cost/">BLDC vs induction motors</a> sets out the efficiency and cost trade-offs.</p>
+<p><strong>Where brushless fits:</strong> a BLDC or PMSM drive gives DC-like control with no brush wear and high efficiency, at the price of a matched three-phase controller. Our comparison of <a href="/blog/bldc-motor-vs-pmdc-motor-efficiency-cost-maintenance/">BLDC vs PMDC motors</a> sets out the efficiency and cost trade-offs against a brushed motor.</p>
 
 <hr/>
 
@@ -377,7 +377,7 @@ Size continuous torque at level running for the heaviest rated user on a worn de
 
 <p>If you have these numbers for a new model, <a href="/contact-us/">send your treadmill drive specification</a> and our engineers will size the motor and recommend a winding.</p>
 
-<p>Globe Scott builds PMDC motors at 110, 180 and 220 V DC across the A60 to B114 frames, with continuous ratings up to 750 W in the B114 series (S1, S2 and S3 duty). That covers walking machines and light-duty drives: the same 100 kg user at 6 km/h on a new deck needs about 380 W at the motor. Running treadmills that need 1&ndash;2 kW continuous at 180 V are above our standard high-voltage PMDC range and are a <a href="/blog/custom-dc-motors-design-for-specific-applications/">custom motor development</a> discussion. For a brushless drive, our <a href="/products-bldc-motors/">G-BLDC 86/110 series</a> is offered at 310 V DC, close to the rectified mains bus, from 500 to 3,500 W, and our geared motors can be considered for the incline lift.</p>
+<p>Globe Scott builds PMDC motors at 110, 180 and 220 V DC across the A60 to B114 frames, with continuous ratings up to 750 W in the B114 series (S1, S2 and S3 duty). That covers walking machines and light-duty drives: the same 100 kg user at 6 km/h on a new deck needs about 380 W at the motor. Running treadmills that need 1&ndash;2 kW continuous at 180 V are above our standard high-voltage PMDC range and are a <a href="/blog/custom-dc-motors-design-for-specific-applications/">custom motor development</a> discussion. Our geared motors can be considered for the incline lift. Globe Scott Motors makes brushed PMDC and geared motors; we do not manufacture BLDC motors.</p>
 
 <hr/>
 
@@ -407,12 +407,12 @@ Size continuous torque at level running for the heaviest rated user on a worn de
 
 <p>Before choosing AC or DC, work out how much continuous torque the drive needs: it comes from user weight and deck friction, and top speed turns it into power. Home treadmills get the best value from a well-rated 180 V-class PMDC motor with a proper flywheel; gyms need brushless continuous-duty drives. Whichever you build or buy, judge it on continuous horsepower and slow-walk heating rather than the peak figure on the box.</p>
 
-<p>Fitness-equipment OEMs can share user, speed and duty targets through our <a href="/contact-us/">engineering enquiry page</a> for a sized PMDC or BLDC treadmill drive proposal.</p>
+<p>Fitness-equipment OEMs can share user, speed and duty targets through our <a href="/contact-us/">engineering enquiry page</a> for a sized PMDC treadmill drive proposal.</p>
 
 <div class="wp-block-columns are-vertically-aligned-center mr-top" style="background: #f8f9fa; border: 1px solid #dee2e6; border-radius: 8px; padding: 25px; margin: 30px 0;">
 <div class="wp-block-column is-vertically-aligned-center" style="flex-basis:66.66%">
 <h3 class="has-text-align-center" style="margin-top: 0;"><strong>Designing a Treadmill or Fitness Machine Drive?</strong></h3>
-<p style="margin-bottom: 0;">Send us the maximum user weight, speed range, roller diameter, controller details and daily usage hours. Globe Scott engineers will size torque, power and current and propose a high-voltage PMDC or BLDC motor with the right winding.</p>
+<p style="margin-bottom: 0;">Send us the maximum user weight, speed range, roller diameter, controller details and daily usage hours. Globe Scott engineers will size torque, power and current and propose a high-voltage PMDC motor with the right winding.</p>
 </div>
 <div class="wp-block-column is-vertically-aligned-center text-center" style="flex-basis:33.33%">
 <div class="wp-block-buttons">
@@ -432,16 +432,16 @@ Size continuous torque at level running for the heaviest rated user on a worn de
 <div class="row no-gutters">
 <div class="col-md-6">
 <div class="post-previous">
-<a class="single-post-nav" href="/blog/bldc-motor-lifespan-how-long-do-they-last/">
-<h4 class="post-title">BLDC Motor Lifespan: How Long Do Brushless Motors Last and What Shortens It?</h4>
+<a class="single-post-nav" href="/blog/motor-hp-to-kw-watts-conversion-chart/">
+<h4 class="post-title">Motor HP to kW and Watts Conversion Chart (With DC Current at 12V, 24V and 48V)</h4>
 <h3 class="post-nav-title icon-left"><i class="fa fa-long-arrow-left"></i> Previous Post</h3>
 </a>
 </div>
 </div>
 <div class="col-md-6">
 <div class="post-next">
-<a class="single-post-nav" href="/blog/e-rickshaw-motor-bldc-1000w-1200w-guide/">
-<h4 class="post-title">E-Rickshaw Motor Guide: BLDC vs PMDC, 1000W vs 1200W vs 1500W</h4>
+<a class="single-post-nav" href="/blog/electric-wheelchair-motor-24v-geared-brake/">
+<h4 class="post-title">Electric Wheelchair Motor: Choosing a 24V Geared DC Motor with Brake</h4>
 <h3 class="post-nav-title icon-right"><i class="fa fa-long-arrow-right"></i> Next Post</h3>
 </a>
 </div>
@@ -467,7 +467,6 @@ Size continuous torque at level running for the heaviest rated user on a worn de
 <li><a href="/blog/continuous-duty-motor-overheating-prevention/">Continuous-Duty Motor Overheating</a></li>
 <li><a href="/blog/dc-motor-carbon-brush-function-sparking-replacement/">DC Motor Carbon Brush Guide</a></li>
 <li><a href="/blog/motor-hp-to-kw-watts-conversion-chart/">Motor HP to kW Conversion Chart</a></li>
-<li><a href="/blog/bldc-vs-induction-motor-efficiency-cost/">BLDC vs Induction Motor</a></li>
 <li><a href="/blog/custom-dc-motors-design-for-specific-applications/">Custom DC Motor Design</a></li>
 </ul>
 </div>
@@ -475,7 +474,6 @@ Size continuous torque at level running for the heaviest rated user on a worn de
 <h3 class="widget-title">Engineered Motor Solutions</h3>
 <ul>
 <li><a href="/products-pmdc-motors/">PMDC Motors (15W &ndash; 1500W)</a></li>
-<li><a href="/products-bldc-motors/">Brushless DC (BLDC) Motors</a></li>
 <li><a href="/products-geared-motors/">Industrial Geared Motors</a></li>
 <li><a href="/products-pmdc-geared-motors/">PMDC Geared Motors</a></li>
 <li><a href="/products-pmdc-transaxle/">PMDC Transaxles</a></li>

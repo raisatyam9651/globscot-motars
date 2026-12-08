@@ -43,7 +43,7 @@ require_once __DIR__ . '/../includes/header.php';
 <h2>Introduction to Motor Selection Dilemma</h2>
 <p>When engineering modern industrial machinery, design teams frequently face a fundamental choice: Should they specify a traditional **Brushed Permanent Magnet DC (PMDC) Motor** or upgrade to a **Brushless DC (BLDC) Motor**? Both motor technologies convert electrical direct current into mechanical rotation, but their internal commutation mechanics, efficiency, control complexity, and lifecycle costs differ significantly.</p>
 
-<p>As a manufacturer producing both PMDC and BLDC motors, Globe Scott Motors provides an objective engineering comparison to help OEMs make informed decisions. Explore our premier <a href="/products-bldc-motors/">BLDC Motor Manufacturer in India</a> range, our specialized <a href="/products-pmdc-motors/">PMDC Motor Manufacturer in India</a> catalog, and our complete <a href="/products/">DC Motor Manufacturer in India</a> portfolio.</p>
+<p>Globe Scott Motors provides this engineering comparison to help OEMs make informed decisions. Explore our specialized <a href="/products-pmdc-motors/">PMDC Motor Manufacturer in India</a> catalog and our complete <a href="/products/">DC Motor Manufacturer in India</a> portfolio.</p>
 
 <hr/>
 
@@ -128,8 +128,8 @@ require_once __DIR__ . '/../includes/header.php';
 <h3>Q5: Which motor type is quieter?</h3>
 <p>BLDC motors are significantly quieter (<45 dBA) because they eliminate sliding carbon brush contact noise.</p>
 
-<h3>Q6: Are Globe Scott Motors' BLDC motors manufactured in India?</h3>
-<p>Yes. Globe Scott Motors manufactures high-performance BLDC motors and drives in Gujarat, India.</p>
+<h3>Q6: Are Globe Scott Motors' motors manufactured in India?</h3>
+<p>Yes. Globe Scott Motors manufactures PMDC motors, PMDC geared motors, industrial geared motors and PMDC transaxles in Gujarat, India.</p>
 
 <h3>Q7: What speed range do BLDC motors support?</h3>
 <p>BLDC motors maintain full rated torque across wide speed ranges, from 100 RPM up to 20,000+ RPM under electronic vector control.</p>
@@ -142,10 +142,10 @@ require_once __DIR__ . '/../includes/header.php';
 <h2>Conclusion</h2>
 <p>Selecting between Brushed DC and Brushless DC motors requires balancing initial cost, operating efficiency, maintenance expectations, and control complexity.</p>
 
-<p>Globe Scott Motors manufactures both PMDC and BLDC motor drives in India. Contact our application engineers today for unbiased technical sizing guidance.</p>
+<p>Globe Scott Motors makes brushed PMDC and geared motors; we do not manufacture BLDC motors. Contact our application engineers today for technical sizing guidance on a PMDC or geared motor.</p>
 
 <div class="tags-list">
-<strong>Tags:</strong> Brushed vs Brushless, BLDC Motor, Globe Scott Motors, BLDC Motor Manufacturer in India, PMDC Motor Manufacturer in India </div>
+<strong>Tags:</strong> Brushed vs Brushless, BLDC Motor, Globe Scott Motors, PMDC Motor Manufacturer in India </div>
 
 </div>
 </article>

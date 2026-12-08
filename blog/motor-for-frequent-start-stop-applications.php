@@ -199,7 +199,7 @@ require_once __DIR__ . '/../includes/header.php';
 
 <p>Indexing tables, packaging machines, shuttle conveyors, door operators and dosing pumps may start and stop hundreds of times an hour. Choosing a <strong>motor for frequent start-stop applications</strong> is a different exercise from sizing for continuous running: every start and stop leaves a burst of heat in the armature, wears brushes and brakes and shocks the gearbox, while the motor spends little time at the speed where its cooling works best. A motor that is comfortable on running torque can still fail within weeks on a demanding cycle.</p>
 
-<p>This guide covers the IEC 60034-1 duty types for start-stop service, reflected inertia, the heat dissipated per start and stop, an RMS current check over the full cycle, braking methods and brake life, and when a <a href="/products-bldc-motors/">BLDC motor</a> or a <a href="/products-geared-motors/">geared PMDC motor</a> is the better fit. Thermal design for steady S1 running is covered separately in our guide to <a href="/blog/continuous-duty-motor-overheating-prevention/">continuous duty motor overheating</a>.</p>
+<p>This guide covers the IEC 60034-1 duty types for start-stop service, reflected inertia, the heat dissipated per start and stop, an RMS current check over the full cycle, braking methods and brake life, and when a BLDC motor or a <a href="/products-geared-motors/">geared PMDC motor</a> is the better fit. Thermal design for steady S1 running is covered separately in our guide to <a href="/blog/continuous-duty-motor-overheating-prevention/">continuous duty motor overheating</a>.</p>
 
 <div class="alert alert-info gsm-quick-summary" style="background-color: #f0f7fd; border-left: 4px solid #0056b3; padding: 15px; margin: 25px 0;">
 <strong>Quick Summary:</strong> In start-stop service the motor is sized by what happens during acceleration and braking, not by running torque. Reflect the load inertia to the motor shaft and keep the inertia ratio moderate, replace direct-on-line starts with current-limited ramps, stop electrically and use the brake only to hold, and check RMS current over the whole cycle with an allowance for poor cooling at rest. Specify S4 or S5 duty with starts per hour, and consider BLDC where brush wear limits the start rate.
@@ -331,7 +331,7 @@ Never plug-reverse a ferrite PMDC motor at full voltage. At the instant of rever
 
 <h3>Electromagnetic Brakes: Hold, Do Not Stop</h3>
 
-<p>A fail-safe brake used to stop the load every cycle absorbs the full kinetic energy as friction heat: in the example \( \frac{1}{2} \times 0.0025 \times 314^2 \approx 123\,\mathrm{J} \) per stop, about 74 kJ an hour at 600 cycles. Linings wear quickly and the air gap opens until the brake drags or fails to release. Check release and engagement times against the cycle, and permissible friction energy per operation and per hour against the brake data. Globe Scott offers electromagnetic fail-safe brakes on PMDC and geared motors and spring-applied brakes on BLDC motors.</p>
+<p>A fail-safe brake used to stop the load every cycle absorbs the full kinetic energy as friction heat: in the example \( \frac{1}{2} \times 0.0025 \times 314^2 \approx 123\,\mathrm{J} \) per stop, about 74 kJ an hour at 600 cycles. Linings wear quickly and the air gap opens until the brake drags or fails to release. Check release and engagement times against the cycle, and permissible friction energy per operation and per hour against the brake data. Globe Scott offers electromagnetic fail-safe brakes on PMDC and geared motors.</p>
 
 <div style="background: #fff3cd; border: 1px solid #ffeeba; padding: 15px; border-radius: 6px; margin: 20px 0;">
 <strong>Field Rule of Thumb:</strong><br/>
@@ -344,7 +344,7 @@ Stop electrically, hold mechanically. Let the controller bring the load to rest 
 
 <p>In a brushed motor every start pushes peak current across the brush–commutator contact, and electrical wear rises steeply with current, so a fast-cycling machine can consume brushes far sooner than its running hours suggest. Current limiting is the first defence, and the externally accessible brush option on our <a href="/products-pmdc-motors/">PMDC motors</a> makes replacement quick. Gearboxes see the same peaks as shock torque, with backlash slammed closed at every reversal, so soft ramps protect them too.</p>
 
-<p>A BLDC motor removes brush wear entirely, carries its windings in the stator where heat conducts straight to the housing, and its electronic driver sets current limits, ramps and, where supported, regenerative braking. The G-BLDC 57/80 series offers up to 3.8 Nm peak against 0.10–1.30 Nm continuous across the range, useful headroom for acceleration. Our <a href="/blog/brushed-vs-brushless-motor-maintenance-comparison/">brushed vs brushless maintenance comparison</a> shows how brush service costs mount with running hours; in start-stop duty they mount faster. For door and gate operators see our guide to <a href="/blog/automatic-door-motor-problems-open-close/">automatic door motor problems</a>, and for axes that must also stop at an exact point, our <a href="/blog/motor-position-control-selection-guide/">motor position control selection guide</a>.</p>
+<p>A BLDC motor removes brush wear entirely, carries its windings in the stator where heat conducts straight to the housing, and its electronic driver sets current limits, ramps and, where supported, regenerative braking. Our <a href="/blog/brushed-vs-brushless-motor-maintenance-comparison/">brushed vs brushless maintenance comparison</a> shows how brush service costs mount with running hours; in start-stop duty they mount faster. For door and gate operators see our guide to <a href="/blog/automatic-door-motor-problems-open-close/">automatic door motor problems</a>, and for axes that must also stop at an exact point, our <a href="/blog/motor-position-control-selection-guide/">motor position control selection guide</a>.</p>
 
 <hr/>
 
@@ -366,7 +366,7 @@ Stop electrically, hold mechanically. Let the controller bring the load to rest 
 <p>It can, but it is usually a poor choice in frequent start-stop duty. Used as the stopping device, the brake absorbs the full kinetic energy of the load as friction heat at every stop, wearing the lining and widening the air gap. Bring the load to rest electrically with dynamic or regenerative braking and engage the fail-safe brake at or near zero speed, so it serves as a holding and emergency brake.</p>
 
 <h3>Q6. Is a BLDC motor better than a brushed motor for frequent start-stop duty?</h3>
-<p>Often, yes. A <a href="/products-bldc-motors/">BLDC motor</a> has no brushes to wear at every high-current start, its windings sit in the stator where heat conducts directly to the housing, and its driver typically provides programmable current limits and ramps, often with regenerative braking. A brushed PMDC motor with a current-limited controller remains economical for moderate start rates and low annual running hours, particularly where the machine has no other control electronics.</p>
+<p>Often, yes. A BLDC motor has no brushes to wear at every high-current start, its windings sit in the stator where heat conducts directly to the housing, and its driver typically provides programmable current limits and ramps, often with regenerative braking. A brushed PMDC motor with a current-limited controller remains economical for moderate start rates and low annual running hours, particularly where the machine has no other control electronics.</p>
 
 <hr/>
 
@@ -374,12 +374,12 @@ Stop electrically, hold mechanically. Let the controller bring the load to rest 
 
 <p>In start-stop service, inertia, start rate and braking method size the motor as much as running torque does. Reflect the load inertia to the motor shaft and keep the ratio moderate, replace direct-on-line starts with current-limited ramps, stop electrically and hold with the brake, and check RMS current over the full cycle with a realistic allowance for standstill cooling. Where brush wear or rotor heating still limits the start rate, move to a BLDC drive.</p>
 
-<p><a href="/contact-us/">Send our engineers your cycle times, starts per hour, load inertia and supply voltage</a>, and we will check the duty against a geared PMDC or BLDC solution.</p>
+<p><a href="/contact-us/">Send our engineers your cycle times, starts per hour, load inertia and supply voltage</a>, and we will check the duty against a geared PMDC solution. Globe Scott Motors makes brushed PMDC and geared motors; we do not manufacture BLDC motors.</p>
 
 <div class="wp-block-columns are-vertically-aligned-center mr-top" style="background: #f8f9fa; border: 1px solid #dee2e6; border-radius: 8px; padding: 25px; margin: 30px 0;">
 <div class="wp-block-column is-vertically-aligned-center" style="flex-basis:66.66%">
 <h3 class="has-text-align-center" style="margin-top: 0;"><strong>Does Your Machine Start and Stop Hundreds of Times an Hour?</strong></h3>
-<p style="margin-bottom: 0;">Share your cycle times, starts per hour, load inertia, gear ratio, braking method and supply voltage with Globe Scott&#x27;s engineers. We will check the RMS current and energy per start, and recommend a geared PMDC or BLDC motor with the right brake and controller for the duty.</p>
+<p style="margin-bottom: 0;">Share your cycle times, starts per hour, load inertia, gear ratio, braking method and supply voltage with Globe Scott&#x27;s engineers. We will check the RMS current and energy per start, and recommend a geared PMDC motor with the right brake and controller for the duty.</p>
 </div>
 <div class="wp-block-column is-vertically-aligned-center text-center" style="flex-basis:33.33%">
 <div class="wp-block-buttons">
@@ -442,7 +442,6 @@ Stop electrically, hold mechanically. Let the controller bring the load to rest 
 <h3 class="widget-title">Engineered Motor Solutions</h3>
 <ul>
 <li><a href="/products-pmdc-motors/">PMDC Motors (15W &ndash; 1500W)</a></li>
-<li><a href="/products-bldc-motors/">Brushless DC (BLDC) Motors</a></li>
 <li><a href="/products-geared-motors/">Industrial Geared Motors</a></li>
 <li><a href="/products-pmdc-geared-motors/">PMDC Geared Motors</a></li>
 <li><a href="/products-pmdc-transaxle/">PMDC Transaxles</a></li>

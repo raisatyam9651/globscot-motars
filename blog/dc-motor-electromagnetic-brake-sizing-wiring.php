@@ -438,9 +438,9 @@ Size the static torque at about twice the reflected load torque, then calculate 
 
 <hr/>
 
-<h2>Globe Scott Brake Motors: PMDC and BLDC with Fail-Safe Brakes</h2>
+<h2>Globe Scott Brake Motors: PMDC and Geared Motors with Fail-Safe Brakes</h2>
 
-<p>Our <a href="/products-pmdc-motors/">PMDC motors</a> (12&ndash;220 V DC, 15&ndash;1,500 W, frames A60 to D144) are available with power-off spring-applied fail-safe brakes, optical encoders and worm or spur gearboxes. Our <a href="/products-bldc-motors/">G-BLDC motors</a> (12&ndash;310 V DC, 30&ndash;3,500 W) offer integrated spring-applied power-off brakes with Hall sensors or encoders and planetary or spur gearboxes, and electromagnetic brakes are also available on our geared motors, PMDC geared traction motors and transaxles. If you have a load, ratio and stopping requirement, send it through our <a href="/contact-us/">engineering enquiry page</a> with your supply voltage and switching method.</p>
+<p>Our <a href="/products-pmdc-motors/">PMDC motors</a> (12&ndash;220 V DC, 15&ndash;1,500 W, frames A60 to D144) are available with power-off spring-applied fail-safe brakes, optical encoders and worm or spur gearboxes. Electromagnetic brakes are also available on our geared motors, PMDC geared traction motors and transaxles. If you have a load, ratio and stopping requirement, send it through our <a href="/contact-us/">engineering enquiry page</a> with your supply voltage and switching method.</p>
 
 <hr/>
 
@@ -473,7 +473,7 @@ Size the static torque at about twice the reflected load torque, then calculate 
 <div class="wp-block-columns are-vertically-aligned-center mr-top" style="background: #f8f9fa; border: 1px solid #dee2e6; border-radius: 8px; padding: 25px; margin: 30px 0;">
 <div class="wp-block-column is-vertically-aligned-center" style="flex-basis:66.66%">
 <h3 class="has-text-align-center" style="margin-top: 0;"><strong>Need a Geared Motor with a Fail-Safe Brake?</strong></h3>
-<p style="margin-bottom: 0;">Send us the load, gear ratio, motor speed, stops per hour, supply voltage and how your controller will switch the brake. Globe Scott engineers will size the holding and dynamic brake torque, check the stopping distance and propose a PMDC or BLDC brake motor.</p>
+<p style="margin-bottom: 0;">Send us the load, gear ratio, motor speed, stops per hour, supply voltage and how your controller will switch the brake. Globe Scott engineers will size the holding and dynamic brake torque, check the stopping distance and propose a PMDC or geared PMDC brake motor.</p>
 </div>
 <div class="wp-block-column is-vertically-aligned-center text-center" style="flex-basis:33.33%">
 <div class="wp-block-buttons">
@@ -536,7 +536,6 @@ Size the static torque at about twice the reflected load torque, then calculate 
 <h3 class="widget-title">Engineered Motor Solutions</h3>
 <ul>
 <li><a href="/products-pmdc-motors/">PMDC Motors (15W &ndash; 1500W)</a></li>
-<li><a href="/products-bldc-motors/">Brushless DC (BLDC) Motors</a></li>
 <li><a href="/products-geared-motors/">Industrial Geared Motors</a></li>
 <li><a href="/products-pmdc-geared-motors/">PMDC Geared Motors</a></li>
 <li><a href="/products-pmdc-transaxle/">PMDC Transaxles</a></li>

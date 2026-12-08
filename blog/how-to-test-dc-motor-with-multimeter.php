@@ -358,7 +358,7 @@ Trend insulation resistance instead of only passing or failing it. A motor that 
 <li><strong>Back-EMF.</strong> Spin the shaft steadily with a drill and read AC volts across each phase pair. One low reading points to a shorted turn or a weakened magnet.</li>
 </ul>
 
-<p>How sensor faults show up in service is covered in our comparison of <a href="/blog/hall-sensor-vs-sensorless-bldc-motor/">hall sensor vs sensorless BLDC motors</a>.</p>
+<p>How Hall sensor and driver faults show up as a motor that will not start is covered in our <a href="/blog/dc-motor-not-starting-troubleshooting-guide/">DC motor not starting troubleshooting guide</a>.</p>
 
 <hr/>
 
@@ -423,7 +423,7 @@ Record a baseline when each motor is new or freshly overhauled: armature resista
 <div class="wp-block-columns are-vertically-aligned-center mr-top" style="background: #f8f9fa; border: 1px solid #dee2e6; border-radius: 8px; padding: 25px; margin: 30px 0;">
 <div class="wp-block-column is-vertically-aligned-center" style="flex-basis:66.66%">
 <h3 class="has-text-align-center" style="margin-top: 0;"><strong>Need Help Diagnosing a Failing DC Motor?</strong></h3>
-<p style="margin-bottom: 0;">Send us the motor nameplate, your test readings (resistance, bar-to-bar, insulation and no-load current and speed), the application and duty cycle, and a photo of the commutator. Globe Scott engineers will help interpret the results and recommend a repair, a like-for-like PMDC replacement or a BLDC upgrade.</p>
+<p style="margin-bottom: 0;">Send us the motor nameplate, your test readings (resistance, bar-to-bar, insulation and no-load current and speed), the application and duty cycle, and a photo of the commutator. Globe Scott engineers will help interpret the results and recommend a repair or a like-for-like PMDC replacement.</p>
 </div>
 <div class="wp-block-column is-vertically-aligned-center text-center" style="flex-basis:33.33%">
 <div class="wp-block-buttons">
@@ -486,7 +486,6 @@ Record a baseline when each motor is new or freshly overhauled: armature resista
 <h3 class="widget-title">Engineered Motor Solutions</h3>
 <ul>
 <li><a href="/products-pmdc-motors/">PMDC Motors (15W &ndash; 1500W)</a></li>
-<li><a href="/products-bldc-motors/">Brushless DC (BLDC) Motors</a></li>
 <li><a href="/products-geared-motors/">Industrial Geared Motors</a></li>
 <li><a href="/products-pmdc-geared-motors/">PMDC Geared Motors</a></li>
 <li><a href="/products-pmdc-transaxle/">PMDC Transaxles</a></li>

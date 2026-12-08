@@ -273,7 +273,7 @@ require_once __DIR__ . '/../includes/header.php';
 <li>The same reply said EESL had sold about 1.0 lakh BLDC fans across India, and that no incentive for BLDC fans was being considered by the Ministry.</li>
 </ul>
 
-<p>The reply does not give total ceiling fan production, so the BLDC share of all fans cannot be calculated from it. For the engineering behind the shift, see our comparison of <a href="/blog/bldc-vs-induction-motor-efficiency-cost/">BLDC and induction motor efficiency and cost</a>.</p>
+<p>The reply does not give total ceiling fan production, so the BLDC share of all fans cannot be calculated from it.</p>
 
 <!-- In-Content Lead Magnet Callout Card -->
 <div class="gsm-lead-magnet-callout" style="background: linear-gradient(135deg, #0b2545 0%, #134074 100%); color: #ffffff; border-radius: 10px; padding: 25px 30px; margin: 35px 0; box-shadow: 0 10px 25px rgba(11, 37, 69, 0.15); display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 20px;">
@@ -303,7 +303,7 @@ require_once __DIR__ . '/../includes/header.php';
 <li>In September 2026, India registered 29,509 e-rickshaws, 44,738 L5 passenger and 5,368 L5 cargo electric three-wheelers, and 2,07,314 electric two-wheelers, out of 3,33,571 EVs in total (<a href="https://evreporter.com/indias-electric-vehicle-sales-trend-september-2026/" target="_blank" rel="noopener">EVreporter, 3 October 2026</a>, excluding low-speed e-2Ws).</li>
 </ul>
 
-<p>The full-year FY2026 sources do not split e-rickshaws from L5 vehicles. For what these vehicles need from a motor, see our <a href="/blog/e-rickshaw-motor-bldc-1000w-1200w-guide/">e-rickshaw motor guide</a>.</p>
+<p>The full-year FY2026 sources do not split e-rickshaws from L5 vehicles. For how traction motor suppliers differ by vehicle segment, see our <a href="/blog/ev-motor-manufacturers-india-supplier-guide/">EV motor supplier guide</a>.</p>
 
 <hr/>
 
@@ -366,7 +366,7 @@ Trust counts more than valuations. Registrations, production figures and install
 Quote the original publisher and date shown next to each figure, and link to its source. If this page helped you find it, a mention of &ldquo;compiled by Globe Scott Motors, December 2026&rdquo; with a link is welcome.
 </div>
 
-<p>Globe Scott Motors has made motors in India <a href="/blog/made-in-india-since-1985-motor-reliability/">since 1985</a>. Our A60 and B114 PMDC series use ferrite magnets, and our <a href="/products-bldc-motors/">G-BLDC brushless range</a> serves fans, pumps, mobility and automation.</p>
+<p>Globe Scott Motors has made motors in India <a href="/blog/made-in-india-since-1985-motor-reliability/">since 1985</a>. We make brushed PMDC motors, geared motors, PMDC transaxles and railway signalling products, and our A60 and B114 PMDC series use ferrite magnets.</p>
 
 <hr/>
 
@@ -405,7 +405,7 @@ Quote the original publisher and date shown next to each figure, and link to its
 <div class="wp-block-columns are-vertically-aligned-center mr-top" style="background: #f8f9fa; border: 1px solid #dee2e6; border-radius: 8px; padding: 25px; margin: 30px 0;">
 <div class="wp-block-column is-vertically-aligned-center" style="flex-basis:66.66%">
 <h3 class="has-text-align-center" style="margin-top: 0;"><strong>Planning a Product for These Markets?</strong></h3>
-<p style="margin-bottom: 0;">Whether you are building fans, pumps, e-mobility drives or automation equipment, send us your voltage, power, speed, duty cycle and annual volumes. Globe Scott engineers will propose a PMDC, BLDC or geared motor to suit, with magnet and efficiency options explained.</p>
+<p style="margin-bottom: 0;">Whether you are building fans, pumps, e-mobility drives or automation equipment, send us your voltage, power, speed, duty cycle and annual volumes. Globe Scott engineers will propose a PMDC or geared PMDC motor to suit, with magnet and efficiency options explained.</p>
 </div>
 <div class="wp-block-column is-vertically-aligned-center text-center" style="flex-basis:33.33%">
 <div class="wp-block-buttons">
@@ -426,7 +426,7 @@ Quote the original publisher and date shown next to each figure, and link to its
 <div class="col-md-6">
 <div class="post-previous">
 <a class="single-post-nav" href="/blog/dc-motor-manufacturer-in-gujarat/">
-<h4 class="post-title">DC Motor Manufacturer in Gujarat: Sourcing PMDC, BLDC and Geared Motors</h4>
+<h4 class="post-title">DC Motor Manufacturer in Gujarat: Sourcing PMDC and Geared Motors</h4>
 <h3 class="post-nav-title icon-left"><i class="fa fa-long-arrow-left"></i> Previous Post</h3>
 </a>
 </div>
@@ -457,8 +457,6 @@ Quote the original publisher and date shown next to each figure, and link to its
 <div class="widget mb-40 widget_recent_entries">
 <h3 class="widget-title">Related Technical Guides</h3>
 <ul>
-<li><a href="/blog/bldc-vs-induction-motor-efficiency-cost/">BLDC vs Induction Motor: Efficiency &amp; Cost</a></li>
-<li><a href="/blog/e-rickshaw-motor-bldc-1000w-1200w-guide/">E-Rickshaw Motor: BLDC 1000W &amp; 1200W Guide</a></li>
 <li><a href="/blog/solar-pump-motor-ac-or-dc-bldc/">Solar Pump Motor: AC or DC?</a></li>
 <li><a href="/blog/made-in-india-since-1985-motor-reliability/">Made in India Since 1985: Motor Reliability</a></li>
 <li><a href="/blog/12v-dc-motor-agricultural-sprayer-pump/">12V DC Motor for Agricultural Sprayer Pumps</a></li>
@@ -468,7 +466,6 @@ Quote the original publisher and date shown next to each figure, and link to its
 <h3 class="widget-title">Engineered Motor Solutions</h3>
 <ul>
 <li><a href="/products-pmdc-motors/">PMDC Motors (15W &ndash; 1500W)</a></li>
-<li><a href="/products-bldc-motors/">Brushless DC (BLDC) Motors</a></li>
 <li><a href="/products-geared-motors/">Industrial Geared Motors</a></li>
 <li><a href="/products-pmdc-geared-motors/">PMDC Geared Motors</a></li>
 <li><a href="/products-pmdc-transaxle/">PMDC Transaxles</a></li>

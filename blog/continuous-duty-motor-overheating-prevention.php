@@ -207,7 +207,7 @@ require_once __DIR__ . '/../includes/header.php';
 
 <p>A machine that runs three shifts a day, seven days a week, never lets its motor cool down. Every watt of loss must be removed as fast as it is generated, and when the design gets that balance wrong the result is <strong>continuous duty motor overheating</strong>: windings that age years ahead of schedule, weakened magnets and cooked bearing grease. The problem is almost always created at the specification stage, which is also the cheapest place to solve it.</p>
 
-<p>This guide is for OEM designers and plant engineers selecting <a href="/products-pmdc-motors/">PMDC motors</a> or <a href="/products-bldc-motors/">BLDC motors</a> for S1 duty on pumps, conveyors, fans and process lines. If a motor already in service is running hot, start instead with our troubleshooting guide on <a href="/blog/why-does-a-dc-motor-overheat-causes-and-fixes/">why a DC motor overheats and how to fix it</a>. This article is about designing the problem out.</p>
+<p>This guide is for OEM designers and plant engineers selecting <a href="/products-pmdc-motors/">PMDC motors</a> or BLDC motors for S1 duty on pumps, conveyors, fans and process lines. If a motor already in service is running hot, start instead with our troubleshooting guide on <a href="/blog/why-does-a-dc-motor-overheat-causes-and-fixes/">why a DC motor overheats and how to fix it</a>. This article is about designing the problem out.</p>
 
 <div class="alert alert-info gsm-quick-summary" style="background-color: #f0f7fd; border-left: 4px solid #0056b3; padding: 15px; margin: 25px 0;">
 <strong>Quick Summary:</strong> Continuous-duty overheating is prevented by sizing the motor thermally, not just mechanically:
@@ -402,7 +402,7 @@ Ask the supplier for rise by resistance at rated load and stated ambient, therma
 
 <p>Both run S1 duty reliably when sized correctly; they put the heat in different places. In a <strong>PMDC</strong> motor, armature copper loss must cross the air gap to reach the frame, and brushes add heat and an inspection interval. In return it is simple to drive and cost-effective; our range covers 15 W to 1,500 W at 12–220 V DC with S1, S2 and S3 ratings and optional externally accessible brushes.</p>
 
-<p>In a <strong>BLDC</strong> motor, stator windings conduct heat straight into the housing and there is no brush loss. Our BLDC motors are specified at 88–94 % efficiency, with sealed bearings rated for 20,000+ hours, IP54–IP67 enclosures, Class F or H insulation and thermal testing up to 50 °C ambient. The more hours a machine runs, the more that pays back; see our <a href="/blog/pmdc-vs-bldc-motor-application-fit-guide/">PMDC vs BLDC application fit guide</a>.</p>
+<p>In a <strong>BLDC</strong> motor, stator windings conduct heat straight into the housing, and there is no brush loss or brush inspection interval. The more hours a machine runs, the more that pays back; see our <a href="/blog/pmdc-vs-bldc-motor-application-fit-guide/">PMDC vs BLDC application fit guide</a>. Globe Scott Motors makes brushed PMDC and geared motors; we do not manufacture BLDC motors.</p>
 
 <div style="background: #fff3cd; border: 1px solid #ffeeba; padding: 15px; border-radius: 6px; margin: 20px 0;">
 <strong>Field Rule of Thumb:</strong><br/>
@@ -426,7 +426,7 @@ Keep RMS torque at the worst realistic ambient at or below about 80–85 % of co
 <p>About three to five thermal time constants. After one time constant the winding reaches 63 % of its final rise, after three about 95 % and after five over 99 %. Small fractional-kilowatt motors typically have time constants of tens of minutes, so they settle within one to three hours. Any load running longer than about three time constants should be sized as S1 duty.</p>
 
 <h3>Q5. Is a PTC thermistor or a PT100 sensor better for motor protection?</h3>
-<p>They do different jobs. A <strong>PTC thermistor</strong> switches sharply at its rated response temperature and suits trip-only protection through a thermistor relay. A <strong>PT100 RTD</strong> gives a continuous, accurate reading that a drive or SCADA system can trend and alarm on before a trip. Both must be embedded where windings are stationary: the stator of a <a href="/products-bldc-motors/">BLDC motor</a>, not a rotating PMDC armature.</p>
+<p>They do different jobs. A <strong>PTC thermistor</strong> switches sharply at its rated response temperature and suits trip-only protection through a thermistor relay. A <strong>PT100 RTD</strong> gives a continuous, accurate reading that a drive or SCADA system can trend and alarm on before a trip. Both must be embedded where windings are stationary: the stator of a BLDC motor, not a rotating PMDC armature.</p>
 
 <h3>Q6. Does a fan-cooled motor overheat when it runs at low speed?</h3>
 <p>It can. In a TEFC (IC411) motor the fan sits on the shaft, so airflow falls roughly in proportion to speed. If load torque stays constant while PWM control lowers speed, copper loss is unchanged but cooling drops. For constant-torque low-speed service use an independently powered fan (IC416), a non-ventilated frame sized for the duty, or a larger motor.</p>
@@ -445,7 +445,7 @@ Keep RMS torque at the worst realistic ambient at or below about 80–85 % of co
 <div class="wp-block-columns are-vertically-aligned-center mr-top" style="background: #f8f9fa; border: 1px solid #dee2e6; border-radius: 8px; padding: 25px; margin: 30px 0;">
 <div class="wp-block-column is-vertically-aligned-center" style="flex-basis:66.66%">
 <h3 class="has-text-align-center" style="margin-top: 0;"><strong>Specifying a Motor for 24/7 Continuous Duty?</strong></h3>
-<p style="margin-bottom: 0;">Send us your load cycle (torque and time for each segment), speed range, supply voltage, the ambient temperature at the motor, site altitude and enclosure details. Our engineers will check RMS torque, predicted temperature rise and cooling method, and propose a PMDC or BLDC motor with genuine thermal margin.</p>
+<p style="margin-bottom: 0;">Send us your load cycle (torque and time for each segment), speed range, supply voltage, the ambient temperature at the motor, site altitude and enclosure details. Our engineers will check RMS torque, predicted temperature rise and cooling method, and propose a PMDC or geared PMDC motor with genuine thermal margin.</p>
 </div>
 <div class="wp-block-column is-vertically-aligned-center text-center" style="flex-basis:33.33%">
 <div class="wp-block-buttons">
@@ -508,7 +508,6 @@ Keep RMS torque at the worst realistic ambient at or below about 80–85 % of co
 <h3 class="widget-title">Engineered Motor Solutions</h3>
 <ul>
 <li><a href="/products-pmdc-motors/">PMDC Motors (15W &ndash; 1500W)</a></li>
-<li><a href="/products-bldc-motors/">Brushless DC (BLDC) Motors</a></li>
 <li><a href="/products-geared-motors/">Industrial Geared Motors</a></li>
 <li><a href="/products-pmdc-geared-motors/">PMDC Geared Motors</a></li>
 <li><a href="/products-pmdc-transaxle/">PMDC Transaxles</a></li>

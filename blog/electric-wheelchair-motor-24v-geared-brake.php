@@ -302,7 +302,7 @@ Size continuous torque for the steepest ramp at full speed, peak torque for the 
 
 <p>The worm drive draws about 30 % more current for the same job, costing range and adding heat. Kerb climbing briefly draws several times the ramp current, so size fuses, connectors and wiring for that peak. Range is measured to ISO 7176-4, and the link between efficiency and runtime is covered in our guide to <a href="/blog/battery-powered-motor-efficiency-runtime/">battery-powered motor efficiency and runtime</a>.</p>
 
-<p>If you have a chair mass, wheel size and gradient target, <a href="/contact-us/">send your drive specification to our engineers</a> to check torque, ratio, current and brake size against our geared PMDC and BLDC options.</p>
+<p>If you have a chair mass, wheel size and gradient target, <a href="/contact-us/">send your drive specification to our engineers</a> to check torque, ratio, current and brake size against our geared PMDC options.</p>
 
 <hr/>
 
@@ -435,7 +435,7 @@ Size continuous torque for the steepest ramp at full speed, peak torque for the 
 <li>Noise limit, IP rating, connector type, cable length and annual volume.</li>
 </ul>
 
-<p>For the 30:1 example, our <a href="/products-geared-motors/">A80 geared motors</a> (40&ndash;200 W, ratios including 30:1 and 36:1, S1&ndash;S3 duty, brake available) cover the per-wheel power. Our PMDC geared traction motors (MP56 up to 200 W, MP80 up to 600 W) and transaxles (up to 600 W) use 7:1 or 10:1 parallel-exit steel gearing with brakes available; those ratios suit scooters and small vehicles, and a 6 km/h chair with 320 mm wheels would need a low-speed winding or a custom ratio. For brushless chairs, our G-BLDC 57/80 series (12&ndash;48 V, 30&ndash;400 W) can be configured with planetary gearboxes, hall sensors and fail-safe brakes.</p>
+<p>For the 30:1 example, our <a href="/products-geared-motors/">A80 geared motors</a> (40&ndash;200 W, ratios including 30:1 and 36:1, S1&ndash;S3 duty, brake available) cover the per-wheel power. Our PMDC geared traction motors (MP56 up to 200 W, MP80 up to 600 W) and transaxles (up to 600 W) use 7:1 or 10:1 parallel-exit steel gearing with brakes available; those ratios suit scooters and small vehicles, and a 6 km/h chair with 320 mm wheels would need a low-speed winding or a custom ratio. Globe Scott Motors makes brushed PMDC and geared motors; we do not manufacture BLDC motors.</p>
 
 <hr/>
 
@@ -470,7 +470,7 @@ Size continuous torque for the steepest ramp at full speed, peak torque for the 
 <div class="wp-block-columns are-vertically-aligned-center mr-top" style="background: #f8f9fa; border: 1px solid #dee2e6; border-radius: 8px; padding: 25px; margin: 30px 0;">
 <div class="wp-block-column is-vertically-aligned-center" style="flex-basis:66.66%">
 <h3 class="has-text-align-center" style="margin-top: 0;"><strong>Developing a Power Chair or Mobility Drive?</strong></h3>
-<p style="margin-bottom: 0;">Send us your chair and user mass, wheel size, top speed, steepest ramp, kerb height and battery voltage. Globe Scott engineers will check torque, ratio, current and brake size, and propose a 24 V geared PMDC or BLDC drive with a fail-safe brake.</p>
+<p style="margin-bottom: 0;">Send us your chair and user mass, wheel size, top speed, steepest ramp, kerb height and battery voltage. Globe Scott engineers will check torque, ratio, current and brake size, and propose a 24 V geared PMDC drive with a fail-safe brake.</p>
 </div>
 <div class="wp-block-column is-vertically-aligned-center text-center" style="flex-basis:33.33%">
 <div class="wp-block-buttons">
@@ -490,8 +490,8 @@ Size continuous torque for the steepest ramp at full speed, peak torque for the 
 <div class="row no-gutters">
 <div class="col-md-6">
 <div class="post-previous">
-<a class="single-post-nav" href="/blog/e-rickshaw-motor-bldc-1000w-1200w-guide/">
-<h4 class="post-title">E-Rickshaw Motor Guide: BLDC vs PMDC, 1000W vs 1200W vs 1500W</h4>
+<a class="single-post-nav" href="/blog/treadmill-motor-ac-vs-dc/">
+<h4 class="post-title">Treadmill Motor AC vs DC: Which Is Better and What the HP Rating Really Means</h4>
 <h3 class="post-nav-title icon-left"><i class="fa fa-long-arrow-left"></i> Previous Post</h3>
 </a>
 </div>
@@ -526,14 +526,12 @@ Size continuous torque for the steepest ramp at full speed, peak torque for the 
 <li><a href="/blog/worm-gear-motor-working-efficiency-selection/">Worm Gear Motor: Efficiency &amp; Self-Locking</a></li>
 <li><a href="/blog/pmdc-transaxle-working-features-applications-buying-guide/">PMDC Transaxle Buying Guide</a></li>
 <li><a href="/blog/battery-powered-motor-efficiency-runtime/">Battery-Powered Motor Efficiency &amp; Runtime</a></li>
-<li><a href="/blog/hall-sensor-vs-sensorless-bldc-motor/">Hall Sensor vs Sensorless BLDC Motors</a></li>
 </ul>
 </div>
 <div class="widget mb-40 widget_categories">
 <h3 class="widget-title">Engineered Motor Solutions</h3>
 <ul>
 <li><a href="/products-pmdc-motors/">PMDC Motors (15W &ndash; 1500W)</a></li>
-<li><a href="/products-bldc-motors/">Brushless DC (BLDC) Motors</a></li>
 <li><a href="/products-geared-motors/">Industrial Geared Motors</a></li>
 <li><a href="/products-pmdc-geared-motors/">PMDC Geared Motors</a></li>
 <li><a href="/products-pmdc-transaxle/">PMDC Transaxles</a></li>

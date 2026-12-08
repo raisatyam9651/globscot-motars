@@ -199,7 +199,7 @@ require_once __DIR__ . '/../includes/header.php';
 
 <p>A custom motor programme rarely slips because a machine on the shop floor broke down. Most <strong>custom motor manufacturing delays</strong> begin much earlier, with a specification that was still moving when the first samples were built: a duty cycle revised after a machine trial, a battery voltage nobody measured under load, or a connector chosen after the first article had already been tested.</p>
 
-<p>The pattern is the same whether the drive is a modified <a href="/products-pmdc-motors/">PMDC motor</a> with a special shaft, a <a href="/products-geared-motors/">geared motor</a> with a non-standard ratio and brake, or a <a href="/products-bldc-motors/">BLDC motor</a> with a matched driver. Each late change sends the project back through design, sampling and validation, and those loops, not winding or assembly, are what turn a planned schedule into a missed launch.</p>
+<p>The pattern is the same whether the drive is a modified <a href="/products-pmdc-motors/">PMDC motor</a> with a special shaft, a <a href="/products-geared-motors/">geared motor</a> with a non-standard ratio and brake, or a BLDC motor with a matched driver. Each late change sends the project back through design, sampling and validation, and those loops, not winding or assembly, are what turn a planned schedule into a missed launch.</p>
 
 <p>This guide maps the stages of a custom motor project, shows with worked numbers why certain late changes force a re-sample, and lists what buyers and OEM design teams should finalise before samples are built.</p>
 
@@ -394,7 +394,7 @@ If a parameter sets the winding, magnet or gear design, freeze it before design 
 
 <p>Custom motor projects run late for predictable reasons: incomplete duty data, voltage quoted as a single number, mechanical and connector details settled after samples, tests nobody agreed and approvals nobody planned. Each one adds a loop of redesign, sampling and validation. Freezing the parameters in this guide before samples, and controlling every later change, removes most of those loops.</p>
 
-<p>If you are starting a custom PMDC, geared or BLDC motor programme, <a href="/contact-us/">share your load, duty cycle, voltage range and envelope with our engineering team</a> and we will review the specification for gaps before any sample is built.</p>
+<p>If you are starting a custom PMDC or geared motor programme, <a href="/contact-us/">share your load, duty cycle, voltage range and envelope with our engineering team</a> and we will review the specification for gaps before any sample is built.</p>
 
 <div class="wp-block-columns are-vertically-aligned-center mr-top" style="background: #f8f9fa; border: 1px solid #dee2e6; border-radius: 8px; padding: 25px; margin: 30px 0;">
 <div class="wp-block-column is-vertically-aligned-center" style="flex-basis:66.66%">
@@ -462,7 +462,6 @@ If a parameter sets the winding, magnet or gear design, freeze it before design 
 <h3 class="widget-title">Engineered Motor Solutions</h3>
 <ul>
 <li><a href="/products-pmdc-motors/">PMDC Motors (15W &ndash; 1500W)</a></li>
-<li><a href="/products-bldc-motors/">Brushless DC (BLDC) Motors</a></li>
 <li><a href="/products-geared-motors/">Industrial Geared Motors</a></li>
 <li><a href="/products-pmdc-geared-motors/">PMDC Geared Motors</a></li>
 <li><a href="/products-pmdc-transaxle/">PMDC Transaxles</a></li>

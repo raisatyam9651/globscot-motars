@@ -1,7 +1,7 @@
 <?php
 $current_page = 'products';
-$page_title = 'DC Motor Manufacturer in India | PMDC, BLDC & Geared Motors | Globe Scott Motors';
-$meta_description = 'Globe Scott Motors is a leading DC motor manufacturer in India offering PMDC motors, BLDC motors, geared motors & transaxle drives for industrial OEMs.';
+$page_title = 'DC Motor Manufacturer in India | PMDC & Geared Motors | Globe Scott Motors';
+$meta_description = 'Globe Scott Motors is a leading DC motor manufacturer in India offering PMDC motors, geared motors & transaxle drives for industrial OEMs.';
 $body_class = 'page-template page-template-page-template page-template-blank-page-sidebar page-template-page-templateblank-page-sidebar-php page page-id-2375 page-parent wpb-js-composer js-comp-ver-6.1 vc_responsive';
 $extra_head_content = <<<'EOD'
 <style data-type="vc_shortcodes-custom-css">.vc_custom_1581414921496{padding-top: 90px !important;padding-bottom: 45px !important;}.vc_custom_1581654187343{margin-bottom: 45px !important;}.vc_custom_1581512271808{margin-bottom: 45px !important;}.vc_custom_1581512280539{margin-bottom: 45px !important;}.vc_custom_1581512290752{margin-bottom: 45px !important;}.vc_custom_1581512297934{margin-bottom: 45px !important;}</style>

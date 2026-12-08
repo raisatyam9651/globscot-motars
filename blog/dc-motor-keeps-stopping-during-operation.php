@@ -390,7 +390,7 @@ So the machine runs about 50 minutes, then cycles roughly 26 minutes on and 11 o
 <li>Match the duty rating (S1, S2 or S3) to the real cycle in the worst summer ambient.</li>
 <li>Size cables and battery links for voltage drop at peak current, and use sealed, latched connectors with strain relief on moving harnesses.</li>
 <li>Coordinate protection: controller current limit first, then the motor's thermal protector, then the fuse.</li>
-<li>Where brush intermittency keeps recurring in high-hour duty, consider <a href="/products-bldc-motors/">BLDC motors</a>; see <a href="/blog/brushed-vs-brushless-motor-maintenance-comparison/">brushed vs brushless motor maintenance</a> for the trade-offs.</li>
+<li>Where brush intermittency keeps recurring in high-hour duty, consider BLDC motors; see <a href="/blog/brushed-vs-brushless-motor-maintenance-comparison/">brushed vs brushless motor maintenance</a> for the trade-offs.</li>
 </ul>
 
 <hr/>
@@ -421,12 +421,12 @@ So the machine runs about 50 minutes, then cycles roughly 26 minutes on and 11 o
 
 <p>A DC motor that keeps stopping is reporting a condition, not a mystery. Protective trips point to heat, current or voltage; open circuits point to connections, brushes and the commutator; load and control events point outside the motor. Capture the stop, match the recovery pattern to the cause, and fix the condition rather than the symptom.</p>
 
-<p>If the motor is working outside its rating, our engineers can review your load, duty cycle and supply data and recommend a correctly rated PMDC, geared or BLDC drive. <a href="/contact-us/">Send your application details to our engineering team</a>.</p>
+<p>If the motor is working outside its rating, our engineers can review your load, duty cycle and supply data and recommend a correctly rated PMDC or geared drive. <a href="/contact-us/">Send your application details to our engineering team</a>.</p>
 
 <div class="wp-block-columns are-vertically-aligned-center mr-top" style="background: #f8f9fa; border: 1px solid #dee2e6; border-radius: 8px; padding: 25px; margin: 30px 0;">
 <div class="wp-block-column is-vertically-aligned-center" style="flex-basis:66.66%">
 <h3 class="has-text-align-center" style="margin-top: 0;"><strong>Is Your DC Motor Stopping Without an Obvious Cause?</strong></h3>
-<p style="margin-bottom: 0;">Share your logged current, voltage and temperature data together with the load profile, duty cycle and supply arrangement. Globe Scott engineers will help identify the root cause and recommend a correctly rated PMDC, geared or BLDC drive for your machine.</p>
+<p style="margin-bottom: 0;">Share your logged current, voltage and temperature data together with the load profile, duty cycle and supply arrangement. Globe Scott engineers will help identify the root cause and recommend a correctly rated PMDC or geared drive for your machine.</p>
 </div>
 <div class="wp-block-column is-vertically-aligned-center text-center" style="flex-basis:33.33%">
 <div class="wp-block-buttons">
@@ -489,7 +489,6 @@ So the machine runs about 50 minutes, then cycles roughly 26 minutes on and 11 o
 <h3 class="widget-title">Engineered Motor Solutions</h3>
 <ul>
 <li><a href="/products-pmdc-motors/">PMDC Motors (15W &ndash; 1500W)</a></li>
-<li><a href="/products-bldc-motors/">Brushless DC (BLDC) Motors</a></li>
 <li><a href="/products-geared-motors/">Industrial Geared Motors</a></li>
 <li><a href="/products-pmdc-geared-motors/">PMDC Geared Motors</a></li>
 <li><a href="/products-pmdc-transaxle/">PMDC Transaxles</a></li>

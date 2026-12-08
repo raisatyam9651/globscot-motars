@@ -384,7 +384,7 @@ High current with low speed means back EMF is missing. Before replacing a hot mo
 
 <p>In six-step drive, two phases conduct at a time and the third floats. The controller watches the floating phase: its back EMF crosses the mid-point voltage once per step, and the ideal commutation instant falls about 30 electrical degrees after that crossing, as Microchip's <a href="https://developerhelp.microchip.com/xwiki/bin/view/applications/motors/control-algorithms/bldc/sensorless-6-step/" target="_blank" rel="noopener">sensorless six-step control lesson</a> explains. Timing commutation from these zero crossings lets the motor run without hall sensors.</p>
 
-<p>The limitation is again \( E_b = K_e \omega \). At standstill there is no back EMF to detect, and at very low speed it is too small to read reliably, so sensorless controllers start the motor open loop until back EMF is usable, as described in this <a href="https://www.digikey.com/en/articles/controlling-sensorless-bldc-motors-via-back-emf" target="_blank" rel="noopener">Digi-Key article on sensorless BLDC control</a>. That is why fans and pumps often go sensorless while traction and loads that start under full torque use hall sensors; our comparison of <a href="/blog/hall-sensor-vs-sensorless-bldc-motor/">hall sensor vs sensorless BLDC motors</a> covers the choice.</p>
+<p>The limitation is again \( E_b = K_e \omega \). At standstill there is no back EMF to detect, and at very low speed it is too small to read reliably, so sensorless controllers start the motor open loop until back EMF is usable, as described in this <a href="https://www.digikey.com/en/articles/controlling-sensorless-bldc-motors-via-back-emf" target="_blank" rel="noopener">Digi-Key article on sensorless BLDC control</a>. That is why fans and pumps often go sensorless while traction and loads that start under full torque use hall sensors.</p>
 
 <hr/>
 
@@ -440,7 +440,7 @@ When specifying a DC motor and controller, state the stall current (V/R<sub>a</s
 <div class="wp-block-columns are-vertically-aligned-center mr-top" style="background: #f8f9fa; border: 1px solid #dee2e6; border-radius: 8px; padding: 25px; margin: 30px 0;">
 <div class="wp-block-column is-vertically-aligned-center" style="flex-basis:66.66%">
 <h3 class="has-text-align-center" style="margin-top: 0;"><strong>Need Motor Constants or a Torque&ndash;Speed Check for Your Design?</strong></h3>
-<p style="margin-bottom: 0;">Send us your supply voltage, load torque and speed, starting conditions, duty cycle and controller details. Globe Scott engineers will suggest a PMDC or BLDC motor and check starting current, stall torque and braking for your application.</p>
+<p style="margin-bottom: 0;">Send us your supply voltage, load torque and speed, starting conditions, duty cycle and controller details. Globe Scott engineers will suggest a PMDC or geared PMDC motor and check starting current, stall torque and braking for your application.</p>
 </div>
 <div class="wp-block-column is-vertically-aligned-center text-center" style="flex-basis:33.33%">
 <div class="wp-block-buttons">
@@ -503,7 +503,6 @@ When specifying a DC motor and controller, state the stall current (V/R<sub>a</s
 <h3 class="widget-title">Engineered Motor Solutions</h3>
 <ul>
 <li><a href="/products-pmdc-motors/">PMDC Motors (15W &ndash; 1500W)</a></li>
-<li><a href="/products-bldc-motors/">Brushless DC (BLDC) Motors</a></li>
 <li><a href="/products-geared-motors/">Industrial Geared Motors</a></li>
 <li><a href="/products-pmdc-geared-motors/">PMDC Geared Motors</a></li>
 <li><a href="/products-pmdc-transaxle/">PMDC Transaxles</a></li>

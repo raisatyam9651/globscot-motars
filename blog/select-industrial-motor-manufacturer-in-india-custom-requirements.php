@@ -90,7 +90,7 @@ require_once __DIR__ . '/../includes/header.php';
 <li><strong>No Formal Quality Management System:</strong> Suppliers without ISO 9001:2015 certification experience high batch-to-batch quality variation.</li>
 </ul>
 
-<p>For custom reduction gear drives, explore our <a href="/products-pmdc-geared-motors/">PMDC Geared Motor Manufacturer in India</a> and <a href="/products-geared-motors/">Geared Motor Manufacturer in India</a> collections. For transaxle requirements, see our <a href="/products-pmdc-transaxle/">PMDC Transaxle Motor Manufacturer in India</a> page. For railway applications, browse our <a href="/products-railway-signalling-products/">Railway Signalling Motor Manufacturer in India</a> selection. For maintenance guidelines, review our <a href="/dc-motor-maintenance/">DC motor maintenance and brush inspection guide</a> and our overview of <a href="/benefits-of-using-dc-motors/">key benefits of using DC motors</a>. For PMDC principles, read <a href="/blog/what-is-pmdc-motor/">what is a PMDC motor and its selection guide</a>. For brushless options, explore our <a href="/products-bldc-motors/">BLDC Motor Manufacturer in India</a> series.</p>
+<p>For custom reduction gear drives, explore our <a href="/products-pmdc-geared-motors/">PMDC Geared Motor Manufacturer in India</a> and <a href="/products-geared-motors/">Geared Motor Manufacturer in India</a> collections. For transaxle requirements, see our <a href="/products-pmdc-transaxle/">PMDC Transaxle Motor Manufacturer in India</a> page. For railway applications, browse our <a href="/products-railway-signalling-products/">Railway Signalling Motor Manufacturer in India</a> selection. For maintenance guidelines, review our <a href="/dc-motor-maintenance/">DC motor maintenance and brush inspection guide</a> and our overview of <a href="/benefits-of-using-dc-motors/">key benefits of using DC motors</a>. For PMDC principles, read <a href="/blog/what-is-pmdc-motor/">what is a PMDC motor and its selection guide</a>.</p>
 
 <hr/>
 
@@ -109,7 +109,7 @@ require_once __DIR__ . '/../includes/header.php';
 <p>Every motor undergoes automated winding resistance checks, dynamic armature balancing (ISO 1940 Grade G2.5), and 100% routine testing prior to dispatch.</p>
 
 <h3>Q5: Can Indian motor manufacturers handle international export shipping?</h3>
-<p>Yes. Globe Scott Motors exports custom DC and BLDC motors globally, providing sea/air export packaging and full export documentation.</p>
+<p>Yes. Globe Scott Motors exports custom PMDC and geared motors globally, providing sea/air export packaging and full export documentation.</p>
 
 <h3>Q6: What is the typical MOQ for custom OEM motor orders?</h3>
 <p>Globe Scott Motors accommodates prototype batches starting from small quantities up to high-volume production contracts.</p>

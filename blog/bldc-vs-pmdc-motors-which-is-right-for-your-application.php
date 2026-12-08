@@ -2,7 +2,7 @@
 $current_page     = 'bldc-vs-pmdc-motors-which-is-right-for-your-application';
 $canonical_path   = 'blog/bldc-vs-pmdc-motors-which-is-right-for-your-application/';
 $page_title       = 'BLDC vs PMDC Motors: Which Is Right? | Globe Scott Motors';
-$meta_description = 'BLDC vs PMDC motor comparison from a manufacturer that builds both: commutation, efficiency, controller cost, lifespan and duty cycle for your application.';
+$meta_description = 'BLDC vs PMDC motor comparison covering commutation, efficiency, controller cost, lifespan and duty cycle, to help you choose the right motor for your application.';
 $og_image         = 'https://www.globescott.net/wp-content/uploads/2020/02/BRUSH-LESS-DC-MOTOR-FOR-RAILWAY-CARRIAGE-FANS-550x367.png';
 $body_class       = 'post-template-default single single-post postid-2402 single-format-standard wpb-js-composer js-comp-ver-6.1 vc_responsive';
 
@@ -22,20 +22,20 @@ $extra_head_content = <<<'GSMJSONLD'
       },
       "headline": "BLDC Motors vs PMDC Motors: Which is Right for Your Application?",
       "name": "BLDC Motors vs PMDC Motors: Which is Right for Your Application?",
-      "description": "BLDC vs PMDC motor comparison from a manufacturer that builds both: commutation, efficiency, controller cost, lifespan and duty cycle for your application.",
+      "description": "BLDC vs PMDC motor comparison covering commutation, efficiency, controller cost, lifespan and duty cycle, to help you choose the right motor for your application.",
       "url": "https://www.globescott.net/blog/bldc-vs-pmdc-motors-which-is-right-for-your-application/",
       "datePublished": "2026-08-20",
       "dateModified": "2026-08-20",
       "inLanguage": "en-IN",
       "articleSection": "BLDC Motors, PMDC Motors, Motor Selection",
-      "keywords": "BLDC motor manufacturer in Killa Pardi, BLDC motor vs PMDC motor, motor comparison, brushless DC motor India",
+      "keywords": "BLDC motor vs PMDC motor, motor comparison, brushed vs brushless DC motor, PMDC motor manufacturer in Killa Pardi",
       "wordCount": 940,
       "image": {
         "@type": "ImageObject",
         "url": "https://www.globescott.net/wp-content/uploads/2020/02/BRUSH-LESS-DC-MOTOR-FOR-RAILWAY-CARRIAGE-FANS-550x367.png",
         "width": 1200,
         "height": 675,
-        "caption": "Brushless DC motor manufactured by Globe Scott Motors in Killa Pardi, Gujarat"
+        "caption": "Brushless DC motor for railway carriage fans"
       },
       "author": {
         "@type": "Organization",
@@ -117,10 +117,10 @@ $extra_head_content = <<<'GSMJSONLD'
         },
         {
           "@type": "Question",
-          "name": "Do you manufacture BLDC motors in Killa Pardi?",
+          "name": "What does Globe Scott Motors manufacture in Killa Pardi?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes. Globe Scott Motors designs, develops and manufactures BLDC motors to customer specification at our plant at A1/19, G.I.D.C. Industrial Estate, Killa Pardi 396125, Gujarat. We also produce our own BISON commercial fan built around a BLDC drive."
+            "text": "Globe Scott Motors designs, develops and manufactures brushed PMDC motors, PMDC geared motors, industrial geared motors and PMDC transaxles to customer specification at our plant at A1/19, G.I.D.C. Industrial Estate, Killa Pardi 396125, Gujarat."
           }
         },
         {
@@ -138,7 +138,7 @@ $extra_head_content = <<<'GSMJSONLD'
       "@id": "https://www.globescott.net/blog/bldc-vs-pmdc-motors-which-is-right-for-your-application/",
       "url": "https://www.globescott.net/blog/bldc-vs-pmdc-motors-which-is-right-for-your-application/",
       "name": "BLDC vs PMDC Motors: Which Is Right? | Globe Scott Motors",
-      "description": "BLDC vs PMDC motor comparison from a manufacturer that builds both: commutation, efficiency, controller cost, lifespan and duty cycle for your application.",
+      "description": "BLDC vs PMDC motor comparison covering commutation, efficiency, controller cost, lifespan and duty cycle, to help you choose the right motor for your application.",
       "isPartOf": {
         "@id": "https://www.globescott.net/#website"
       },
@@ -185,7 +185,7 @@ require_once __DIR__ . '/../includes/header.php';
 <div class="blog-wrapper">
 <div class="blog-details-content">
 <article class="post-2402 post type-post status-publish format-standard has-post-thumbnail hentry category-bldcmotor category-pmdcmotors tag-bldc-motor tag-pmdc-motor tag-comparison" id="post-2402">
-<img alt="Brushless DC motor manufactured by Globe Scott Motors in Killa Pardi, Gujarat" class="img-fluid full-thumb-img" src="/wp-content/uploads/2020/02/BRUSH-LESS-DC-MOTOR-FOR-RAILWAY-CARRIAGE-FANS-550x367.png" width="1200" height="675" loading="eager" fetchpriority="high"/>
+<img alt="Brushless DC motor for railway carriage fans" class="img-fluid full-thumb-img" src="/wp-content/uploads/2020/02/BRUSH-LESS-DC-MOTOR-FOR-RAILWAY-CARRIAGE-FANS-550x367.png" width="1200" height="675" loading="eager" fetchpriority="high"/>
 <div class="blog-meta-info mb-15">
 <ul>
 <li><i class="fa fa-user-o"></i>GLOBE SCOTT MOTORS</li>
@@ -195,13 +195,13 @@ require_once __DIR__ . '/../includes/header.php';
 </div>
 <div class="blog-inner-blog">
 
-<p>As a <strong>BLDC motor manufacturer in Killa Pardi</strong>, Gujarat, we build both brushless and brushed permanent magnet machines in the same plant. That puts us in an unusual position: we have no reason to push one topology over the other. The right answer depends entirely on how many hours a year your machine actually runs and what your control budget looks like.</p>
+<p>As a <strong>PMDC motor manufacturer in Killa Pardi</strong>, Gujarat, we are often asked by OEMs whether a brushless motor would serve them better than a brushed one. Sometimes it would. The right answer depends entirely on how many hours a year your machine actually runs and what your control budget looks like.</p>
 
 <h2>The One Difference That Drives Everything Else</h2>
 
 <p>Both motor types use permanent magnets to create the field, so both avoid field-winding excitation losses. The difference is how current in the windings is reversed.</p>
 
-<p>A PMDC motor does it mechanically. Carbon brushes slide on a segmented copper commutator and reverse armature current as the rotor turns. A BLDC motor does it electronically. The windings sit on the stationary stator, magnets rotate, and a three-phase inverter switches current using Hall sensor or back-EMF feedback. Our primers on <a href="/what-is-pmdc-motor/">what a PMDC motor is</a> and <a href="/what-is-bldc-motor/">what a BLDC motor is</a> cover the physics in detail.</p>
+<p>A PMDC motor does it mechanically. Carbon brushes slide on a segmented copper commutator and reverse armature current as the rotor turns. A BLDC motor does it electronically. The windings sit on the stationary stator, magnets rotate, and a three-phase inverter switches current using Hall sensor or back-EMF feedback. Our primer on <a href="/blog/what-is-pmdc-motor/">what a PMDC motor is</a> and the construction section of our <a href="/blog/pmdc-motor-vs-bldc-motor-comparison/">PMDC motor vs BLDC motor comparison</a> cover the physics in detail.</p>
 
 <p>Every practical difference below follows from that single choice.</p>
 
@@ -228,7 +228,7 @@ require_once __DIR__ . '/../includes/header.php';
 <p>A PMDC motor runs straight off a battery or fixed DC supply. Speed is close to linear with applied voltage, so a low-cost PWM chopper gives you usable speed control without firmware. Starting torque is high and directly proportional to armature current, which suits stop-start indexing drives. For intermittent S2 and S3 duty, total running hours over the machine's life may never reach the brush wear threshold, in which case you are paying for a controller you do not need. Our <a href="/products-pmdc-motors/">PMDC motor range covering 25 W to 3000 W</a> is built for exactly these cases.</p>
 
 <h3>Where a BLDC Motor Wins</h3>
-<p>Remove the brushes and you remove the dominant wear mechanism, the main source of electrical noise and a meaningful chunk of friction loss. Because the windings sit on the outer stator, heat conducts straight out through the casing instead of radiating across an air gap, so continuous-duty thermal behaviour is better. BLDC is the correct choice for 24/7 operation, speeds above roughly 10,000 RPM, cleanroom or explosive atmospheres, and battery-powered equipment where every percent of efficiency extends runtime. Our <a href="/products-bldc-motors/">brushless DC motor range</a> is designed and manufactured to customer specification, and we developed our own BISON commercial fan around a BLDC drive.</p>
+<p>Remove the brushes and you remove the dominant wear mechanism, the main source of electrical noise and a meaningful chunk of friction loss. Because the windings sit on the outer stator, heat conducts straight out through the casing instead of radiating across an air gap, so continuous-duty thermal behaviour is better. BLDC is the correct choice for 24/7 operation, speeds above roughly 10,000 RPM, cleanroom or explosive atmospheres, and battery-powered equipment where every percent of efficiency extends runtime.</p>
 
 <h2>Applications We See in Practice</h2>
 
@@ -262,8 +262,8 @@ require_once __DIR__ . '/../includes/header.php';
 <h3>Q5. Which motor gives higher starting torque?</h3>
 <p>A PMDC motor delivers very high starting torque directly proportional to armature current with no special control. A BLDC motor can match it, but needs a current-limiting driver to do so safely.</p>
 
-<h3>Q6. Do you manufacture BLDC motors in Killa Pardi?</h3>
-<p>Yes. Globe Scott Motors designs, develops and manufactures BLDC motors to customer specification at our plant at A1/19, G.I.D.C. Industrial Estate, Killa Pardi 396125, Gujarat. We also produce our own BISON commercial fan built around a BLDC drive.</p>
+<h3>Q6. What does Globe Scott Motors manufacture in Killa Pardi?</h3>
+<p>Globe Scott Motors designs, develops and manufactures brushed PMDC motors, PMDC geared motors, industrial geared motors and PMDC transaxles to customer specification at our plant at A1/19, G.I.D.C. Industrial Estate, Killa Pardi 396125, Gujarat.</p>
 
 <h3>Q7. Is a BLDC motor quieter than a PMDC motor?</h3>
 <p>Yes, on both counts. With no brush-on-commutator friction there is less mechanical noise, and with no arcing there is essentially no radiated electrical noise, which simplifies EMC compliance.</p>
@@ -271,13 +271,13 @@ require_once __DIR__ . '/../includes/header.php';
 <hr/>
 
 <h2>Conclusion</h2>
-<p>The BLDC versus PMDC decision is an operating-hours and control-budget decision far more than a performance one. Both are permanent magnet machines, both deliver good torque density, and both are built in our Killa Pardi plant to customer specification.</p>
-<p>If you can tell us the annual running hours, the load profile and whether your product already has a controller, we can normally recommend a topology in a single conversation.</p>
+<p>The BLDC versus PMDC decision is an operating-hours and control-budget decision far more than a performance one. Both are permanent magnet machines and both deliver good torque density.</p>
+<p>Globe Scott Motors makes brushed PMDC and geared motors; we do not manufacture BLDC motors. If you can tell us the annual running hours, the load profile and whether your product already has a controller, we can normally tell you in a single conversation whether a PMDC motor suits the job.</p>
 
 <div class="wp-block-columns are-vertically-aligned-center mr-top">
 <div class="wp-block-column is-vertically-aligned-center" style="flex-basis:66.66%">
 <h3 class="has-text-align-center"><strong>Not sure whether BLDC or PMDC suits your machine?</strong></h3>
-<p>Send us your duty cycle and load profile. Our application engineers will recommend the right topology and frame size.</p>
+<p>Send us your duty cycle and load profile. Our application engineers will tell you whether a PMDC motor fits and recommend the frame size.</p>
 </div>
 <div class="wp-block-column is-vertically-aligned-center" style="flex-basis:33.33%">
 <div class="wp-block-buttons">
@@ -287,7 +287,7 @@ require_once __DIR__ . '/../includes/header.php';
 </div>
 
 <div class="tags-list">
-<strong>Tags:</strong> BLDC Motor, PMDC Motor, Motor Comparison, BLDC Motor Manufacturer Killa Pardi, Gujarat </div>
+<strong>Tags:</strong> BLDC Motor, PMDC Motor, Motor Comparison, PMDC Motor Manufacturer Killa Pardi, Gujarat </div>
 
 </div>
 </article>
@@ -330,15 +330,12 @@ require_once __DIR__ . '/../includes/header.php';
 <ul>
 <li><a href="/blog/pmdc-vs-bldc-motor-application-fit-guide/">PMDC vs BLDC Motors: Which One Actually Fits Your Application</a></li>
 <li><a href="/blog/brushed-vs-brushless-motor-maintenance-comparison/">Brushed vs Brushless: The Maintenance Conversation</a></li>
-<li><a href="/blog/how-to-select-bldc-motor-industrial-applications/">How to Select a BLDC Motor for Industrial Applications</a></li>
-<li><a href="/blog/bldc-motor-manufacturer-in-india-guide/">BLDC Motor Manufacturer in India: A Guide</a></li>
 </ul>
 </div>
 <div class="widget mb-40 widget_categories">
 <h3 class="widget-title">Explore Our Motors</h3>
 <ul>
 <li><a href="/products-pmdc-motors/">PMDC Motors (25W&ndash;3000W)</a></li>
-<li><a href="/products-bldc-motors/">BLDC Motors</a></li>
 <li><a href="/products-geared-motors/">Geared Motors</a></li>
 <li><a href="/products-pmdc-geared-motors/">PMDC Geared Motors</a></li>
 <li><a href="/products-pmdc-transaxle/">PMDC Transaxles</a></li>

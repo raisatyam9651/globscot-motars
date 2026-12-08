@@ -224,7 +224,7 @@ require_once __DIR__ . '/../includes/header.php';
 <li><strong>Physics still applies.</strong> A given frame size can only dissipate so much heat. If your duty cycle demands more continuous power than the frame can shed, the answer is a larger frame, not a cleverer winding.</li>
 <li><strong>New tooling has a cost and a lead time.</strong> Changing a laminated stack or a housing casting is a tooling change. We have our own tool room, which shortens it considerably, but it is not free.</li>
 <li><strong>Very small volumes may not justify a full custom design.</strong> Often the better answer is a standard frame with custom shaft, winding and mounting, which captures most of the benefit at a fraction of the tooling cost.</li>
-<li><strong>Brush wear does not disappear.</strong> If annual running hours are high, no amount of customising a brushed motor beats moving to a <a href="/products-bldc-motors/">brushless DC motor</a>.</li>
+<li><strong>Brush wear does not disappear.</strong> If annual running hours are high, no amount of customising a brushed motor beats moving to a brushless DC motor.</li>
 </ul>
 
 <h2>How the Design Loop Works Here</h2>
@@ -332,7 +332,6 @@ require_once __DIR__ . '/../includes/header.php';
 <h3 class="widget-title">Explore Our Motors</h3>
 <ul>
 <li><a href="/products-pmdc-motors/">PMDC Motors (25W&ndash;3000W)</a></li>
-<li><a href="/products-bldc-motors/">BLDC Motors</a></li>
 <li><a href="/products-geared-motors/">Geared Motors</a></li>
 <li><a href="/products-pmdc-geared-motors/">PMDC Geared Motors</a></li>
 <li><a href="/products-pmdc-transaxle/">PMDC Transaxles</a></li>

@@ -8,6 +8,26 @@ if ($uri !== '/' && file_exists($file) && !is_dir($file)) {
     return false;
 }
 
+// Permanent redirects (mirror .htaccess)
+$redirects = [
+    'products-bldc-motors' => '/',
+    'blog/bldc-motor-price-in-india-cost-factors' => '/',
+    'blog/bldc-motor-manufacturer-in-india-guide' => '/',
+    'blog/e-rickshaw-motor-bldc-1000w-1200w-guide' => '/',
+    'blog/how-to-select-bldc-motor-industrial-applications' => '/',
+    'blog/bldc-motor-lifespan-how-long-do-they-last' => '/',
+    'blog/hall-sensor-vs-sensorless-bldc-motor' => '/',
+    'blog/bldc-vs-induction-motor-efficiency-cost' => '/',
+    'what-is-bldc-motor' => '/',
+    'advantages-of-using-bldc-motor-for-micro-and-macro-applications' => '/',
+    'what-is-pmdc-motor' => '/blog/what-is-pmdc-motor/',
+];
+$redirKey = preg_replace('#\.php$#', '', trim($uri, '/'));
+if (isset($redirects[$redirKey])) {
+    header('Location: ' . $redirects[$redirKey], true, 301);
+    exit;
+}
+
 // 2. Root request
 if ($uri === '/' || $uri === '') {
     require __DIR__ . '/index.php';

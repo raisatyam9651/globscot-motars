@@ -415,9 +415,9 @@ For OEM designs, make brush life a specification line: state the running hours a
 
 <h2>When to Move to a BLDC Motor Instead</h2>
 
-<p>Brushes are a cheap, visible consumable, and on low-hour duties such as barriers or doors a brushed motor may never need a second set. Brushless becomes the better choice when running hours are long, the motor is hard to reach, carbon dust or sparking is unacceptable (food, medical or clean environments), or brush changes keep stopping production. A BLDC motor's life is then set by its bearings, as explained in our guide to <a href="/blog/bldc-motor-lifespan-how-long-do-they-last/">BLDC motor lifespan</a>.</p>
+<p>Brushes are a cheap, visible consumable, and on low-hour duties such as barriers or doors a brushed motor may never need a second set. Brushless becomes the better choice when running hours are long, the motor is hard to reach, carbon dust or sparking is unacceptable (food, medical or clean environments), or brush changes keep stopping production. A BLDC motor's life is then set by its bearings, as our <a href="/blog/brushed-vs-brushless-motor-maintenance-comparison/">brushed vs brushless maintenance comparison</a> explains.</p>
 
-<p>Our <a href="/products-pmdc-motors/">PMDC motors</a> cover 12&ndash;220 V DC and 15&ndash;1,500 W where brushed is right. Where it is not, our <a href="/products-bldc-motors/">BLDC motors</a> run from 12 to 310 V DC and 30 to 3,500 W.</p>
+<p>Our <a href="/products-pmdc-motors/">PMDC motors</a> cover 12&ndash;220 V DC and 15&ndash;1,500 W where brushed is right. Globe Scott Motors makes brushed PMDC and geared motors; we do not manufacture BLDC motors.</p>
 
 <hr/>
 
@@ -452,7 +452,7 @@ For OEM designs, make brush life a specification line: state the running hours a
 <div class="wp-block-columns are-vertically-aligned-center mr-top" style="background: #f8f9fa; border: 1px solid #dee2e6; border-radius: 8px; padding: 25px; margin: 30px 0;">
 <div class="wp-block-column is-vertically-aligned-center" style="flex-basis:66.66%">
 <h3 class="has-text-align-center" style="margin-top: 0;"><strong>Brush Wear or Sparking Problems on Your DC Motors?</strong></h3>
-<p style="margin-bottom: 0;">Send us the motor nameplate, the brush size (t &times; a &times; r) and grade marking, running hours and measured wear rate, the duty cycle and ambient conditions, and photos of the commutator and brush faces. Globe Scott engineers will review brush grade, pressure and commutation, or propose a PMDC or BLDC replacement.</p>
+<p style="margin-bottom: 0;">Send us the motor nameplate, the brush size (t &times; a &times; r) and grade marking, running hours and measured wear rate, the duty cycle and ambient conditions, and photos of the commutator and brush faces. Globe Scott engineers will review brush grade, pressure and commutation, or propose a PMDC or geared PMDC replacement.</p>
 </div>
 <div class="wp-block-column is-vertically-aligned-center text-center" style="flex-basis:33.33%">
 <div class="wp-block-buttons">
@@ -507,7 +507,6 @@ For OEM designs, make brush life a specification line: state the running hours a
 <li><a href="/blog/how-to-test-dc-motor-with-multimeter/">How to Test a DC Motor with a Multimeter</a></li>
 <li><a href="/blog/brushed-vs-brushless-motor-maintenance-comparison/">Brushed vs Brushless Maintenance</a></li>
 <li><a href="/blog/why-does-a-dc-motor-overheat-causes-and-fixes/">Why Does a DC Motor Overheat?</a></li>
-<li><a href="/blog/bldc-motor-lifespan-how-long-do-they-last/">BLDC Motor Lifespan: How Long They Last</a></li>
 <li><a href="/blog/dc-motor-maintenance-common-problems-troubleshooting-preventive/">DC Motor Maintenance &amp; Troubleshooting</a></li>
 </ul>
 </div>
@@ -515,7 +514,6 @@ For OEM designs, make brush life a specification line: state the running hours a
 <h3 class="widget-title">Engineered Motor Solutions</h3>
 <ul>
 <li><a href="/products-pmdc-motors/">PMDC Motors (15W &ndash; 1500W)</a></li>
-<li><a href="/products-bldc-motors/">Brushless DC (BLDC) Motors</a></li>
 <li><a href="/products-geared-motors/">Industrial Geared Motors</a></li>
 <li><a href="/products-pmdc-geared-motors/">PMDC Geared Motors</a></li>
 <li><a href="/products-pmdc-transaxle/">PMDC Transaxles</a></li>

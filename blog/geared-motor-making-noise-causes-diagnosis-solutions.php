@@ -278,7 +278,7 @@ If you can count the clicks, look at the slow shafts. A defect on the output gea
 
 <div class="gsm-equation">\[ \Delta I_{pp} = \frac{V \cdot D(1-D)}{L \cdot f_{PWM}} \]</div>
 
-<p>With 24 V, 1 mH of armature inductance and 50 % duty, a 4 kHz carrier gives \( \Delta I_{pp} = 24 \times 0.25/(0.001 \times 4000) = 1.5\,\mathrm{A} \); at 20 kHz it falls to 0.3 A. Raising the carrier to about 16–20 kHz or above moves the tone beyond most adults' hearing and cuts ripple five-fold, which also calms gear hammer. Confirm the driver's switching losses and EMC stay acceptable, or add a series choke. Where low noise is a design requirement, our <a href="/products-bldc-motors/">BLDC motors</a> with sinusoidal FOC drivers remove brush noise and much of the torque ripple.</p>
+<p>With 24 V, 1 mH of armature inductance and 50 % duty, a 4 kHz carrier gives \( \Delta I_{pp} = 24 \times 0.25/(0.001 \times 4000) = 1.5\,\mathrm{A} \); at 20 kHz it falls to 0.3 A. Raising the carrier to about 16–20 kHz or above moves the tone beyond most adults' hearing and cuts ripple five-fold, which also calms gear hammer. Confirm the driver's switching losses and EMC stay acceptable, or add a series choke. Where low noise is a design requirement, a BLDC motor with a sinusoidal FOC driver removes brush noise and much of the torque ripple.</p>
 
 <h3>6. Hiss, Squeal or Scrape at the Motor End: Brushes and Brake</h3>
 
@@ -403,7 +403,7 @@ For new machines, specify noise as a measurable acceptance criterion: dB(A) at 1
 <div class="wp-block-columns are-vertically-aligned-center mr-top" style="background: #f8f9fa; border: 1px solid #dee2e6; border-radius: 8px; padding: 25px; margin: 30px 0;">
 <div class="wp-block-column is-vertically-aligned-center" style="flex-basis:66.66%">
 <h3 class="has-text-align-center" style="margin-top: 0;"><strong>Need a Quieter Geared Motor for Your Machine?</strong></h3>
-<p style="margin-bottom: 0;">Share your output speed, torque, duty cycle, mounting arrangement, drive type and any noise limit with our engineering team. We will review the gear stage, lubrication and drive configuration and recommend a Globe Scott geared PMDC or BLDC solution that suits your application and acoustic target.</p>
+<p style="margin-bottom: 0;">Share your output speed, torque, duty cycle, mounting arrangement, drive type and any noise limit with our engineering team. We will review the gear stage, lubrication and drive configuration and recommend a Globe Scott geared PMDC solution that suits your application and acoustic target.</p>
 </div>
 <div class="wp-block-column is-vertically-aligned-center text-center" style="flex-basis:33.33%">
 <div class="wp-block-buttons">
@@ -466,7 +466,6 @@ For new machines, specify noise as a measurable acceptance criterion: dB(A) at 1
 <h3 class="widget-title">Engineered Motor Solutions</h3>
 <ul>
 <li><a href="/products-pmdc-motors/">PMDC Motors (15W &ndash; 1500W)</a></li>
-<li><a href="/products-bldc-motors/">Brushless DC (BLDC) Motors</a></li>
 <li><a href="/products-geared-motors/">Industrial Geared Motors</a></li>
 <li><a href="/products-pmdc-geared-motors/">PMDC Geared Motors</a></li>
 <li><a href="/products-pmdc-transaxle/">PMDC Transaxles</a></li>

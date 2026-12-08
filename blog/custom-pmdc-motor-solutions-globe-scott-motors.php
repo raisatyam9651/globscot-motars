@@ -237,7 +237,7 @@ require_once __DIR__ . '/../includes/header.php';
 <tr><td><a href="/products-pmdc-motors/">PMDC motors (A60 to A114 series)</a></td><td>15 W &ndash; 3000 W</td><td>Automation, pumps, doors, hydraulic power packs</td></tr>
 <tr><td><a href="/products-pmdc-geared-motors/">PMDC geared motors</a></td><td>Up to 600 W</td><td>Trolley traction, welding machines, small vehicles</td></tr>
 <tr><td><a href="/products-pmdc-transaxle/">PMDC transaxles (MRP6D / MRP9D)</a></td><td>Up to 600 W, 7:1 and 10:1</td><td>Cleaning machines, golf cars, material handling</td></tr>
-<tr><td><a href="/products-bldc-motors/">BLDC motors</a></td><td>Application specific</td><td>Continuous duty and high-efficiency drives</td></tr>
+<tr><td>BLDC motors</td><td>Application specific</td><td>Continuous duty and high-efficiency drives</td></tr>
 <tr><td><a href="/products-railway-signalling-products/">Railway signalling products</a></td><td>Point machines, lifting barriers</td><td>Indian Railways approved supply</td></tr>
 </tbody>
 </table>
@@ -358,7 +358,6 @@ require_once __DIR__ . '/../includes/header.php';
 <h3 class="widget-title">Explore Our Motors</h3>
 <ul>
 <li><a href="/products-pmdc-motors/">PMDC Motors (25W&ndash;3000W)</a></li>
-<li><a href="/products-bldc-motors/">BLDC Motors</a></li>
 <li><a href="/products-geared-motors/">Geared Motors</a></li>
 <li><a href="/products-pmdc-geared-motors/">PMDC Geared Motors</a></li>
 <li><a href="/products-pmdc-transaxle/">PMDC Transaxles</a></li>

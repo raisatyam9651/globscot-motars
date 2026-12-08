@@ -143,7 +143,7 @@ require_once __DIR__ . '/../includes/header.php';
 <li><strong>Medical and Mobility Devices:</strong> Hospital bed positioners, patient lifts, and motorized wheelchairs requiring holding torque and quiet operation.</li>
 </ul>
 
-<p>For routine maintenance procedures on brushed motors, consult our <a href="/dc-motor-maintenance/">DC motor maintenance and brush inspection guide</a>. To learn more about PMDC fundamentals, read our core article on <a href="/blog/what-is-pmdc-motor/">what is a PMDC motor and its working principle</a> or compare brushed technology with our <a href="/products-bldc-motors/">brushless DC (BLDC) motor series</a>.</p>
+<p>For routine maintenance procedures on brushed motors, consult our <a href="/dc-motor-maintenance/">DC motor maintenance and brush inspection guide</a>. To learn more about PMDC fundamentals, read our core article on <a href="/blog/what-is-pmdc-motor/">what is a PMDC motor and its working principle</a>.</p>
 
 <hr/>
 

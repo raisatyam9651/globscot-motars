@@ -388,7 +388,7 @@ The rotor inertia, \( K_t \) and \( R_a \) above are assumptions until a motor i
 
 <p>Oversizing is not free insurance. A motor loaded to a small fraction of its rating spends more of its input on fixed losses (bearing and brush friction, iron loss), so efficiency falls, which matters on battery equipment. Its bigger rotor adds inertia to every acceleration. Its higher stall torque, multiplied by the gear ratio, can exceed what the gearbox or machine can survive in a jam unless current is limited. It also costs more, weighs more and needs a larger controller and cabling.</p>
 
-<p>Aim for RMS torque at roughly 75–90 % of the continuous rating, not 40 %. Where a duty has high peaks over a modest RMS, <a href="/products-bldc-motors/">BLDC motors</a> with matched drivers can meet the peaks without carrying a large frame for the average.</p>
+<p>Aim for RMS torque at roughly 75–90 % of the continuous rating, not 40 %. Where a duty has high peaks over a modest RMS, BLDC motors with matched drivers can meet the peaks without carrying a large frame for the average.</p>
 
 <hr/>
 
@@ -421,12 +421,12 @@ The rotor inertia, \( K_t \) and \( R_a \) above are assumptions until a motor i
 
 <p>Undersized motor problems are designed in, one omission at a time. Size from the duty cycle, carry breakaway, acceleration and transmission losses through to the motor shaft, check peak and RMS separately against the real ambient and the minimum supply voltage, and apply explicit margins, including agreed load growth. Then verify with the chosen motor's own data.</p>
 
-<p>Our guide to <a href="/blog/custom-motor-specification-checklist-first-call/">what to bring to your first call</a> lists the data that makes this quick. Share your duty cycle, loads and environment through our <a href="/contact-us/">engineering enquiry page</a>, and our engineers will check the sizing against our PMDC, geared and BLDC ranges.</p>
+<p>Our guide to <a href="/blog/custom-motor-specification-checklist-first-call/">what to bring to your first call</a> lists the data that makes this quick. Share your duty cycle, loads and environment through our <a href="/contact-us/">engineering enquiry page</a>, and our engineers will check the sizing against our PMDC and geared motor ranges.</p>
 
 <div class="wp-block-columns are-vertically-aligned-center mr-top" style="background: #f8f9fa; border: 1px solid #dee2e6; border-radius: 8px; padding: 25px; margin: 30px 0;">
 <div class="wp-block-column is-vertically-aligned-center" style="flex-basis:66.66%">
 <h3 class="has-text-align-center" style="margin-top: 0;"><strong>Specifying a Motor for a New Machine?</strong></h3>
-<p style="margin-bottom: 0;">Send our engineers your duty cycle, load masses and forces, transmission details, ambient temperature and supply voltage range. We will check peak and RMS torque, speed at minimum voltage and gearbox margins, and recommend a PMDC, geared or BLDC motor sized for the job.</p>
+<p style="margin-bottom: 0;">Send our engineers your duty cycle, load masses and forces, transmission details, ambient temperature and supply voltage range. We will check peak and RMS torque, speed at minimum voltage and gearbox margins, and recommend a PMDC or geared PMDC motor sized for the job.</p>
 </div>
 <div class="wp-block-column is-vertically-aligned-center text-center" style="flex-basis:33.33%">
 <div class="wp-block-buttons">
@@ -489,7 +489,6 @@ The rotor inertia, \( K_t \) and \( R_a \) above are assumptions until a motor i
 <h3 class="widget-title">Engineered Motor Solutions</h3>
 <ul>
 <li><a href="/products-pmdc-motors/">PMDC Motors (15W &ndash; 1500W)</a></li>
-<li><a href="/products-bldc-motors/">Brushless DC (BLDC) Motors</a></li>
 <li><a href="/products-geared-motors/">Industrial Geared Motors</a></li>
 <li><a href="/products-pmdc-geared-motors/">PMDC Geared Motors</a></li>
 <li><a href="/products-pmdc-transaxle/">PMDC Transaxles</a></li>

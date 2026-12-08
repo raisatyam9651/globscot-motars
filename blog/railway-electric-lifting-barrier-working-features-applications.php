@@ -67,7 +67,7 @@ require_once __DIR__ . '/../includes/header.php';
 <li><strong>IP67 Weatherproof Protection:</strong> Sealed motor housings protect against rain, dust, and flooding.</li>
 </ul>
 
-<p>For routine maintenance protocols, see our <a href="/dc-motor-maintenance/">DC motor maintenance and brush inspection guide</a>. Read about DC motor advantages in our guide on <a href="/benefits-of-using-dc-motors/">key benefits of using DC motors</a> or review <a href="/blog/what-is-pmdc-motor/">what is a PMDC motor and its selection guide</a>. For brushless options, browse our <a href="/products-bldc-motors/">BLDC Motor Manufacturer in India</a> range.</p>
+<p>For routine maintenance protocols, see our <a href="/dc-motor-maintenance/">DC motor maintenance and brush inspection guide</a>. Read about DC motor advantages in our guide on <a href="/benefits-of-using-dc-motors/">key benefits of using DC motors</a> or review <a href="/blog/what-is-pmdc-motor/">what is a PMDC motor and its selection guide</a>.</p>
 
 <hr/>
 

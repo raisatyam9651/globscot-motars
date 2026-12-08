@@ -267,7 +267,7 @@ require_once __DIR__ . '/../includes/header.php';
 </table>
 </div>
 
-<p>A <strong>DC boom barrier motor</strong> wins wherever the barrier must work through power cuts, because the battery feeds it directly. BLDC keeps that advantage and removes the brushes, at the cost of a driver. Our <a href="/products-bldc-motors/">G-BLDC 57/80 series</a> (12&ndash;48 V, 30&ndash;400 W, IP54 standard, IP65 optional) covers this range with Hall sensors or encoders, planetary or spur gearboxes and fail-safe brakes.</p>
+<p>A <strong>DC boom barrier motor</strong> wins wherever the barrier must work through power cuts, because the battery feeds it directly. BLDC keeps that advantage and removes the brushes, at the cost of a driver.</p>
 
 <hr/>
 
@@ -452,14 +452,14 @@ After installing or changing a boom, release the drive (or remove the link) and 
 
 <h2>Conclusion: Size the Barrier Drive from Balance and Duty</h2>
 
-<p>A reliable boom barrier motor starts with a balanced boom. Then opening time, boom length and wind set the torque, and cycles per day decide between AC, brushed DC and BLDC. Challenge fast-and-long requests early, budget battery energy for the electronics as well as the motor, and design for 50 &deg;C and monsoon ingress from the start.</p>
+<p>A reliable boom barrier motor starts with a balanced boom. Then opening time, boom length and wind set the torque, and cycles per day decide between AC, brushed DC and BLDC. Challenge fast-and-long requests early, budget battery energy for the electronics as well as the motor, and design for 50 &deg;C and monsoon ingress from the start. Globe Scott Motors makes brushed PMDC and geared motors; we do not manufacture BLDC motors.</p>
 
 <p>For the railway end of the market, see how RDSO-approved barriers are built in our <a href="/blog/railway-electric-lifting-barrier-working-features-applications/">railway electric lifting barrier guide</a>.</p>
 
 <div class="wp-block-columns are-vertically-aligned-center mr-top" style="background: #f8f9fa; border: 1px solid #dee2e6; border-radius: 8px; padding: 25px; margin: 30px 0;">
 <div class="wp-block-column is-vertically-aligned-center" style="flex-basis:66.66%">
 <h3 class="has-text-align-center" style="margin-top: 0;"><strong>Specifying a Drive for Your Boom Barrier?</strong></h3>
-<p style="margin-bottom: 0;">Send us your boom length and mass, opening time, cycles per day, supply voltage, battery backup needs and enclosure rating. Globe Scott engineers will size the motor, gear ratio and brake across our PMDC, BLDC and geared motor ranges and propose a standard or custom drive for your barrier.</p>
+<p style="margin-bottom: 0;">Send us your boom length and mass, opening time, cycles per day, supply voltage, battery backup needs and enclosure rating. Globe Scott engineers will size the motor, gear ratio and brake across our PMDC and geared motor ranges and propose a standard or custom drive for your barrier.</p>
 </div>
 <div class="wp-block-column is-vertically-aligned-center text-center" style="flex-basis:33.33%">
 <div class="wp-block-buttons">
@@ -522,7 +522,6 @@ After installing or changing a boom, release the drive (or remove the link) and 
 <h3 class="widget-title">Engineered Motor Solutions</h3>
 <ul>
 <li><a href="/products-pmdc-motors/">PMDC Motors (15W &ndash; 1500W)</a></li>
-<li><a href="/products-bldc-motors/">Brushless DC (BLDC) Motors</a></li>
 <li><a href="/products-geared-motors/">Industrial Geared Motors</a></li>
 <li><a href="/products-pmdc-geared-motors/">PMDC Geared Motors</a></li>
 <li><a href="/products-pmdc-transaxle/">PMDC Transaxles</a></li>

@@ -67,7 +67,7 @@ require_once __DIR__ . '/../includes/header.php';
 <li><strong>Friction Clutch Protection:</strong> Internal friction clutches prevent motor damage if ballast stones jam the point blades.</li>
 </ul>
 
-<p>For high-torque reduction drives, explore our <a href="/products-pmdc-geared-motors/">PMDC Geared Motor Manufacturer in India</a> catalog and <a href="/products-geared-motors/">Geared Motor Manufacturer in India</a> section. For maintenance best practices, read our <a href="/dc-motor-maintenance/">DC motor maintenance and brush inspection guide</a> and our overview of <a href="/benefits-of-using-dc-motors/">key benefits of using DC motors</a>. For PMDC basics, review <a href="/blog/what-is-pmdc-motor/">what is a PMDC motor and its selection guide</a>. For brushless drives, browse our <a href="/products-bldc-motors/">BLDC Motor Manufacturer in India</a> series.</p>
+<p>For high-torque reduction drives, explore our <a href="/products-pmdc-geared-motors/">PMDC Geared Motor Manufacturer in India</a> catalog and <a href="/products-geared-motors/">Geared Motor Manufacturer in India</a> section. For maintenance best practices, read our <a href="/dc-motor-maintenance/">DC motor maintenance and brush inspection guide</a> and our overview of <a href="/benefits-of-using-dc-motors/">key benefits of using DC motors</a>. For PMDC basics, review <a href="/blog/what-is-pmdc-motor/">what is a PMDC motor and its selection guide</a>.</p>
 
 <hr/>
 

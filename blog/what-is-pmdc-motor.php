@@ -219,7 +219,7 @@ require_once __DIR__ . '/../includes/header.php';
 </li>
 </ol>
 
-<p><strong>Selection Conclusion:</strong> A direct-drive PMDC motor requiring 2.69 N·m at 191 RPM would be unnecessarily large. By pairing a 24V PMDC motor (rated at 3000 RPM, 0.15 N·m continuous torque) with a 15:1 planetary gearbox, the output speed becomes $3000 / 15 = 200 RPM$ and continuous output torque multiplies to $0.15 × 15 × 0.85 = 1.91 \text{ N}×\text{m}$, easily meeting continuous and acceleration demands. For maintenance-free high-speed alternatives, evaluate our <a href="/what-is-bldc-motor/">working principle of BLDC motors</a> guide or explore our <a href="/products-bldc-motors/">brushless DC (BLDC) motor series</a>.</p>
+<p><strong>Selection Conclusion:</strong> A direct-drive PMDC motor requiring 2.69 N·m at 191 RPM would be unnecessarily large. By pairing a 24V PMDC motor (rated at 3000 RPM, 0.15 N·m continuous torque) with a 15:1 planetary gearbox, the output speed becomes $3000 / 15 = 200 RPM$ and continuous output torque multiplies to $0.15 × 15 × 0.85 = 1.91 \text{ N}×\text{m}$, easily meeting continuous and acceleration demands. For maintenance-free high-speed duty, a brushless DC (BLDC) motor is the usual alternative; its construction and commutation are compared with PMDC in our <a href="/blog/pmdc-motor-vs-bldc-motor-comparison/">PMDC motor vs BLDC motor comparison</a>.</p>
 
 <hr/>
 
@@ -317,8 +317,8 @@ require_once __DIR__ . '/../includes/header.php';
 <div class="row no-gutters">
 <div class="col-md-6">
 <div class="post-previous">
-<a class="single-post-nav" href="/what-is-bldc-motor/">
-<h4 class="post-title">What is bldc motor?</h4>
+<a class="single-post-nav" href="/dc-motor-maintenance/">
+<h4 class="post-title">DC motor maintenance.</h4>
 <h3 class="post-nav-title icon-left"><i class="fa fa-long-arrow-left"></i> Previous Post</h3>
 </a>
 </div>
@@ -351,8 +351,6 @@ require_once __DIR__ . '/../includes/header.php';
 <ul>
 <li><a href="/blog/what-is-pmdc-motor/">What Is a PMDC Motor? Working, Advantages, Applications & Selection Guide</a></li>
 <li><a href="/case-study/">Case Study</a></li>
-<li><a href="/advantages-of-using-bldc-motor-for-micro-and-macro-applications/">Advantages of using bldc motor for micro and macro applications.</a></li>
-<li><a href="/what-is-bldc-motor/">What is bldc motor?</a></li>
 <li><a href="/dc-motor-maintenance/">DC motor maintenance.</a></li>
 </ul>
 </div>

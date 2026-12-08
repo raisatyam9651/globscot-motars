@@ -418,8 +418,8 @@ require_once __DIR__ . '/../includes/header.php';
 <h3>2. Moving a 1 HP Drive from 12 V to 48 V</h3>
 <p>At 12 V the motor draws 77.7 A. Over a 2 m run of 6 mm&sup2; copper, the cable drops 0.89 V and turns 69 W into heat. At 48 V the current falls to 19.4 A, and the same cable drops 0.22 V and loses 4.3 W, sixteen times less, because loss scales with current squared. Contactors, fuses and connectors all shrink with it.</p>
 
-<h3>3. The Top of the G-BLDC 86/110 Range</h3>
-<p>Our <a href="/products-bldc-motors/">BLDC motors</a> in the G-BLDC 86/110 series reach 3,500 W, which is 3.5 &times; 1.341 = 4.69 HP. At 3,000 rpm, the higher of its two listed base speeds (1,500 and 3,000 rpm), torque is 9,549.3 &times; 3.5 &divide; 3,000 = 11.1 Nm, consistent with the 11.2 Nm maximum rated torque listed for the series. At 72 V and an assumed 90 % efficiency, the input current is 3,500 &divide; (0.90 &times; 72) = 54.0 A.</p>
+<h3>3. The Top of the PMDC D144 Range</h3>
+<p>Our PMDC motors in the D144 series reach 1,500 W, which is 1.5 &times; 1.341 = 2.01 HP, listed as 2 HP continuous. No single rated speed is listed for the series, so take 3,000 rpm as an illustrative speed: torque is 9,549.3 &times; 1.5 &divide; 3,000 = 4.77 Nm. On a 48 V supply at an assumed 80 % efficiency, the input current is 1,500 &divide; (0.80 &times; 48) = 1,500 &divide; 38.4 = 39.1 A; on 24 V it doubles to 1,500 &divide; (0.80 &times; 24) = 78.1 A.</p>
 
 <hr/>
 
@@ -440,8 +440,6 @@ require_once __DIR__ . '/../includes/header.php';
 <tr><td><strong>PMDC A90 series</strong></td><td>90&ndash;250</td><td>0.121&ndash;0.335</td></tr>
 <tr><td><strong>PMDC B114 series</strong></td><td>200&ndash;750</td><td>0.268&ndash;1.006</td></tr>
 <tr><td><strong>PMDC D144 series</strong></td><td>500&ndash;1,500</td><td>0.671&ndash;2.012</td></tr>
-<tr><td><strong>G-BLDC 57/80 series</strong></td><td>30&ndash;400</td><td>0.040&ndash;0.536</td></tr>
-<tr><td><strong>G-BLDC 86/110 series</strong></td><td>500&ndash;3,500</td><td>0.671&ndash;4.694</td></tr>
 <tr><td><strong>Geared A80 series</strong></td><td>40&ndash;200</td><td>0.054&ndash;0.268</td></tr>
 <tr><td><strong>Geared A92 series</strong></td><td>70&ndash;400</td><td>0.094&ndash;0.536</td></tr>
 <tr><td><strong>Geared A114 series</strong></td><td>1,000&ndash;3,000</td><td>1.341&ndash;4.023</td></tr>
@@ -504,7 +502,7 @@ Write motor enquiries in kW or W of shaft output at a stated speed, with supply 
 <div class="wp-block-columns are-vertically-aligned-center mr-top" style="background: #f8f9fa; border: 1px solid #dee2e6; border-radius: 8px; padding: 25px; margin: 30px 0;">
 <div class="wp-block-column is-vertically-aligned-center" style="flex-basis:66.66%">
 <h3 class="has-text-align-center" style="margin-top: 0;"><strong>Need Help Sizing a Motor in kW, Volts and Amps?</strong></h3>
-<p style="margin-bottom: 0;">Send us the load torque and speed (or the HP or kW you have in mind), supply voltage and battery type, duty cycle, mounting and ambient temperature. Globe Scott engineers will check the power, current and gearing and recommend a PMDC, BLDC or geared motor to match.</p>
+<p style="margin-bottom: 0;">Send us the load torque and speed (or the HP or kW you have in mind), supply voltage and battery type, duty cycle, mounting and ambient temperature. Globe Scott engineers will check the power, current and gearing and recommend a PMDC or geared motor to match.</p>
 </div>
 <div class="wp-block-column is-vertically-aligned-center text-center" style="flex-basis:33.33%">
 <div class="wp-block-buttons">
@@ -532,8 +530,8 @@ Write motor enquiries in kW or W of shaft output at a stated speed, with supply 
 </div>
 <div class="col-md-6">
 <div class="post-next">
-<a class="single-post-nav" href="/blog/hall-sensor-vs-sensorless-bldc-motor/">
-<h4 class="post-title">Hall Sensor vs Sensorless BLDC Motor: How Each Works and Which to Choose</h4>
+<a class="single-post-nav" href="/blog/treadmill-motor-ac-vs-dc/">
+<h4 class="post-title">Treadmill Motor AC vs DC: Which Is Better and What the HP Rating Really Means</h4>
 <h3 class="post-nav-title icon-right"><i class="fa fa-long-arrow-right"></i> Next Post</h3>
 </a>
 </div>
@@ -567,7 +565,6 @@ Write motor enquiries in kW or W of shaft output at a stated speed, with supply 
 <h3 class="widget-title">Engineered Motor Solutions</h3>
 <ul>
 <li><a href="/products-pmdc-motors/">PMDC Motors (15W &ndash; 1500W)</a></li>
-<li><a href="/products-bldc-motors/">Brushless DC (BLDC) Motors</a></li>
 <li><a href="/products-geared-motors/">Industrial Geared Motors</a></li>
 <li><a href="/products-pmdc-geared-motors/">PMDC Geared Motors</a></li>
 <li><a href="/products-pmdc-transaxle/">PMDC Transaxles</a></li>

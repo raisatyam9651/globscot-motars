@@ -42,7 +42,7 @@
 </li><li>
 <div class="resent-post">
 <div class="post-desc">
-<p><a href="/advantages-of-using-bldc-motor-for-micro-and-macro-applications/">Advantages of using bldc motor for micro and macro applications.</a></p>
+<p><a href="/blog/what-is-pmdc-motor/">What Is a PMDC Motor? Working, Advantages and Selection</a></p>
 </div>
 </div>
 </li></ul>

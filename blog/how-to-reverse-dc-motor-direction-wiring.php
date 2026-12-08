@@ -389,7 +389,7 @@ Build a dwell into every reversing circuit: remove power, brake or coast to rest
 </table>
 </div>
 
-<p>With 120&deg; hall sensors there are six valid codes, never 000 or 111. In one direction they arrive in a fixed order, for example 001, 011, 010, 110, 100, 101; in reverse the same codes appear in the opposite order. A sequence that skips codes or shows 000 or 111 points to a wiring or sensor fault. Our guide to <a href="/blog/hall-sensor-vs-sensorless-bldc-motor/">hall sensor vs sensorless BLDC motors</a> explains both control types, and our <a href="/products-bldc-motors/">G-BLDC 57 and 80 series</a> are available with hall or encoder feedback.</p>
+<p>With 120&deg; hall sensors there are six valid codes, never 000 or 111. In one direction they arrive in a fixed order, for example 001, 011, 010, 110, 100, 101; in reverse the same codes appear in the opposite order. A sequence that skips codes or shows 000 or 111 points to a wiring or sensor fault.</p>
 
 <hr/>
 
@@ -467,7 +467,7 @@ Every reversal is a start, so rate the motor for starts per hour, not running ti
 <div class="wp-block-columns are-vertically-aligned-center mr-top" style="background: #f8f9fa; border: 1px solid #dee2e6; border-radius: 8px; padding: 25px; margin: 30px 0;">
 <div class="wp-block-column is-vertically-aligned-center" style="flex-basis:66.66%">
 <h3 class="has-text-align-center" style="margin-top: 0;"><strong>Need a Reversing Motor and Controller Matched to Your Machine?</strong></h3>
-<p style="margin-bottom: 0;">Send us the supply voltage, load torque and speed, reversals per hour, required stopping time, and whether you need a brake, limit switches or encoder feedback. Globe Scott engineers will recommend a PMDC or BLDC motor with a matched controller.</p>
+<p style="margin-bottom: 0;">Send us the supply voltage, load torque and speed, reversals per hour, required stopping time, and whether you need a brake, limit switches or encoder feedback. Globe Scott engineers will recommend a PMDC or geared PMDC motor with a matched controller.</p>
 </div>
 <div class="wp-block-column is-vertically-aligned-center text-center" style="flex-basis:33.33%">
 <div class="wp-block-buttons">
@@ -520,7 +520,6 @@ Every reversal is a start, so rate the motor for starts per hour, not running ti
 <h3 class="widget-title">Related Technical Guides</h3>
 <ul>
 <li><a href="/blog/dc-motor-speed-control-methods-pwm/">DC Motor Speed Control Methods and PWM</a></li>
-<li><a href="/blog/hall-sensor-vs-sensorless-bldc-motor/">Hall Sensor vs Sensorless BLDC Motor</a></li>
 <li><a href="/blog/automatic-door-motor-problems-open-close/">Automatic Door Motor Problems</a></li>
 <li><a href="/blog/motor-for-frequent-start-stop-applications/">Motors for Frequent Start-Stop Duty</a></li>
 <li><a href="/blog/boom-barrier-motor-types-selection/">Boom Barrier Motor Selection Guide</a></li>
@@ -530,7 +529,6 @@ Every reversal is a start, so rate the motor for starts per hour, not running ti
 <h3 class="widget-title">Engineered Motor Solutions</h3>
 <ul>
 <li><a href="/products-pmdc-motors/">PMDC Motors (15W &ndash; 1500W)</a></li>
-<li><a href="/products-bldc-motors/">Brushless DC (BLDC) Motors</a></li>
 <li><a href="/products-geared-motors/">Industrial Geared Motors</a></li>
 <li><a href="/products-pmdc-geared-motors/">PMDC Geared Motors</a></li>
 <li><a href="/products-pmdc-transaxle/">PMDC Transaxles</a></li>

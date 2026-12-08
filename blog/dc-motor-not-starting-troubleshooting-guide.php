@@ -307,7 +307,7 @@ Size starting circuits for current at standstill, not for ampacity.
 
 <h3>BLDC Motors: Hall Sensor and Driver Faults</h3>
 
-<p>Brushless motors replace brushes with electronic commutation, so their no-start faults move to the sensors and driver. A failed Hall sensor, a broken Hall wire or a swapped phase or Hall sequence makes the motor twitch, vibrate or draw current without turning. With the driver powered but the motor disabled, confirm the Hall supply voltage the driver specifies, then turn the shaft slowly by hand: each of the three Hall outputs should toggle. With 120° sensors, as used on our BLDC motors, the states 000 and 111 should never appear; if they do, a sensor or its wiring has failed.</p>
+<p>Brushless motors replace brushes with electronic commutation, so their no-start faults move to the sensors and driver. A failed Hall sensor, a broken Hall wire or a swapped phase or Hall sequence makes the motor twitch, vibrate or draw current without turning. With the driver powered but the motor disabled, confirm the Hall supply voltage the driver specifies, then turn the shaft slowly by hand: each of the three Hall outputs should toggle. With the common 120° sensor spacing, the states 000 and 111 should never appear; if they do, a sensor or its wiring has failed.</p>
 
 <hr/>
 
@@ -336,7 +336,7 @@ Size starting circuits for current at standstill, not for ampacity.
 
 <h2>Special Case: Motors That Will Not Start After Monsoon Standstill</h2>
 
-<p>Equipment that stands idle through the Indian monsoon often refuses to start when the season ends. Humidity oxidises the commutator surface and raises brush contact resistance, corrosion locks brushes in their holders, moisture lowers insulation resistance, and bearings can corrode in place. Before applying power, measure insulation resistance and dry the winding if it is low, free and inspect the brushes, clean the commutator, and turn the shaft by hand. For outdoor or wash-down duty, sealed <a href="/products-bldc-motors/">BLDC motors</a> rated IP54 to IP67 remove the brush and commutator failure points altogether.</p>
+<p>Equipment that stands idle through the Indian monsoon often refuses to start when the season ends. Humidity oxidises the commutator surface and raises brush contact resistance, corrosion locks brushes in their holders, moisture lowers insulation resistance, and bearings can corrode in place. Before applying power, measure insulation resistance and dry the winding if it is low, free and inspect the brushes, clean the commutator, and turn the shaft by hand. For outdoor or wash-down duty, sealed BLDC motors rated IP54 to IP67 remove the brush and commutator failure points altogether.</p>
 
 <hr/>
 
@@ -366,12 +366,12 @@ Size starting circuits for current at standstill, not for ampacity.
 
 <p>A DC motor that fails to start tells you a great deal once you take two readings: current with the run command applied, and voltage at the motor terminals. No current means an open circuit; current without rotation means a locked shaft or too little starting torque; a start that needs a push means a dead spot. Work through the branch, confirm with the test table, and fix the cause rather than replacing the motor by default.</p>
 
-<p>If the investigation shows that your load's breakaway torque, cable run or controller limit leaves too little starting margin, our engineers can size a PMDC, geared or BLDC drive with the right starting torque for your installation. <a href="/contact-us/">Send your load, supply and cable details to our engineering team</a>.</p>
+<p>If the investigation shows that your load's breakaway torque, cable run or controller limit leaves too little starting margin, our engineers can size a PMDC or geared motor with the right starting torque for your installation. <a href="/contact-us/">Send your load, supply and cable details to our engineering team</a>.</p>
 
 <div class="wp-block-columns are-vertically-aligned-center mr-top" style="background: #f8f9fa; border: 1px solid #dee2e6; border-radius: 8px; padding: 25px; margin: 30px 0;">
 <div class="wp-block-column is-vertically-aligned-center" style="flex-basis:66.66%">
 <h3 class="has-text-align-center" style="margin-top: 0;"><strong>Struggling With a DC Motor That Will Not Start Under Load?</strong></h3>
-<p style="margin-bottom: 0;">Send us your load&#x27;s breakaway torque, supply voltage, cable length and size, and controller settings. Globe Scott engineers will check the starting margin and recommend a PMDC, geared or BLDC drive that starts reliably in your installation.</p>
+<p style="margin-bottom: 0;">Send us your load&#x27;s breakaway torque, supply voltage, cable length and size, and controller settings. Globe Scott engineers will check the starting margin and recommend a PMDC or geared motor that starts reliably in your installation.</p>
 </div>
 <div class="wp-block-column is-vertically-aligned-center text-center" style="flex-basis:33.33%">
 <div class="wp-block-buttons">
@@ -434,7 +434,6 @@ Size starting circuits for current at standstill, not for ampacity.
 <h3 class="widget-title">Engineered Motor Solutions</h3>
 <ul>
 <li><a href="/products-pmdc-motors/">PMDC Motors (15W &ndash; 1500W)</a></li>
-<li><a href="/products-bldc-motors/">Brushless DC (BLDC) Motors</a></li>
 <li><a href="/products-geared-motors/">Industrial Geared Motors</a></li>
 <li><a href="/products-pmdc-geared-motors/">PMDC Geared Motors</a></li>
 <li><a href="/products-pmdc-transaxle/">PMDC Transaxles</a></li>

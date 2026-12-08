@@ -197,7 +197,7 @@ require_once __DIR__ . '/../includes/header.php';
 
 <div class="blog-inner-blog">
 
-<p>A conveyor that surges every few seconds, a mixer that slows each time a batch drops in, a winder whose line speed wanders as the reel builds: <strong>DC motor speed fluctuation</strong> takes many forms, and each points to a different root cause. Replacing the motor rarely cures it, because the fault usually sits in the supply, the controller or the mechanics between shaft and load, whether the drive is a brushed <a href="/products-pmdc-motors/">PMDC motor</a> on a PWM controller or a <a href="/products-bldc-motors/">BLDC motor with a matched driver</a>.</p>
+<p>A conveyor that surges every few seconds, a mixer that slows each time a batch drops in, a winder whose line speed wanders as the reel builds: <strong>DC motor speed fluctuation</strong> takes many forms, and each points to a different root cause. Replacing the motor rarely cures it, because the fault usually sits in the supply, the controller or the mechanics between shaft and load, whether the drive is a brushed <a href="/products-pmdc-motors/">PMDC motor</a> on a PWM controller or a BLDC motor with a matched driver.</p>
 
 <p>This guide shows how to classify a fluctuation by its time signature, predict open-loop droop, choose feedback, tune a PI speed loop without hunting, and recognise mechanical faults that imitate control problems. If the motor is steadily slow rather than unstable, see our guide to a <a href="/blog/dc-motor-running-slow-causes-troubleshooting/">DC motor running slow</a>.</p>
 
@@ -370,7 +370,7 @@ Change the controller gains and watch the fluctuation. If its frequency moves, t
 
 <h2>When to Move to a BLDC Motor With Field-Oriented Control</h2>
 
-<p>Where the process needs regulation tighter than about 1 % down to low speed, or brush wear is itself causing dips, a brushless drive is the robust answer. Our <a href="/products-bldc-motors/">BLDC motors</a> use 120° Hall sensors with optional encoders, with matched drivers offering sensored trapezoidal or sinusoidal FOC and 0–5 V, PWM, RS-485 Modbus or CAN commands. Rotors are balanced to ISO 1940 G2.5, keeping once-per-revolution disturbance low. Our <a href="/blog/pmdc-vs-bldc-motor-application-fit-guide/">PMDC vs BLDC application fit guide</a> covers the cost side. If the real need is to stop at a position rather than hold a speed, read our <a href="/blog/motor-position-control-selection-guide/">motor position control selection guide</a>.</p>
+<p>Where the process needs regulation tighter than about 1 % down to low speed, or brush wear is itself causing dips, a brushless drive is the robust answer. Encoder feedback with a sinusoidal FOC driver gives the smoothest low-speed torque, and a finely balanced rotor keeps once-per-revolution disturbance low. Our <a href="/blog/pmdc-vs-bldc-motor-application-fit-guide/">PMDC vs BLDC application fit guide</a> covers the cost side. If the real need is to stop at a position rather than hold a speed, read our <a href="/blog/motor-position-control-selection-guide/">motor position control selection guide</a>.</p>
 
 <hr/>
 
@@ -392,7 +392,7 @@ Change the controller gains and watch the fluctuation. If its frequency moves, t
 <p>Three effects grow at low speed. Encoder or Hall feedback delivers very few edges per sample, so the measured speed is noisy and the loop reacts to that noise. Motor cogging and static friction in the load cause stick-slip motion. And torque ripple matters more when little kinetic energy is available to smooth it. Higher-resolution feedback, more gear reduction or a BLDC motor with sinusoidal drive usually helps.</p>
 
 <h3>Q6. Is a BLDC motor better than a PMDC motor for stable speed?</h3>
-<p>A <a href="/products-bldc-motors/">BLDC motor</a> with an encoder and field-oriented control gives the tightest regulation and the smoothest low-speed running, and it removes brush wear as a source of intermittent dips. However, a PMDC motor with tachogenerator or encoder feedback and a well-tuned controller holds speed within about 1 % in many industrial machines at lower system cost. Decide on the regulation target, speed range and annual running hours.</p>
+<p>A BLDC motor with an encoder and field-oriented control gives the tightest regulation and the smoothest low-speed running, and it removes brush wear as a source of intermittent dips. However, a PMDC motor with tachogenerator or encoder feedback and a well-tuned controller holds speed within about 1 % in many industrial machines at lower system cost. Decide on the regulation target, speed range and annual running hours.</p>
 
 <hr/>
 
@@ -400,12 +400,12 @@ Change the controller gains and watch the fluctuation. If its frequency moves, t
 
 <p>Speed fluctuation is solved fastest by measuring first. Log speed, current and voltage together, compare the period of the disturbance with the load cycle and shaft revolution, and the cause usually identifies itself. Droop and supply sag call for compensation, feedback and voltage headroom; hunting calls for disciplined PI tuning; periodic dips call for mechanical and commutator work, not gain changes.</p>
 
-<p>If your machine needs tighter regulation than its present drive can deliver, <a href="/contact-us/">share your speed range, load profile and regulation target with our engineers</a> and we will help you compare a closed-loop PMDC solution with a BLDC drive.</p>
+<p>If your machine needs tighter regulation than its present drive can deliver, <a href="/contact-us/">share your speed range, load profile and regulation target with our engineers</a> and we will check whether a closed-loop PMDC solution can meet it. Globe Scott Motors makes brushed PMDC and geared motors; we do not manufacture BLDC motors.</p>
 
 <div class="wp-block-columns are-vertically-aligned-center mr-top" style="background: #f8f9fa; border: 1px solid #dee2e6; border-radius: 8px; padding: 25px; margin: 30px 0;">
 <div class="wp-block-column is-vertically-aligned-center" style="flex-basis:66.66%">
 <h3 class="has-text-align-center" style="margin-top: 0;"><strong>Is Unstable Speed Affecting Product Quality on Your Machine?</strong></h3>
-<p style="margin-bottom: 0;">Share your speed range, regulation target, load profile, supply voltage and current controller details with Globe Scott&#x27;s engineers. We will help you decide whether better feedback, retuning, a geared PMDC drive or a BLDC motor with a matched FOC driver will hold the speed your process needs.</p>
+<p style="margin-bottom: 0;">Share your speed range, regulation target, load profile, supply voltage and current controller details with Globe Scott&#x27;s engineers. We will help you decide whether better feedback, retuning or a geared PMDC drive will hold the speed your process needs.</p>
 </div>
 <div class="wp-block-column is-vertically-aligned-center text-center" style="flex-basis:33.33%">
 <div class="wp-block-buttons">
@@ -468,7 +468,6 @@ Change the controller gains and watch the fluctuation. If its frequency moves, t
 <h3 class="widget-title">Engineered Motor Solutions</h3>
 <ul>
 <li><a href="/products-pmdc-motors/">PMDC Motors (15W &ndash; 1500W)</a></li>
-<li><a href="/products-bldc-motors/">Brushless DC (BLDC) Motors</a></li>
 <li><a href="/products-geared-motors/">Industrial Geared Motors</a></li>
 <li><a href="/products-pmdc-geared-motors/">PMDC Geared Motors</a></li>
 <li><a href="/products-pmdc-transaxle/">PMDC Transaxles</a></li>

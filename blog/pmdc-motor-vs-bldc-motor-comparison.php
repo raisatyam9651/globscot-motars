@@ -45,7 +45,7 @@ require_once __DIR__ . '/../includes/header.php';
 <h2>Introduction to Permanent Magnet Motor Technologies</h2>
 <p>When selecting a direct current (DC) motor for modern motion-control systems, design engineers frequently evaluate two leading permanent magnet machine architectures: <strong>Permanent Magnet Direct Current (PMDC) Brushed Motors</strong> and <strong>Brushless Direct Current (BLDC) Motors</strong>. Both motor types utilize permanent magnets on either the stator or rotor to produce magnetic flux, eliminating field winding excitation losses and delivering high power density.</p>
 
-<p>However, their fundamental difference lies in their <strong>commutation mechanisms</strong>. PMDC motors rely on mechanical carbon brushes and copper commutators, whereas BLDC motors employ electronic commutation driven by external inverter circuits and position sensors (such as Hall effect sensors). Selecting between PMDC and BLDC involves balancing initial system cost, controller complexity, operational lifespan, efficiency requirements, and maintenance tolerances. At <a href="/about-us/">Globe Scott Motors manufacturing expertise</a>, we manufacture both custom PMDC motors and advanced BLDC motor solutions. Explore our complete <a href="/products-pmdc-motors/">high-performance PMDC motors catalog</a> and our specialized <a href="/products-bldc-motors/">brushless DC (BLDC) motor series</a> to compare specifications.</p>
+<p>However, their fundamental difference lies in their <strong>commutation mechanisms</strong>. PMDC motors rely on mechanical carbon brushes and copper commutators, whereas BLDC motors employ electronic commutation driven by external inverter circuits and position sensors (such as Hall effect sensors). Selecting between PMDC and BLDC involves balancing initial system cost, controller complexity, operational lifespan, efficiency requirements, and maintenance tolerances. At <a href="/about-us/">Globe Scott Motors manufacturing expertise</a>, we manufacture custom PMDC motors. Explore our complete <a href="/products-pmdc-motors/">high-performance PMDC motors catalog</a> to compare specifications.</p>
 
 <hr/>
 
@@ -181,7 +181,7 @@ require_once __DIR__ . '/../includes/header.php';
 <h2>Conclusion</h2>
 <p>Both PMDC and BLDC motors offer distinct engineering advantages. PMDC motors remain the undisputed leader in cost-effective, high-torque applications requiring control simplicity. BLDC motors excel in continuous-duty, high-speed, and maintenance-free environments.</p>
 
-<p>At Globe Scott Motors, we manufacture precision PMDC and BLDC motor drives tailored to your specific performance targets. Contact our engineering team today to review your project specifications.</p>
+<p>Globe Scott Motors makes brushed PMDC and geared motors; we do not manufacture BLDC motors. If a PMDC motor suits your duty, contact our engineering team today to review your project specifications against your performance targets.</p>
 
 <div class="wp-block-columns are-vertically-aligned-center mr-top">
 <div class="wp-block-column is-vertically-aligned-center" style="flex-basis:66.66%">

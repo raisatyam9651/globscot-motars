@@ -144,7 +144,7 @@ Select a PMDC motor whose continuous rating exceeds <b>τ<sub>rms</sub></b>.
 <h3>B. Radial and Axial Shaft Loads</h3>
 <p>When driving belts, chains, or heavy overhang pulleys, verify the manufacturer's maximum allowable **radial shaft load (<b>F_{radial}</b>)** and **axial thrust load (<b>F_{axial}</b>)** to prevent bearing damage. For complete details on maintaining industrial brushed motors, refer to our <a href="/dc-motor-maintenance/">DC motor maintenance and brush inspection guide</a>.</p>
 
-<p>To learn more about fundamental PMDC construction, read our core guide on <a href="/blog/what-is-pmdc-motor/">what is a PMDC motor and its working principle</a> or compare brushed technology with our <a href="/products-bldc-motors/">brushless DC (BLDC) motor series</a>.</p>
+<p>To learn more about fundamental PMDC construction, read our core guide on <a href="/blog/what-is-pmdc-motor/">what is a PMDC motor and its working principle</a>.</p>
 
 <hr/>
 
