@@ -38,7 +38,6 @@ require_once __DIR__ . '/includes/header.php';
 <div class="blog-meta-info mb-15">
 <ul>
 <li><i class="fa fa-user-o"></i>GLOB SCOTT MOTORS</li>
-<li><i aria-hidden="true" class="fa fa-clock-o"></i>November 16, 2016</li>
 <li class="d-inline-block align-items-center"><i aria-hidden="true" class="fa fa-area-chart"></i>DC Motors, Motors</li>
 <li><i class="fa fa-comment-o"></i>0 Comments</li>
 </ul>
@@ -133,7 +132,6 @@ require_once __DIR__ . '/includes/header.php';
 </div>
 <div class="rc-post-content">
 <h4><a href="case-study/">Case Study</a></h4>
-<span class="widget-date"><i aria-hidden="true" class="fa fa-clock-o"></i> July 27, 2020</span>
 </div>
 </li>
 <li>
@@ -142,7 +140,6 @@ require_once __DIR__ . '/includes/header.php';
 </div>
 <div class="rc-post-content">
 <h4><a href="advantages-of-using-bldc-motor-for-micro-and-macro-applications/">Advantages of using bldc motor for micro and macro applications.</a></h4>
-<span class="widget-date"><i aria-hidden="true" class="fa fa-clock-o"></i> December 28, 2018</span>
 </div>
 </li>
 <li>
@@ -151,7 +148,6 @@ require_once __DIR__ . '/includes/header.php';
 </div>
 <div class="rc-post-content">
 <h4><a href="what-is-bldc-motor/">What is bldc motor?</a></h4>
-<span class="widget-date"><i aria-hidden="true" class="fa fa-clock-o"></i> October 25, 2018</span>
 </div>
 </li>
 </ul>

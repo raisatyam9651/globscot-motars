@@ -34,7 +34,6 @@ require_once __DIR__ . '/../includes/header.php';
 <div class="blog-meta-info mb-15">
 <ul>
 <li><i class="fa fa-user-o"></i>GLOBE SCOTT MOTORS</li>
-<li><i aria-hidden="true" class="fa fa-clock-o"></i>July 10, 2026</li>
 <li><i aria-hidden="true" class="fa fa-area-chart"></i>PMDC Transaxle, Electric Mobility, OEM Buyers Guide</li>
 <li><i class="fa fa-comment-o"></i>0 Comments</li>
 </ul>

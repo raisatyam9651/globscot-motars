@@ -51,9 +51,6 @@ require_once __DIR__ . '/includes/header.php';
 <div class="entry-meta">
 <div class="author">
                   by GLOBE SCOTT MOTORS </div>
-<div class="month">
-                  -  <a href="/what-is-pmdc-motor/">August 14, 2026</a>
-</div>
 </div>
 <h4><a href="/what-is-pmdc-motor/">What Is a PMDC Motor? Working, Advantages, Applications & Selection Guide</a></h4>
 <p>Permanent Magnet Direct Current (PMDC) motors are a cornerstone of modern motion-control systems. Learn how PMDC motors work, Lorentz force physics, key advantages, industrial applications, FAQs, and a step-by-step selection guide…</p>
@@ -73,9 +70,6 @@ require_once __DIR__ . '/includes/header.php';
 <div class="entry-meta">
 <div class="author">
                   by GLOB SCOTT MOTORS </div>
-<div class="month">
-                  -  <a href="case-study/">July 27, 2020</a>
-</div>
 </div>
 <h4><a href="case-study/">Case Study</a></h4>
 <p>Indian Railways: More than 200,000 on the Indian Rail Tracks400V AC successfully supplied more than 1000 motorsIP67 production and testing stage The Client For the last few years Globe Scott Motors has been successfully manufacturing…</p>
@@ -95,9 +89,6 @@ require_once __DIR__ . '/includes/header.php';
 <div class="entry-meta">
 <div class="author">
                   by GLOB SCOTT MOTORS </div>
-<div class="month">
-                  -  <a href="advantages-of-using-bldc-motor-for-micro-and-macro-applications/">December 28, 2018</a>
-</div>
 </div>
 <h4><a href="advantages-of-using-bldc-motor-for-micro-and-macro-applications/">Advantages of using bldc motor for micro and macro applications.</a></h4>
 <p>Background:         The industrial revolution was transition from induction motor to the new concept for constant and variable speed application to obtain maximum efficiency over a wide speed range (cost-efficient). All the industries needed more efficient…</p>
@@ -117,9 +108,6 @@ require_once __DIR__ . '/includes/header.php';
 <div class="entry-meta">
 <div class="author">
                   by GLOB SCOTT MOTORS </div>
-<div class="month">
-                  -  <a href="what-is-bldc-motor/">October 25, 2018</a>
-</div>
 </div>
 <h4><a href="what-is-bldc-motor/">What is bldc motor?</a></h4>
 <p>BLDC stands for Brushless DC motor. BLDC motor is a synchronous motor, which is electronically commutated (no physical commutator is required). The stator consists of three coils which are energized sequentially with the help of…</p>
@@ -139,9 +127,6 @@ require_once __DIR__ . '/includes/header.php';
 <div class="entry-meta">
 <div class="author">
                   by GLOB SCOTT MOTORS </div>
-<div class="month">
-                  -  <a href="dc-motor-maintenance/">November 17, 2016</a>
-</div>
 </div>
 <h4><a href="dc-motor-maintenance/">DC motor maintenance.</a></h4>
 <p>Reviewing the Service History: D.C. motor maintenance, as with all types of industrial maintenance, requires pre-maintenance planning and scheduling. This starts with reviewing the motor’s service history usually contained within an equipment maintenance log or,…</p>
@@ -161,9 +146,6 @@ require_once __DIR__ . '/includes/header.php';
 <div class="entry-meta">
 <div class="author">
                   by GLOB SCOTT MOTORS </div>
-<div class="month">
-                  -  <a href="difference-between-dc-motors-and-geared-motors/">November 17, 2016</a>
-</div>
 </div>
 <h4><a href="difference-between-dc-motors-and-geared-motors/">Difference between DC motors and geared motors.</a></h4>
 <p>DC MOTORS: A DC motor is any of a class of electrical machines that converts direct current electrical power into mechanical power. The most common types rely on the forces produced by magnetic fields. Nearly…</p>
@@ -183,9 +165,6 @@ require_once __DIR__ . '/includes/header.php';
 <div class="entry-meta">
 <div class="author">
                   by GLOB SCOTT MOTORS </div>
-<div class="month">
-                  -  <a href="benefits-of-using-dc-motors/">November 17, 2016</a>
-</div>
 </div>
 <h4><a href="benefits-of-using-dc-motors/">Benefits of using DC motors.</a></h4>
 <p>Speed control over a wide range both above and below the rated speed: The attractive feature of the dc motor is that it offers the wide range of speed control both above and below the…</p>
@@ -205,9 +184,6 @@ require_once __DIR__ . '/includes/header.php';
 <div class="entry-meta">
 <div class="author">
                   by GLOB SCOTT MOTORS </div>
-<div class="month">
-                  -  <a href="which-motor-is-preferable/">November 16, 2016</a>
-</div>
 </div>
 <h4><a href="which-motor-is-preferable/">Which motor is preferable?</a></h4>
 <p>Permanent Magnet DC Motor is Preferable: When the Required speeds exceed the linked to the network frequency.When a battery or accumulator power supply is required.When a high drive torque is required.When speed variation is required…</p>
@@ -259,7 +235,6 @@ require_once __DIR__ . '/includes/header.php';
 </div>
 <div class="rc-post-content">
 <h4><a href="case-study/">Case Study</a></h4>
-<span class="widget-date"><i aria-hidden="true" class="fa fa-clock-o"></i> July 27, 2020</span>
 </div>
 </li>
 <li>
@@ -268,7 +243,6 @@ require_once __DIR__ . '/includes/header.php';
 </div>
 <div class="rc-post-content">
 <h4><a href="advantages-of-using-bldc-motor-for-micro-and-macro-applications/">Advantages of using bldc motor for micro and macro applications.</a></h4>
-<span class="widget-date"><i aria-hidden="true" class="fa fa-clock-o"></i> December 28, 2018</span>
 </div>
 </li>
 <li>
@@ -277,7 +251,6 @@ require_once __DIR__ . '/includes/header.php';
 </div>
 <div class="rc-post-content">
 <h4><a href="what-is-bldc-motor/">What is bldc motor?</a></h4>
-<span class="widget-date"><i aria-hidden="true" class="fa fa-clock-o"></i> October 25, 2018</span>
 </div>
 </li>
 </ul>

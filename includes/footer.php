@@ -36,14 +36,12 @@
 <li>
 <div class="resent-post">
 <div class="post-desc">
-<span>July 27, 2020</span>
 <p><a href="/case-study/">Case Study</a></p>
 </div>
 </div>
 </li><li>
 <div class="resent-post">
 <div class="post-desc">
-<span>December 28, 2018</span>
 <p><a href="/advantages-of-using-bldc-motor-for-micro-and-macro-applications/">Advantages of using bldc motor for micro and macro applications.</a></p>
 </div>
 </div>
